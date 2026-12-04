@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T04:10:02.812394+00:00",
+  "last_updated": "2026-12-04T07:03:04.635780+00:00",
   "jobs": [
     {
       "id": "job_5",
@@ -8592,6 +8592,58 @@
       "date": "2026-12-04",
       "qualifications": [
         "General"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_4506",
+      "kind": "internship",
+      "category": "Internship",
+      "title": "Internship Experience @ YCM Solutions, Gurugram; Conducted Mediation Research and Compiled Data in a Professional Environment; No Stipend",
+      "source": "Lawctopus",
+      "url": "https://www.lawctopus.com/internship-experience-ycm-solutions-gurugram-haryana/",
+      "date": "2026-12-04",
+      "qualifications": [
+        "LLB"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_4511",
+      "kind": "internship",
+      "category": "Internship",
+      "title": "A stop-work order disrupted her NASA internship, but Maliha Chowdhury refused to let a research setback d - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOaDdraXJYeDdLX3pjc1hUN0pJaHl5bmdiSDNaVzBkb3NCSDlPVHkweXpTcDlRQ1JaZDZuOV91akY1QnJEcS05SVFnU00xZGowdnVMY2NaOXAtcmxGODZMWUNkMXh3YTg0aGtJWklrSmJBN2hpUVJya25xdWtDaVdoMlIxQnpVQ29Tb1U4bW1sSVcwMkxWcGc5dGFOQWNmV0wzeFpGLW4ydTc1NDhkRTB2X1k1NklUMjhqUHVXV00zaHJMVjBMN0UzWGNGQXU0M3l2aklBbjlBT2luTXdOWnU3Y2dhektjeGM1LUVONnBBeXBucGFjQmxfa2VlaUFUNEZzS3h6cDJnUngzOWhmWDJLbkpZZHpMX1h6ZDFjWDl3WlhoemFKaFFRenZKWmlGMEVCeUwzYzlma0hDeC1nblUwTVpMQTRGLXZ2NWRVUlRiU0J5V2Y2cE54bGxnVDdXazdJTnfSAecCQVVfeXFMT1BfTFRwdE9KN0xlaUVRRDFtc1Z2UWg1RnNWbEViN0VsWGlTRDQ0ODdZM05UaUtUblBoemFGbFpPUzRmSDRRTUhHMUx5akdrc2pYbC01TmJXQWZUSmptZTJmN1J1TUVmcEVNWFUxeml3SDlidHRXUXpka2Z3WnVmVzFBTjZ1bDNMMTExNEFORzBZRXFYZXVWeUQ4UzFUaHB6bWRnRkFBaUJDNTA5NlhrWU9NMEd3RENXdmJ3MTVSZmlqOFZDRWNtN1U3Sk5CSjNIX3pRb1JwY2Q2UFNYellUU0dYRkdabmVTN3VCOEhvSTVMNU05ZEZIallENGNNWkhWYzB0ajR2Uk9Gd21FM0pBQzJQZ0hNeGdTbGFFVFdLN2tWT0lXYXZGNHVnSW9Ea0JmdFpLeVc4U0tvei03WDdYUjJtUTRGNlJ0cFAweFJLOTRmNTUtU2kxaHgxWlY5ejBuRFNtLUh6U3M?oc=5",
+      "date": "2026-12-04",
+      "qualifications": [
+        "General"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_4537",
+      "kind": "internship",
+      "category": "Internship",
+      "title": "India’s parliament approves bills to expand legislatures, redraw electoral map - Internazionale",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS29ZenJVQm0zWVpWTmxHMlJTWktrWWg1VTdPWmJaYWZpREowSmU5T0pFY2hZeVNRdGxQV3VodXBZdEZDM2ZuUGZ4b2oyM3FiRUJCcEdUQ0VzYk93S2t1ejgxbGZoQlpocmxPRDNkNjNTc1RaUmxNQ2E5U3hSSGY0MHJVbVExRDhCeEY1TlFnMW81eXRVWEhOem5yNU1TQno2cEx5VF9JYXZCU3ZUMHZBR0ZTcjIxcnJyQ0RYRVpDR0lBUUFKQ2k4?oc=5",
+      "date": "2026-12-04",
+      "qualifications": [
+        "General"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_4582",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "India, US To Finalise Contours Of Trade Pact Soon: Piyush Goyal - Cobrapost",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQXVEOWpmQVE4ZUVzb3BrTVdTMmZmejhrWlBlVEJVd3hEQnYzT2dHUEpweXNRQUJlVnhSeVhBTnNUNlpBbVRiUE1DQkVnV3ZoSVNvMGlIaTBxS0hpRzlfT3JYYmhqNlBkdWpRYjVtcE0weExJclgxVlM2dnNaOUlkcS1OQlVTXzNrdDZvNFJ0aDg2UQ?oc=5",
+      "date": "2026-12-04",
+      "qualifications": [
+        "LLB"
       ],
       "state": "Other / Unspecified"
     }
@@ -43092,6 +43144,897 @@
       "title": "India, US to finalise contours of trade deal soon, says Piyush Goyal - The Economic Times",
       "source": "Google News Search",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZld6UHhoYVBiZjR0LUtNWUtzN2FmaGExbnp4Y0F4TUZwTE5lTkxyWlBaZ0dfbEtpa0ZTZDFtVEkzUDhkbXlBdUcxMEh5QnJZR1kyS0RzNzJ2cTV2b3gzajkzVTRMNkhQMDdlb3NMN3lTeElCbVpaYTYtM3NzelBmNW5abWI0TldzNFc2ZndKM2JBLUFVZE5MSzFpN1o0ZVVmdXRRUnJEdTJjWnBySnBJUmJveGozb1dBTWpLQnk5NExXWGtlVU83SHNJTVNpWU9VLURQOENMdFAyWGFtZmg1NNIB5gFBVV95cUxPVmhGVHZYNmpqVGhQRW5DbXhJd21WMDFRY1F6N0ZaV2UxdnVzZG5OeWtNNGJLRTVmOW5OU21iZWJCc3JhTkVMQnV3WDhzT1BOb0pJODBJSXJjTkx4aGNoYkpfRi1fZ3RoMXE2UWFndnJVSlJxVGlKVHB6ZnU0MmZReV9IQVc3M1NuSXpSTUQxY3VUVmF3d1BEMjFpc2VLVWFuQnkzS2lTR213ekJSVlhrOWRZNjNqc25iYXZlLUlMa2NHUXZpVW5xODY2b0Q3YjFNeEg4RDdZRWEzTEFVdFV6WWlocU9kdw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4494",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Supreme Court directs that plea for rebel TMC MPs' disqualification not be deleted from December 14 hearing list",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/litigation/supreme-court-directs-that-plea-for-rebel-tmc-mps-disqualification-not-be-deleted-from-december-14-hearing-list",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4495",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Allahabad High Court slams Bar President, Secretary for asking lawyers to disturb court proceedings",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/litigation/allahabad-high-court-slams-bar-president-secretary-for-asking-lawyers-to-disturb-court-proceedings",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4496",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Odisha DGP case: Supreme Court refuses to entertain contempt plea after senior-most officer appointed acting DGP",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/odisha-dgp-case-supreme-court-refuses-to-entertain-contempt-plea-after-senior-most-officer-appointed-acting-dgp",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4497",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Madras High Court reserves verdict on former TN Education Minister Anbil Mahesh's bail plea in corruption case",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/madras-high-court-reserves-verdict-on-former-tn-education-minister-anbil-maheshs-bail-plea-in-corruption-case",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4498",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Dharavi redevelopment: Supreme Court dismisses UAE firm's plea against award of tender to Adani",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/litigation/dharavi-redevelopment-supreme-court-dismisses-uae-firms-plea-against-award-of-tender-to-adani",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4499",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Anil Lale joins Netflix as General Counsel after JioStar exit",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/law-firms/corporate/anil-lale-joins-netflix-as-general-counsel-after-jiostar-exit",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4500",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Advocates cannot post videos on social media wearing band and gown: Allahabad High Court",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/litigation/advocates-cannot-post-videos-on-social-media-wearing-band-and-gown-allahabad-high-court",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4501",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Bombay Gymkhana to host 14th Lawyers Football Championship with new Masters League",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/bombay-gymkhana-to-host-14th-lawyers-football-championship-with-new-masters-league",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4502",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "The Gods in Indian Courtrooms",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/law-firms/view-point/the-gods-in-indian-courtrooms",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4503",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Punjab & Haryana High Court Bar Association withdraws show cause notice against Senior Advocates' Association event",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/punjab-haryana-high-court-bar-association-withdraws-show-cause-notice-against-senior-advocates-association-event",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4504",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Calcutta High Court steps in after Bar body passes resolution barring lawyers from representing bail applicant",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-steps-in-after-bar-body-passes-resolution-barring-lawyers-from-representing-bail-applicant",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4505",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Bilkis Bano moves Supreme Court seeking case records of convicts to challenge their bail",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/litigation/bilkis-bano-moves-supreme-court-seeking-case-records-of-convicts-to-challenge-their-bail",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4507",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Odisha DGP case: Supreme Court refuses to entertain contempt plea after senior-most officer appointed acting DGP - Bar and Bench",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ0ZtLUIxeXZObWhJLXhuamt0X29PbDFMSEE2UDN1YUdBTWZCVTk2UzUwdkRWd2p6S29aWGlxY3p3R244X2JxcTZWZ0dwYlh4RVRFZ2N6WktrTjJkRXp4dXBZRGFuNUJKQlowV3d1bFlSaVgzS2FTaEZqRU1xbHZOdUVKZHJobTZBOUtKRmVEYUlCZDZQQ1hmS2ZlZk8yTGVZeUlpc25GVjRqcEtvMWhjMmUxUjh6VW1xZWNVNFJfTEdLNnhPZnJWSnpYSUZJb2R5bl9hUlJSVEVVVGIz0gHqAUFVX3lxTFBodVh0T2VxRWotNVRQNjY3VUZsdEdRVWpOZUx1aUM2S0R1alVGMlhmLVZ2dUxHZ201X0RhYVhiaVh1X0JKUFFFaTFuRm9xS1BOQ2hjZTBjZURzNWs5SDJHUVNzbm1MdzVHaHV3OHZ4QjV2d0R1TXphOEJzRkRCZUlFbGQzTHJ4QXU4T3ZlRFpObUNFZUM5c1lmTTNDcy1mdGVvVTgwMTh0bVh5Y1JyeWdZZXViNE16ckVUSVRsU0RBMnVwaDNPVk45SnJRVURSazhJTlRhUms4TkF2dE9qZ2ZxcHVYNWtCNFFpUQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4508",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Shashi Tharoor to host Discovery India’s docuseries ‘Itihasa: Ramayana Beyond Borders’ - The Hindu",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOXZlYXZNcHdQTUZJMmc5TzhoelM5RnFxRG1tQmxiNGoyem9lMC00cVlvb2JObkFmVlN3OFFTeGt3YVRMSjl4SE44d2VINV9kQ2s0Tk5UMU53ejB1VG00ZTN4YkdyNG1ySEJLMzg3OWZGd2dyS0xSOHB2WFd6OFFCRXduQ1cxVmxiaUhDN05ndXc1Q3poUDFDdkRlamZZRnVGekVtb2lENVA0bjAwMVgzcjZwNXFIX29vUkxHeTlHV0RWTWNSVUpKT056Tk5nRkVtZGpwcWl4VHh3eE1ROEZPM3Nn0gHoAUFVX3lxTE00NEoxZlNfSUpaS2psd0hCcjQ5RW1EWk1Ybk1qR3UyU0xXaDFEekpDVjdVeXBLcV94OXdCLXhpcGM5aC1Yb2FFRTNOWXZtUnBCaVlnWlpIdEkzWmpJMW9tNzNsWGVPY1F4SDItcWtSUFNhTkxIOEltR3FnRG5tc1lfYkpVZ3gyRkhnZ2l6YU96eWR3UW9fd0V3R3l3WlhVNDZzVWpZTGphdzdMWk9QX1E1bE5PeGlFNEp0MzZrd29hLXV1eVBsMmRSZmtfWG1nelR3WG5iZnc5YWgyTVNRWTZFSzVaMXFYS3E?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4509",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Meghalaya receives National Award for Empowerment of Persons with Disabilities 2026 from President of India - News On AIR",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRXlwMG5FLVJCa1FTRmRjV2RMUWgzQTA2bUJGcE5Za3NlX3JUc0ppRks0WURFVWJwc1Y2d09rQUZ1d3VKVW5TRHA0Q1NYNTdKQ2VPd2QzRms0VjZNWms3S3BLUDNuTldFTVJrXzhEb2RBc2VyQWhGamlCU3lqRzlFaWRQbzYyX3BHenZTNmJacW9yZ2Q3X0ZjWGNvRWI5Y0stMnBnVkVoSml3N1ZQRGQ2Z2N3VXBkd0IxeVJUNm81NlI3SGJGNzNsYU5jZlpBZw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4510",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Magnefy Wins Mercom India’s RE+ 2026 Start-Up of the Year Award - Mercomindia.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRkh3RlhFY0JHZnB4N3B2RVNkaXFlaW1qZV9RQ1BTYVVpUFRpVWtRejBhTjZ2WVBCWl9lWW5STHdzZW5LUlVuLWhWZk5Ca0dCTjhDN1RVa2dkR0JDRG9ZQ0tYNkMzVjd3YmtlR1NrNGNYS0xzRXBXelQ4NFZiQi16U21LcWctVXM1Rk5Iem9SLTYwVE0?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4512",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Who is Swasika? From ADOPTED name to Kerala State Film Award, read fascinating facts about 'Aakasamlo Oka - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOMDJwdk13Uk5sM1huNGZUT25oWUV2TERuNkJHUnpZZTFQVk1MLUlnLXROQTVOLXA0SnpXd0xaRjlSZFR5YjBtd1BmTzlvSlkxM0kwenZYRmIzeGJtMkFqc0Nsem9QVTZ0WFp1dEFEd2hvbjZSTDBZXzdDZ3BTVDdkNGZRaHlXOHA3X3AwWDRfc1ZoMTF5Nmh2R1JtQ2RsNjl2dWItWDdlSWR3dW1NUkVyRWVZUWNvYXBQS0JST3ZveVhRc2E2Y0VNUHA3QzgzVVVCYVRablRhZk1zQ0FBb0VaY0p2alNSMklQOW1TUXE0SGtTZGZQSTBGZTk4OEg0TVBwYzczdWtNMHNnZEVoLVhyck8zal91TjBNbkgyZms5cm5fbUdoa28yckFQMjhpTXNUZW91bWVR0gG7AkFVX3lxTE1ublZwTWxZeXNIZi10MlZWeVhORmx1d1RTVDVXdlNhWFd0YW95YUJ6cERRNDBNWXBGaVFHb1hUU3JERXBnSi1PU0gycjhRZENmN1oxTW1xaVJmbWtaVmhTZmVic2toS3JiUFVWcS1iWXBVZHFFdFBycXpMT1pxTFA0Tm1JMWtucTJzUEozMTEwQkZraWd5MHZQOTE2Nnh2MmQ3NXlMNy03QUtHY1psOUJsTFg2ZS14NXZnRnhDZTlHb3hBQmVFV2llbmtqM2dpVVJnSDU3SU5XZUlUUHdkeWs5QkQ1VW9ZQUMxS0lRV0FSaVdwSlhhNWY0WDE5eVZSZ21NdVpQNFdjNmxnb29uYlpnX2hEVl9telpaaUdvMTJUMFR0b1JHTHBnZWEyZ2kxS29XdS0yemtwWXBkOA?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4513",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Tata Power Secures 330 MW Storage Award From SJVN - Passionate In Marketing",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbEdWdElMVmZETlB2Mnh6TC1ZY1RyQ0szR0EzQnhGTENmSlRFc2JfOTI0YWt2djhsSTFTZ005Uk04WFh2cnEzaVVWRlJBN1lZR05Cd1RaN3lQU1ZqVWtMd05SNC1wak4tdmExRXVGLXU3LVBtYXV3WDd0d0o3ZUNsbTdnS1BNbElvYXlZMUZCR0FqVTRrb0xQeWZocjBfMGdHZmNQS2FHd1k5QTVKbk4yOUNfSEVRMnBSUkRYbFlacVFKUVJlbS1melBlODNqY0FVMU5CelBONkw4Yjg0X1FORllkV3BtNVYwS2RCSHJHN25WYUJRT1JMbUpzNA?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4514",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI Grade A notification 2026 RELEASED for General Officer posts; Applications begin today, check eligibility and other details here - Education Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMi00X2NhcXpWLTd1d0c4M1VpM3dhT1ViSFFVNjFhcFV2a1BWUXQwMFBPQjJ6YWFieUxDUDVocWxJS0huM29wYWIwQWZuQmgxYVJpWUQ5MjA4aHdrSTBBOHBuakpLU0ZlYWt6cFFCUW4weTREWmZyZXRKSzRZamdIZm1waXVWc2hGSUdxLVBiUWVIYlJVc2JTaWRNRDl3TlNlV2tyUHNqZnA2TUwxVGZYQkxnbWJwcEVwYXk3Z2RkOXFudDhLcWtzZFZ6b0JMTktHX1RIbHNCbEZiM0kxX0ljUm8tdk9taVZJWDRHYVdTRjAtZ3k1d295WFpMOTdLeFpVMVpBOHowcHZCZ2V1SXIwVVpnSExPRGRLNGZtNg?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4515",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI Grade A Notification 2026-27 Out for 40 Officer Vacancies, Check Eligibility | - Bankersadda",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyeWoybnZoRzVqekdKRnRib0pQdGRMR2JLTWhVRm5vOVYzQmF5NWhpVnIwbm9KUkFfSW9rdXk1eEx2VnMtZDJmYzRna2lBNXk4dzAybWRreXRGZWNDUWRaSklidXpnUGhsVEV0dWUtaw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4516",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Delimitation Bill Parliament session: Key developments on Day 4 - The Hindu",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNM3lHd0FxT1FoTVhFMlJ6UGFsNHNNTG4wa1BJbkhXVEdvVUFFWm03U2RhdG1tNll6bW9aVDJpQUQ2SFNEaHFWMm00QzRZMkZxRTJZTHNKWUJMWTJwYjNlRmREdUI2ajZmeVZpbjFIWV9IYWtMelB6SjVtbm90R21lZUhsajZ1bVFFR29wMmRIQkRuNmpFWG80aThCa3pSenZOOXhXQy1RM3ZMeUdncjIzVTdDbDE1Tl9LUFYxT3FxMjU1YTV5TDFvWWs1MnRDQ1B5VXdxcnNCdWdqTURNLVRKM29SYjF1N3hQRnd2bl9KX1RzZ0pIZXfSAfwBQVVfeXFMT0EyMUVXY2RPNU9kOEVhZFBFTjFlRTNJNmxWOWFXYThUUkljYXlBWFQ4RWlLMWdQUVBuaWJ1U0pZSlBsVGZaU2I3MzU3V19mVG1HSE1DTDBhRlUyVmhRd3k2VVBMalUxcXNXZmNtOU9sNW9KejQ0RXBwNnVEWU9mUG9tdTRDSWhqU3lJa21XWVZoa1l1TGg2WDZubElYYUJmYTZFRlNCdGNUM0h3RXNLSE14bkZxcDh2S1ZpZGdQSklMczhqbi1JTk4yMy1BM2t6d3cyVzljNzdqcmtsYlM2MGNkdmFSblFEaUVlV2JUN2ZvdWtyVDAwdjd5MUU0?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4517",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Coming soon: One Nation, One Election - The New Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdWRNclVIcDVrQU91QzVwcks3bXA5T1RDWjcxMDE1cFFta29wRU5KOExXbS1BYnFPWGUtMkpuME1WQWdCMENDYkxBRF9kMkpGV05DSzVzejhpa3FFYWFTOTRTZTk2WXEwbnEtUEtPR2xMclRCSEstc09tYUlEM2llU3B5ZGNRY1lBLUx0MUdfQdIBnAFBVV95cUxOcXJoWXRpaDVvSnAwWlZEaHFsNTd3VjRTS3RfQWJWcWxUY1dqbVhIbkI5MTJZWFBHRHpwOTVaekJhcEFmNm1lMy1YcUpjNFgwSndEYlMwdm1iOFNHaEp2LXBjd3lIZEVKOGk0MzFhdFBwdlJsRktrX0dOd3BCbjdfdlNRemgzeDB6d1F4SUFCOGRHWVZycEdCbEtSVnA?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4518",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Catholic bishops urge referendum on Indian Delimitation Bill - Matters India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRzA0a1c3bVRzNmh3b24wcmFkU2xMa3FJYWRFSmNJNFUzMkUzMjkwZWQyT1ZPeGE1YUtZSHUzMlNNdDRiZi1VVElMUDU4aThDZlNCVWRlbGIwWWFjVkRjZk1WajdQdnhuZXhKRTVnOF9ERUVTYV9xbXh0cEZFRVF5Q3N3dVE3RlFVWGxGOC1kbkxaNmNZcUNBR1Jn?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4519",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "'Nari Shakti Foundation Of Prosperous India': PM Modi On Quota Bill Passage - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWk43ODM1NEpaSndWTndSaENrWndMQmsxbW1BRzhfLVlJOVptVlJIdTVHNkctTEVhU25aa19ITEwyLUZPVG5FX0ItaTlZSnJNRmlsbVZiajF4UWR4aWpQZFk2WjI1X2ZDZDlpelpVOEU0Z1BaUnhDQThJLTdNRGYtYUk2TUVzXy00QUhQdXEzVDc4U3hxdnlFWnU2LWZMdDRZUjFINDNlODlYSkZOSnIzbG1qVkxwS21SblctbjVVd9IBxwFBVV95cUxPa3hSa1NSM0RMTXhnd3ppQXo4RUxDdmJsajlmNzFQQ3pvLThqc3dXUTIxbWhPemVaRGx0TkdGYm1OSWEzM1lfM0VWTk9MU3pyUjhRREVoZFZ2ajRxTm80ZFdKbzZNMmFYcmhYVFIwY0VnaHZDRXNZU0FHdER5ZkxKY0c3V2ZUbU9YRnBOZFBUVlFpZ0VqWDRPbnkteDA3R3E0aWx3SGVBY0JKSGRFV2RlMXFXMTFmck9DWkhQc1ZhUTR5c29EUERF?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4520",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Nari Shakti shapes nation's prosperity: PM as women's quota Bill clears Parliament - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPM2Fma283NUJiM2pnS3VGa3gxdTR1eWFROW5fWElFOElsR3ZROHF4Z3JXbGZ6X0pMT0dBR05xcFVTSVI1ZmotV3laOHJ5bHp4SE1tY0NpZGNmR0M1SUxkcHVZbnFucl9lNTV4ZHA0dVhQbThZNHlLR1dSM1BfRUZMQ2p3VGdIN0t5MEdhVkhuY1VjMEQ1c1dzNmhkcU02Q2J3QXA0cnVhNlJmZGk1c3lGckp3VmxYU2wwYndDdlNXbUVYMVg3bUxGb2l3NmRmM3pRUVhtTDYwNWdFMXd0SG8wQ1JXek1KVmJxY0J1S3RlOW1uazJybktrTDkwdGpJOVVMNGxjQTBDcHliUWZlUURnVjdNYUZUNFlSVUVkZ3lWZXPSAaYCQVVfeXFMT292cU83ZHlrUFp0U3E5aVlLamRMZ002cG01QThJdElxMUsyR1pqWU1BU3k2ZllRbzc1SFZkZk9xNkhja284UXdfNWJROWlPMm51TzM1Q1ZfcVg4RFN0ejRhckRiVUh6b2pWQ3lrUVZROVp5R3Fva1BRT2FsT09wQmoxVEdfcHBXN2IzUlhtcW54dzlHbUtUaGJPX20xMzNDQzNuOS1pWFpwbnJaS2NCdzRXV3NsUHlza3J6TGsyRVg1V0N5VTFJV2hUdGFPd1hGVnRqX1VCb1lqN3FfQTJhREExRUF4NlNSSGF3QkJEb0pPT0YzTVpmQVJtN3l4TTE5UVQ5R3c5SG11Zi01MUJud0ZTRUVsOTAxTlpPNDZXUzIyRTRtbE1R?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4521",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Political conflict erupts as delimitation bill passage exposes opposition divisions - India Today - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdlRxb3I5VDhoN2IweXVTMEFjV094STRocnctYnRnLUZIa240OVJWWlpYbGVPYmJyejg3bFo1ZTlFRjVmeFVDYnJla2Y2TmNSd3d3bHVrTmtMM09fczhkendWWVhwRzlaYkZSc252NjlMQ0NLNlJpOXE4bzRlSlM1SHVJQllqYnZiRjl6VDlOcVprclRMLXVPUGNudjBQaHFXYlVHbzIyMXRXUkwzSjBxRXJqeEE5U0lWNkVWN2V1Rm1ycnNnQTJSMnhFd1l1THdZemfSAdcBQVVfeXFMTUtKckFLVEVSS21maXRoWTFVWWpyWU1sNlJHX00tZTRtOGU3eFdVckozN1drYVhfblJHYi1ZYTF3VTlIVmVPdGtkOVBpVk9QdDRXRWV6Unljc3FZY2gtdGRSSDNKb2x3NlFCSlpKWDNfX01sOXZKUXlRMmZiZl8xbTJfcEpWdlViSDRnY29HUEIyS3I2SGlvUUhPaWJRc01peXdQUTc4RWdMczNlb0xlNGVFV1lkX2RGWVlyS1hzVmVnb1l0NTdYeVAwLWsyLVJpb1ZkVUctWEU?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4522",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Delimitation bill fuels political tensions in India bloc ahead of key elections - India Today - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTk0cEFVSTB3bDhUTzZkZXg3ZllUYkNlQzA1Z0M2VzB3NjBSRldMb01yekY3ZUE1UHFxMl8yRjlsZjFBNEE2NFNTeVY2M1owWUtlM3FJeGpLVDgyTzhhYTd5dVB5MTNYVGxXaE1YalAtV2tRbXNFczc1SEtqbURkMk0xMEMzR3VUNHoybEEzblFpQ2NDTmpNdW1KbFNmOTdRVklxLXkxLTlOcTk0T0piYmVULWhsb0RiWVBDRmZ4SVk4dmxsYW5TZUhLOFdUMnYwN3oxbjN3aUU1TWwz0gHiAUFVX3lxTE5NTGQ4X1loVS1Qa2c0NkUyb2lmWXRSczdwSkFSODVtcE91WEl5WFdHbkVEUGFmWXRWTTVGdW1SdkFpQndNckpUYzNqTVA4WjRReHE0dkxLc3d5X3V3SXNEWFhRVkZVTG8tZWF6RHJJeGdtUDhCNWh2TTdXb0ZUbFdoUHY5TGhCOWRaZzZIMTBmV3lpdVRxbWxrQmFteWxua2RRNXExa29DSkFGeTNPVjJLRjkzYTZ4aGFxVXlEU2lEZXFINFZ6N2pmTXY0bHpCQ0xlZkxXMWhuTmVia3Rmd3h3TEE?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4523",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Prime Minister Modi highlights women empowerment after bill passes in Parliament - India Today - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbmNUMjJYal9UaDZuR0xXTG5XUkFFOHB6ZUtkNVdCZUpnbFNpYldySFpnRUxhb3hCcUMyOFloRXhuLUgxNEF0NFhpN3czdWk5WVVsX1hCWHdaYm1SMnVBV0RIVE1MdFFrNmpfWkU1Q0NVQUk5b3Zkb1BXZmFydU9tWVExcEJRWmxoZFJxbkktVmpZeWJhWG03V1lnRENTM3dHVDU0UmtmQWxMWUdvazY3SEZNS0d2NE9lMVVKbGlGLVhwQndwOXNfMW5BendYMEJDSGVuZnZPdmNDdDc4SllNV3YzRktHZ9IB5gFBVV95cUxPbmNUMjJYal9UaDZuR0xXTG5XUkFFOHB6ZUtkNVdCZUpnbFNpYldySFpnRUxhb3hCcUMyOFloRXhuLUgxNEF0NFhpN3czdWk5WVVsX1hCWHdaYm1SMnVBV0RIVE1MdFFrNmpfWkU1Q0NVQUk5b3Zkb1BXZmFydU9tWVExcEJRWmxoZFJxbkktVmpZeWJhWG03V1lnRENTM3dHVDU0UmtmQWxMWUdvazY3SEZNS0d2NE9lMVVKbGlGLVhwQndwOXNfMW5BendYMEJDSGVuZnZPdmNDdDc4SllNV3YzRktHZw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4524",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "RJD MP Misa Bharti admits voting for India delimitation bill - India News Network",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUVsX2x0Y3BVTlNFemlFaF9jWFNkNHdPZXFFUjRzaEplRjVaLVpod2w5V1g3eTJERHlDQ0RjUVd5aWtxVTR4cEZaV050SjJDRlV0T0F4T2pLQllrSG5YVFBDYW5UVWJBV3hHdnpiQmNsclJTaTV5V29tQ2ZINm03NUNqZDFMYzBNaVdRYW44ZDllVm1zT2dTREF4SFRPRXhueUNN?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4525",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Winter Session of Parliament to begin within a fortnight: Sources - Deccan Herald",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUxxdUtobXNaaG1VZW5FOEZURldfamo2LWFlbmVwSjlaVUdiUVJtNUQ3MWxNM2l4QnRsNEpDVjdZS3pGalljam16ZG9TNFl2VVVBTWg3U0tRNjNBTDJzZ2wxWGxZZktTN1hXZHNJSlp6UjNaMUNjYmtSb1psUkxDYm1lYUo2SnVkdU5OUXZRZTBZOU5uQTBZcXlUUjNNYm5Rb3dZN0pvZWZlYk0?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4526",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Defections, cross-voting and absentees helped the Centre push Delimitation Bill through the Lok Sabha - Onmanorama",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaDU4blBObGxPVVd6TDNUc2tpaDBKNnl3MnAxMTRTa3JWOVpieTF2TUh4cmtJaHQ3NVBLeURGR0NGQ19rWWhJZGFYVWtFeVp3RGRadnpjVkJnbXVNeHllSC1hMXBfdzZKbGl6T2RYRS1ac0E5T0ZLb2Q3c2RPNzJROWtaejNSUWlYQjZHQS01eDhxT040OFFRSGNuQ2VFZDdOR3RCa0JZczZlaWFwd0daR3l6Sm9FUW51NG83Q1A5UXB4OEhoWGFMU0FoMA?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4527",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Ashwini Vaishnaw lashes out at Congress for not supporting Women's Reservation Bill - The New Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXhtQ0FtVkFTdzZIZU1TQThGb1VWcTBJQlJiVHJGUVVJbGl6bXNTMVNrQVljWml4RVU0S3Q0b3o3cnVRaDFydkJ5bVlLWFlSQmRfdUVvMXB3cUFIM0hYRlVDaDN4OHFsLTBCX2w5Y1RkdXNwclEtcWNKTHQ2cVlhSU9nZWRVNTJfQUVUV0drdHpjN1MwM1FEb1pOemlXTkR4QTJoWWhXbUhRWlJNektGV0duNS03Z3NEYno2MWM2WWZqQlA2RFZoRXRjWmtXd9IB2wFBVV95cUxPQjVEWVFEeDJtM2VHRHZzY0pWblA4YlR4bi1aOUFwSFNTTXpfUHF5eFVlbllkVmFvVjVKSHJnRDVCSnYzcHFPcGNWQi1BWnJOWVQyU2tmWlZEamFDUWY2ekV0UXJ3aHRGczZpZU5EcUN1ZFJsVHY2RXZaTEhTX25EMTN4VTlyWXp3Uk9ucEhUSGV3MGpRSXd5OURHcDdNaWxtUmFxT01obVFtTFgyM2RXbjhiTmJDZFZubkMxOU1LeVdWcFNsUGlxd244WGNBX2REWXFiemVsNTlLaVU?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4528",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "INDIA bloc's mega rally in Bhopal postponed as Congress fails to secure venue - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdlJzTkNtaUZoLUdEMGVIYk1CaHJfMkZERkx5dUlqQjVGLWQyNHNyYW1KemlFblhEZllYZXF4eS1MUmgxUEV6X21YSDdVazNoeVowRERRMzhvanN6T2JES01RMld0N3VRQ0lCWHY2SFgzVmZUMW85ZnhSd0JvelFjU3RyUGdZZEo0VW9BclJhTm1lNkpMOENUNWw2blBLa3VtelJYUG5CbGdjX1ZJMzJId2FrbVVMVnRwZWNHV3JhRFhaS3lPN3lSU0tBUVY3azh1VzRxblhiWE1ZLUl5N3N4OWlFdUdvN3QtRkNfUVB3MzFHNF9vSFZ0UTJvU09iMmPSAYQCQVVfeXFMT1EtVTJBUlRtU2ZKNlBkMUNUN3E2clJHV29PQUh5WGFTZWdLRVRoeFpsVzRyclpWLUsteTUyWlMtX1NWeTlTdGV4eWZVUjQwb1NMTXNMTGFEcXk2OWo2eDNHU0dXaW02QmwzQ3V3bU1URzJIQ3ZZbEdjaTd5a1pIQ3MyamV3Mm96NVJfWFNaVllHd2dyeS1iaVQ0azhYZEtRUmExNnl4NjYzdFRJXzMzeGhJUUIySzRWWTRLRG5OcmZUWFZSR0Z2Q2NGdFh3RGZiLVlTdkczaVo1UkNOSE5LU3BNWkxPM3FmS1lkMko1RFVlQU10REZFWHJsWE13Uzg4c0s5S0w?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4529",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "IUML MP opposes delimitation Bill, says it’s communal gerrymandering - The Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWDdUd1h1R3dmdmh6Z2FTNzdVMjE0Q0Q3M0pYZDR1OXk0aWFiRjdXSGloWEh6LU5zNzNiNWxFMFhPM1haaW50T05hSWNBemtab1lKT1NTcGZidkRQVlBKcWY1RTlzRUU5VU5COG8yamFEYV9IMTBpa1dCSVk3ems5YUxjcF9kSS1wX2V3ZGdmX2NIMkxwOU1uZU82cmlSSW1FdGFUMTBGYW84bkVYVjB1VC1uclB3QjTSAb4BQVVfeXFMTjBsRWk2Y1l3V2pjenJ5Qm5MTFVqODVSUWZ6Z2FaMlVfZmtBZFJnbWwweGxYRWJwN3lFTlQyeEVQdVUtRGxvbUdqaHZ1SFdEVG5ZOElMOFAzZlFUMUdLNm9rVlBDbjV3V1VXTU9WQnJtNFVYWWJKVWd0dnFiaktITTJzdHdNc083bE9uOUFBNjJXb2VqeXpKUHdyRXowRVk4dkpqUE14enNCMGRpakNEYnByRUM2Znk5NTFrQzBtZw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4530",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "'Women's participation will make democracy more robust': PM Modi hails passage of quota Bill - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNk1sd0twVXNXLUg3dGFtYVo0ZW1hOUdyVnRMa2Nhcy02T1p3VzFPTW4zdUdNYzgwSlhKekJod2VKWWprRW5qNU53ZmRONDFKS1pIQ2hGaENpN0VobTRXU3dkU293R2RhbHBHTGJFVVNuNmJuTGgxeHU4MV9NbmFnQldWSWJKcGZ5X1B3ako3MGcxRHNfV19pLTlKb3Jad2NOSlNydU8xU0ZMT3Z2bjA0cXZJbUMwOS11QTZOX3dQbXdxRzg3RS1sclZxMVR4enN2eHJCMjl4bDBKSkV0NlRIU1habUlSTmlnaURXMNIB8gFBVV95cUxPM3BBU3A2NjZYSFNOeEpiZ3EzOHR3Q25VUnJPeEtFX2NiakE1dXR1cVRMeURMeU5kaThSRk1aQTRMdXg5eFFPZS0tdGhVUFA0WlJObUQ1UjVETEhHZWx1Z3BxTmdreGtUaV92SkZyOVpzZDc2NlVwam1XNXZxcFZlQXh0VnZSS2wyeGoyOXNEWWw4R1JueDAzWWlTd2ZOSkpJWFk5QkFNNnlmVGNfMDZpSGFmYnpMWkppbl9RU0hVYU1EZDZPM3BwNVNON3UzQ3kzS0RhZTFZcURwdEIxZmplU01OY1VwUEpSQ0RiSDh6QXB4UQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4531",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Day that will be remembered forever: PM celebrates passage of women's quota bill - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVTRKOUR1MTlqb3RPWUN2dlVBX0ZYUTdzbmQxNnllNURsS29sdVR6OTkzT1lKZjNWT3ZtX3Z4R1hkRGRWdURvYzZLMWQyX2lfOFpoVGFLM0F0VjNVckMzbUhvV3FQb3o0djlsSHpIajN0Z0hLTFpDTDd2aFV1bzlDTFA4QXcxMTRSem5rS2p4UkQtQjBRby1oYlNWQjV3ODNCU3czWTRuVF9QUDZTNzlsSnVUVm5WVkd0SndmemNMVm5TRjNubzdKWXJ1QXZTZmhZQ012dnJRcXByTG9RdFBacnhGc0I5dW5ycWM4Q3JVRF9CdGPSAfgBQVVfeXFMTmJBSGUyYmJCbG1XV2lteEpJcWpQOU5LenJVc1RNMWpsbUdSZlpMcmJabTJ2T3Q5a0d6WndMSEdyMnFVQjRTODlyRmdrMEhDdnpYR0pDZ2lSZTdOeDA0eVhqNUJCakI5d2psWGlEaDFuTUNzTEZ5ck41S0pGWnFOMWhlbDMtdkUxUVpqVTFEelZYTFdMSFdlc1ZxbXc3QWtqZGlJVEUtMTdJdUVHMUFtMjFha1Rsb21EN3Y3NUhzaHBvUTZFMDcydFVmSVoxVHVJamp3c3BKVXpiajNIZjhZX2pSb2JwYkE3UUM0Zkk4ZjNEWjc3VVhyMGQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4532",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "India's parliament approves landmark bill to expand legislatures - Khaleej Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTVVmUTVkQVFQTFJIRzQ4WUcxX1BwWk9nck9HaVhGQzFyRzlnc0lXRVE0NnhDVU1SX01rQTF5MzJSdEMxMGV6eU9neFBZM0E5RHBfZHVjZVdZQW15QW1iNGk1enpPenN2SEdqSmxkNGpxbXU1Ujk3MFAxTlo2dGtqNnA1M3ZxTzBpZHRXc0ZCeW96aWRQQi00NE1zaDlrblBFelNhdVd30gGuAUFVX3lxTE9mLXdxaTlfR1pWZVJIQ3F6Y2Q4SUYxazJwZll1bS0xUHhTelg4X0JKWmZzUkRFREFSclJWaGo5dzg2MUg1bHQ2UjFjTktPSVRoOVNHOXJZcHVHTUFxN3dpTkkyc0NaVXRVeGdZejdXRC1PcTBkVXYxbUpyM2NJQjhrMWJHTENKbTBBeDVXdm1rWjN5YlFEZk14bXV4Z1VWTFJsRUtQMklwZVBaOG1UUQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4533",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "\"Defeat For Democracy\": Shashi Tharoor Slams Centre As Delimitation Bill Passes - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWkNfSm5qTTNGYUJFTmluTmZNeWp4ZHJDTkE5Uk83Y3VRMlFQUm9panM0SmJIZnF1THRQSVAwZGUtdzkyWGFGeUpnZUFTVTdwOEczUXRfWnR1N0UxdERNTTNLN1I2dEFzS0VyZ3EtU19TRjB5bmFKN3JXSlE1NENHcUVYYUo1TDBOeV9odjNXekRTOUlJdWV2MlQ4OHbSAaQBQVVfeXFMTzVFZTFxSGNjN3J4aVNfQUFxNi1wRDdxQ0Z3RnB4dVcxcERJZHhPbS04QWVJdDdFSW12RzBmTElCNEJ1LXl5VUZQWTc0M0JuZVZXaDFSNmJTMVVRalRUUzZnV3RYXy01TGpldWpvMk91bEpBd3VmU3lQVjhqWmNBZWhKRTM1WmM5Yk5vdVNsRmxYQlhpanJCVjNJQVRkMVl2WXlaWjU?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4534",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "\"Traitor, sold out for 150 crore\": NSUI stages protest at BRS headquarters after party's support to Delimitation Bill - https://www.indiagazette.com/",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb2tPS0ZUajEtTXlSNEJybHBXQzUyVno2b2xmQ1lzYnpHeEZiZkRWV1UxWngzZUpCaFVmOTBjaWlHX1dhVGNqNEFmSDRqazZaZHZrSlNpeVdWeVV0Y01TdzQwemNxbXVNdlJkN2RkTWVzN09sOEdQMnI1d09XMUh6dzhBOHpoTjY3bV96Z0kwS1dFd1N2TllnYUg1Y1BvRnM1Q0xDMkdfWGp0cHFSOURvZ1VUNDBLc0xHOFVGcnFwd0NXbkpLeHBWeWlTYV9IRTlYRlgtUFJhY3AyR01Ycjk0TGJOeS1RbkJwcVR3?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4535",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "'We never supported BJP govt but we favoured women's quota Bill': RJD MP Misa Bharti - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQemZCRFV4LVRRalhXcVpIUXlYUUhmbTRmTUZhQk02X3pSMzBxQXBCc251OHZTWWhhaUJVaW4xTVl3bVllUXhLNjJYNWY1RlhrQlR3ZTNFWlF1SDFBV1VtUEhlWUEydkVvRlY3QkFIRXRjTEpBdEJHNWF6UmZxT2VuMEtNWnpmcjlqaUx3OHZDSGpnYm5aM0sxcTVMalBySVpfdmg4a0Z4RGpPUDFNZXBDMFlqek42RzFzc2UxdDN1MlZ3cFVEMVppMFg5ZTZkOVk1VDMzNDNhNlNsOWE3XzNYUzd30gHnAUFVX3lxTE1DRDlYbFlDY0VQeFNBOWJBWEZUcnRUQ3hkNUlwb0MtQzZiNEdEd3VDT1BaQmZvQ2NyU3RDZ0hyTkh6eEk0XzBoMkQ5V20tUWR5bDBpcmJVV2RjaEUxUVZLS0ZNcTJMNHozcGxTSDdDOHFjTGRZVjNZcjNIN3gtT3JFSnY5VjNWOEFTOVdqaXFDVm5rOVhhcTNpZ0VuRmxyNGFwLVBtX3hvT2RfZUlsangyUmtCSHozZXVoNVk5N0c4b3R1M1JCMDQ2SE1sejdFMzJvOUxqS0NIVUk0WWlKVXQ5ZVhId2Z6dw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4536",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Delimitation Bill in Rajya Sabha: Party-Wise Voting Scenarios - Interactive - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WdzBTOEwwTnRSSldZMUlqRjdsc3BBbzJDbEZfWDZzeVNzeVh2NXVqdm1HV0xxS2NSTVZibF9Kd1ZPOXdHaTV5WU9lekpLRnZDbXdvakNwZ0pHa3lsV0l2dThjcF85WS1SVmFhYnFkY3FxUDg?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4538",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "‘Nari Shakti Foundation Of Prosperous India’: PM Modi On Quota Bill Passage - شبكة تواصل الإخبارية",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbGdYQzV3SVAyZElQS1RMbE5DcGhRS2gtYlVzSlk0TDFsSlJOeUM0MnhFTEpZdE5uMHpKSEtyRW1iRWZFNUlTVDBUbTBNc082d0Zj?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4539",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise - CNBC",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5QVNnWW9PZkR0dU9hTkZBWjNQRXF0Mll2a1JiNWRtR1Z0Nk9aSDNyejl5U2xGQlhJc0hpZDVYMUZKdVBTc2h2dmJHZzN4VkRBTzFqelltR0JCczRoYkJTaUpIQzJXdS1CMXFUaXNYNHhYY1BFY1dlbUFB0gF_QVVfeXFMTmVrZ2VvQU5JbVAwUVdDc2tpU1pWdGhXZEhuWjdpQkVsQU02ZnZ3dHhMdzVuUjl6QS1tdWh4aDVGTkV0Skd0SEEwZ2oyODgxR0R3VHVNa1JFQjFCQmJ0cjY2OHAzOU02a2RpRmdfbnZHSG4xTWNTZkFEMTF4MTU3SQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4540",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India’s RBI Delivers Bigger-Than-Forecast Half-Point Hike - Bloomberg.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZS05N0Z1VUxhSXVqMFRVczZLRHpVRUFEM0U2eGJfYVI0bnZpeHpvdGFsZmV4NkRCQ010WG1YY2pJdnFCSjlxV3hOcEVWNnVNQjVyNnZ5dzdqR3VNeURlcV9JVHhoZ3E5S3NpQ29mNnJMekFCeUxOenh0OWVadTBrSXc3eFlOY0VZQnFhMVAweENFWXctTXJ1aFFfdnpDXzdZZ2ZLMHNWOWpTRTVl?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4541",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India's RBI raises repo rate by 50 bps to 6% amid rising inflation - Fibre2Fashion",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcVRKc1pjeUhwZ19PZDVIVXRoV2hlV2I3Z3VuamVhN2lqU1paNVRsVlhMNU5mdUJ2STlyN0UzWlRKQThHNjd5dXlYTHBBMzF6R1dNUWM2UDNhazNuY1FnU3VkM0g3aVJrcTR4OHBlQ2VDRjB4U0RUbVRmOG50bW43S1ppQW1CeE55WHJEYXdIU2RZc0UyTkxLRlV3TDcxS0NNR1RpWkRESEdQc1UyXzhlWWxTYmUzWElDVjYwS2ZmNXBPa1ZnNC1hbElLZjdBR3BxM3c?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4542",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "11:11 | RBI's 50 Bps rate hike, Bitcoin's slide, Starlink's India launch and more - LinkedIn",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFBVajl5RUZTMl91N0owU2k2VDQ0cVhPQmRhRjRpbndvQ2dNT0huOTI1WGZIOGh2Y0ItUUluWVRjLVRaaVRsSHZScUpYRS1CcGZORC1mR2NlV3hfcVBDRkZyQVlyeWRSekFmckw0bGhCRHV6UWtsYk1IVWJOS0JWcFlwLWZsY0tiNWVCeExzLW1RQ0RwMWdsOE12aG1xRWE0cVZV?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4543",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Four changes, fewer hurdles: RBI guv Sanjay Malhotra rolls out measures to boost foreign investment in In - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQc2ZpczVqbEN4VGZkdWNlSTU3c0doU1ozRjNvdEZnNDg0UUxMZzU3c1k4VUxRNThBYm5xdDNzbXNqRUU4LUdBZ0lKOUo1aXhHSkdKQ0dneUNPMzlwejhxb2hxdE9JcUFtR2dRSHA4ekZybXpQWmplWGY3LXdtZU90TkxKTVBjX3IyZ3BqcHhOcVA2V1NiRkRzdFQxc2dhdm5SNHRMa2ZYX1UybmwtNjRuSDBkbXZrWjhENTZMRk1Ha2tKRlZqWmZJY01YV1VkdFVsWXFRRUthOEowSFRDekI0b0pDbmJ2LWtaaE91U0dQRUJLcklDRXVTVTJTeDdfTktmTDlodWJ2MlNVZGhxaU1MV0Jkc3JBUE5paW1ER9IBogJBVV95cUxOaGJOQ05tNFBkT2RyTTM4WnBaNVhYazJWZnVXTEQ4c0VBOWNEX295NVRZcERMdWk1Q1hZTFM0dWtDSXllekRWcnpWX2h5MnBOTGEwcHVNRnM2ZWdsTDZWbjBaZVVsOTZGTVJNY2N0YzJrWHdUWF92WEJfNTl5N3RkYU9YYTQzbTVFb2QyU1FEemRZOE1wTWZaMndVam0tblVmU0pzM0w1bnBpVjhGQ1R3VEZGUE5hZzdxZmdjb3o0ZzdPUnViNGY3U0xlQS1DZzl2NWlNeDhqQXBQaV9qM21QRWNVdEVRdktoMmlfSEd1czhkVW1CTVBzeXppV3h1cGVpdmdzWFdGeVlGb2hhejJUbzQwX0Y3WlhpakxSRXNOSFBFQQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4544",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "RBI Raises Repo Rate By 50 Basis Points Amid Inflation Concerns. EMIs May Rise - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOY2JYd2M4WllSMlQwV2dTZTVjSTZDTEtpQ1g1NDRPOGR2bXlRN2RZSVB0SlhtdGlJZ1kzZURrNVE1dHdBSndlV0xuSVZzdDhjRUp0Q2pVQnhMU0FEc25Dd1ZZSktIakwwZk00S0c3dlp3U2wtRGgtUlZ4cDEtNjFnR0ZmaUExaVZHM0pNVVo2NV80WkEzaWlmU2dpLXQwMFA0eGMzOEpOUURoOGljWG5JeUhtXzhpNC1Bd3otXzJaWmhxb2lPSmI2T3F1c05Wd2dRc1g0ZTNwQXJmX1BiM193bXhTcDBqWWlKUlBnRFBCTEVMaVUtT1dsOThiNU1LanhsWnBxa1FlMk56aExrN0IzVEtpSjFCSDFKYmVz0gGjAkFVX3lxTFBRbWxYV2FadUVDQ2xpWmdVZWVTeGFhVzdOai1ESFNnaHlsZWVxVjR3TVZHU190NXFrM3JNWWxkbmwzeHpSallWMmRnNXR1aVdlYUlhWnFFQVJ4ZWZTM29QUURtdHFDRFc4QmxOTHBDYTg2MVk5ek5wdjlfU0s2bWw4T2VEdTNtSndfX3pmb29IUWwxdHNQd25lQTMzQXpjbXRQNnpBWnVLeDNZQ3lNZS11c1BoQjMxNzBtX0txUUxfYzlRYzl0NTJqNzQwMjZhR09sMm10MG44NHVySlFDOTFWbGp6OG9PX3FKQkhzSUhlNWZmeTNQdzRFUUtOYXpHeV9nU2dnaEQ1eDd2LTNzQW1mMTdIS3lXMlpuSXBKUG5QUEwzMA?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4545",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI raises India's GDP growth forecast to 7.5% for FY27 - Upstox",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYXlrVjlZNHBUREVYaTI5YWZZTTJHNWRtSjZJcUZRbmY4MnNfbHRYcmtDdXFkUkdacTdadllmUlotUWpJRW9uQ2NBZFNFLTdqSUI0ZEpSXzFOc291UnIycmlXNDhnRlJsdGlYamltbHoxb2N4OWFhUVViMU9ZX2VNZGJqZTRsdGk3MGlPckZnVVUtejBVN3FMS2VsR2llbW1hQkM5aHl5a1NaWnJxaU9tdkJuMmFDMWlJZmJR?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4546",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow - Reuters",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4547",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Rupee gets immediate lift from RBI's rate surprise, traders look beyond initial reaction - Reuters",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON1pCVVN1Rm1pZG9KaVRKODM5UzN6Ti13Wmppdldtd010blRQQTlWMURGTEFoVzhrXzNYNGNDUm03SlB5VUNUT2Qtb1k2aG5TQlk1OWJZUUthd2FpbnVuQzRmM0FUUVdEZWJPdEZoSFNEN3FIaW1qTHRTOGZET1MtanhPOS1CbzJNSmFHblpqenBKQkFhMkk2YW9IVnFxcUJTM0JaenpKTncwdUU0Z3BFcGNMTTRXa2JVRGc?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4548",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India’s RBI Eases Foreign Investment Rules for Corporate Bonds - Bloomberg.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHdRV2dQRm13bzBsWm05ZjBzMmdZX0tZN0ZLVmlaZTRqTUpaeDJyeWJTQjJKZWZ4WEc3SnJYQzBtR3dxNWF4TWtWUGI0T1NOYzJ2Tmlnc3J1LWxDdGlsTXJzS1lHRWpjcndZUHRJbUxBSzhZZ0p6OXFYSWxETzE1NUEtVl9JQXlUU3U3c2RGejdTYWF6Z3FWT2plLUdpUnZ1T1RFVGFtc3pJbEwzVWdHLTdkRQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4549",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "The hidden cost of the dog meat trade - Humane World for Animals",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY3BwXzd2OVA3cHhIZkJjMnZZOTVXV2NDcVZwUXNBMEhlTjluRnNYdmVickxRMmZoRHhpY3dHWk00blRrcWJOYzVCRW5PRWVKcDhkTi1YSTlQSTFpejBXMG1HQzFRUWVXRllRa201VEVrSHVOQ3piWEtPYnBFYU9lUlVoUEN3a2p2aDNz?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4550",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India VIX Rises 1.5% to 15.58 Today as RBI Rate Decision Takes Centre Stage - HDFC Sky",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWFhcXl0eVZJSWppdmZsX1YwSC0yUTJEcENyNGstTG1BM1JXaTA5bGtoV21YTVo5OHl4amNRQUtRSERzSnpnclpycW56aVVCelV0RlVkazBKNjZmc0pmbFNEeUQyTkRFLUhWejE0ZDFXbHJMQm5lVEJzRVprbVAzTnNPZkF1NFpBUVIyd1dfWGpUd2lMY092cXJ3Wk5YVWs4YTVKWGFiMFZib18wai1URkFZS2ROb0F2LUdlNXJubw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4551",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Net FPI inflows at $7.8 billion this fiscal so far, BoP to record a healthy surplus: RBI - bfsi.economictimes.indiatimes.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNOU5RdEx5SFBwRTI4aDB6SjRzUVhfR2NZVlF2cHJsUWJpX0plQ1dUYVdhVUhQUFVaNlh6aFpQdURHY0ZPMS03Q3djZmpBVWlsaXV3TjlVYXEtQ2ZzMjRUU25adWdXVFRMa1laSVM1NmtYRzlGMGtlQ3VHUU9xZjRJTkFZTmRGTXAzbDltMkVCZ1BxMXF1QW43Rm0tV0RyTjZWeWluOHl4MllQcFk3b3JkMVdkNTNLbUpRQXFiT3NMLUdFR01GRUxMX1diZ2lPaW1wby1RLU9Qc2V4UTJNQnRVcHhXdGFKdnlvWWRJdWxuSU5aMlRTb3VSbGZ6Q2VzRVBfbzFoY1BlMGo3aUNRQ1VPUTZwNzZVb0lzdC000gHkAUFVX3lxTE9SV3NGV1dKTDh2WTIyaXBDUnJCa08zZDhLb1RrZ2p6WlYyc21wYk51WnpEbVdxWVRGX256dG96eV9LaU9hWl9LTy12X0FhTFlhS2VlNHRNUGNVdUlYWEtrQXlzOWZpMV9GQWhJa1NJSnJXWmtsX1ZDb3Nnd29ycTVWc3NuZFBwLUNzLWs4Wm52dE4wRmhMS08ycENiVTItX3MxcWNTbVJEcEZVcG9vZjJyU0JPZFZmbGdSNzZOT2hMZ1hxU3lzLVBoOHlHRTI3YjE4emVjRUZaMW5aZkN6SlNta3p1dA?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4552",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI MPC raises repo rate by 50 bps to 6% in second consecutive hike; retains ‘calibrated tightening’ stance - Fortune India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOWlPVnBDT3M4eHRmSk5QYXVGRHQwLUlFUDhibXdPVG52dDVCTnhNWW1iY2JXbmRQQk41RUgxcDJRTjg4cGdrejJpc1pOeXFxVTg5YWlocXpKNW5mOUh2ejRqMVRpMnhZdlFDb2dHVzhPUzVMc1ZaZG02d2duV21FclJyWE9BRXo2dGdRZG1kbHE0ZGpIWVJpWVdCdTZTUXMzZ1lWN2FRR3VyUFlacFA1Wnltc2l0NlFpYzRQUEFzVEhNQmhVV043SzhlQlFuNDRRbkhzakRmTHI0SlFmS2wtcdIB7gFBVV95cUxOZVhQd0Zrd1VMS1FqSjFoUW9Ec3NNeWpsUmY2NVdweWc1T0djMkdDVnk3WmJ3YWJLbkFNUk1oMXBJd2ZJSEVxcWljdWpCaXlCclo1ck93eDVhNmgyMHVlVFFyZ0hLOVhJRzI2MDQyWnVXQTdhT2xMdDZSbWxGMVFlZEtYV0FEcWFDYzJpS2tRX0FEY1VOMG1zRUhyUmlHcURFVXBNSzJtLS1lV0VHZGtqaUhpem5YUkRVOWdQdVNjN1FfX2tWR1B0a0NXUjI0Wk95VklJN2IxOGtKMmVlV1MyZkNiQkF1eGM4S2RFV3VR?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4553",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI hikes repo rate by 50 bps to 6% as inflation breaches tolerance limit - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaWtveEF6S2xLRGpzR2xWY1A4RTc1THFubXBSVVZCdEN1YkszVHVpSVR5ZkVoRklkSGlKekxlVWlBdlZ0YVdiSDFYTkJJWTZHNWpoYXNJSHRuNGFHODhaSnJUOFI0UGJuNzFnMHBvdUxjSVZBUXlGbUNVUXpUWHBCUXdHVDEyWDJaYVcyYjU2WFFKSmNzSGFSZGY5NXIxcWdsME5MbFIzMDU0ekp4Q3pNVElTMnhOQmE4bUt4bEZnc2dGVVFOWnhFREtzRHYtNGQwelBzeEVBMEdjSnR2bk9YMmtxOThKSDQ2UVBhbG9uY9IB9AFBVV95cUxNSEFlLTFpT0JXNEZuQ0cwMEZPWXVrRzRHY3Q1dm1oMl8zTVFMODg4eUN3NGhWXzdfajNnT1pyQVJ5ZGNOc1VxMlNMUTA4VEhhZ2dTUzFYTklqZmFvMExBV2FqMkJNX1F2bVpJNGYzOFhnSFY4RkFRWDgyNmZ3QXpGY0htaWNjZWNqUTU2d0g1R1NQTVQ0S19GQTg5U2NkMnFHbUVxakVNZEJ1R01lSkxQU19tZnV3REtuM0E2eHBvdXZlMF84VkN1NXpZODZuZU5CbkZ1T0Rxdy1ib0pvWmQ2ang1TE1VdUJDNjV5bndRS1dyb0pf?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4554",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI to allow banks to raise funds via general-purpose bonds in India - BusinessLine",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQczlnT09iWndUMENqcmhnZXJ3RXpPZG15ZTY2a2c4a3BMMUV0OW5uYWo0OUtOM0x6QjhmU2Z5NTJvLWlkSmk4ZlBtOXhXRW5HSnd4aXFoUmxZd3ZQdVdoaHJZS0tOQXJKQ0YxQ19Mb1VGVEFpUXRRaHJVVTBabk1xM2JTdjhERm5ZalZpcG5RbFZnT1hUVDI1enBtTmVnNDV1M29McE5GVzRpd1N1X0lzWEM2Tm52Q3Q5WUpOQW4yaWVTLVVZU0VuLXM5R19KYmptbDR5c0k4dXdmWmM?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4555",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Sensex, Nifty recover early losses as investors await RBI policy decision - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZmROQ3pRYlYxcS1ISmc0c2czOTZYLVl6bjR5cVFpeGFNZnNFMWlSYmlOdHV6SDJRSDFScWdhWVBYYU9QZl9IUWlfbmRmVDdnbTZERGhUTlMxR2VNME9yaTdtTHNudFI5X2VPaDVQallUSjRNUjJCZnA5TnFGRkloM01OVE53Wk9XdUZnMTlXTGJiZWRtNzdYNkdlZGtPNGZBYW5ndTRPUWgzTEtXOXlLYV9DbHdQSndHUl9hNDBKVTNYRF9ad2JjSzA3WVNqdi1UZndiaNIB2gFBVV95cUxNQTlhc21Va2lNZ1lVN2xkdWVOTkJvd256LXhPUU5XdGN2UnlnYWdPZ0E1NUN2VG56bjJKSUhfS0w3MFlFU3RqSllqaG82VHBYdmp0RjRhNW90U2doMEhJSGp1azlhcTNBam9LOTdDV1JQcVpQV1JDaHZTcHV6cGpJa1VZUDVGNWs1ZXFjZFZrNHhUMEVWcUN0ZEQ1SENVeS1jbXhwTlBnd1piczhmbWFuRXotZmd4Y2JLLTJ1bDUydGlMSjhZWHRub244RmdRVkIweWhfTG1BNzh0Zw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4556",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI raises repo rate by 50 bps to 6% as inflationary pressures intensify - The New Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMnZXNjlCNWhhZmk1MXI1ZmpfdTBrTEVIRldoazlGQ3BNeTJNXzZIeEltcXdOZm1raE1kbFVIMmVjcHVvbnpJQUxUbnlXVjFHTXd1M0FqTEZZTHpsRGtaamxIV1ZJcWl1QkhXR01pRURRRndETkljcnUtcGVKeTFfcWdIY1duVVdCemUyNjc3SEVRSm1lWkt0MURYQU1wdEpoMF9fVHVZNE5EUE1NN0pKbWhNN3JsOUJQUEdiMTF2MlVfRXfSAdABQVVfeXFMTlo4bkhScTJiUkNaYXB5OERHMlZYUXRSYlFqS3VVblJEaGN6OFZVQ19IM3otLXctbUVhSGRCdWt4bTZuY0R1aGpieWlDTmN5VVhMMUZoVmFVM3MxTEFHeXBqTUZqN3g5aUlKbzdPMnRQbXFqeXdPX3NaLTdFeEdCekpfcjVVT0JYY2ozQ09kczRzQmtnTnZIOUt3LS1NbVAzcnpxUDVGSk12OU1sMllLYW91SThwYmRVaWxxNmJhclJGSGJqbUdtVHpDanFsbFNmeg?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4557",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Reserve Bank of India raises repo rate by 50 basis points to 6%, home loan EMIs likely to rise - Telegraph India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRXJSdEljRW1mbDBSZF84Vzk2X2UxZEw5ZFF3VFdpa1JRV0ZZNHhjNzBsSHJkTkpZU2hlZHprY0lJMXo5QjB0T0UwcDM5d3lJaDBXRjF2d05DWDBFZXY0U0V4QllSM1pfVkJFOWZBMHdCaHdwT21HUVV4M19pYUgtYW5QS2VwVmxfZl83NGJGY2VaclFDdzN2Ym12Rk5oZ0J0WTFIVUxDZHBFTGdvY3RZbTBKM0ZBaHVNZWUwdkctLTl4VUpwN29ial9icEFfa19SYjBtUnpn0gHbAUFVX3lxTFBtTTgwclBKZXpFMlBuN0lGRWFnT3RPdUdtYktueE1wbDNiSmlGQm5RVlRCZnlVa1MxaFUybWJHbU5PYXhRUGZKMTJHb3RtdDM3N19XQlVQUnBmQnBsdmdiLVVXaHZHY0ZVTl9NXzQyWlI2LUdOcjdhVTUxNE5yNmFSQzdJWDdnY3d1WlRiVG5GNUFNa2Yxd0pfamtkOEZXeG5OeWh5REgyQnVsQkp6WHFlaUtsX1pMdjZZdmd4LVN5QXNMS1lmZzktaUxRdWxvWUxwaThTOTRqNG05WQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4558",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "CTI Urges RBI to Maintain Repo Rate Amid Rising EMI Concerns - India News Network",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVmxxRWVSOEJhby10bFhMeGZNWXczZ3Y4UVVvbG5kUmh4Wi1RNmR2ZTFGaVI0RUZ0Y3Utbld2ZW10NXlucVcwSjRtZEpSNmV6NFBfV0s5VnVFT1d6Q0l6RnFjUURoLXFjc0FpVDFzY0FqS1dpUEV1dWlUOVhsM0JqQjQ5bzhVZFJnVFNPQmJIdnBHU3pyZjBEaWhyYlFZRVBuWWY4Yw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4559",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI Monetary Policy December 2026: Key Decisions on Interest Rates and Inflation - India News Network",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU180cHlIVzRwRU9NdWNEWnMxNDNFWnpXc2wzbVJsM09MUmxKUGtyZ1JsSnhtcWlFZUV5b2ZIc2lybUY4YlVfZHp4WUkzdTVIUGJ5SHhNR0pWRWlRc01qczJ4Q3p1NVQzbzY0ZlFUWUwweGMzQ2ItNS1UUi1vYXY5SENRWGlrU183Ym1NOTExZ2Y3V2t4YjhncUwwU2d2YjYyOEduX3pvLWdLQmFtckxDR0VhTTdDcmZy?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4560",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6% - The Hindu",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDJod2NmZzR1RWZlU0tjcjdlQUUzSVdCQVA2QXBpMno5RVFNTlF1bHY5TFZmd0FFeG9yUm5XRVVfR2dWNVB2Y3dkdkdVMGRQZW4tNTROWEl4NGEzQkdpV0RzaV9OQTRfVXMzQUY5aFVoRTNGWnpXVUEyUU1BbFNYZlp1MkRnQm96ek5NcFE5YnJhZG9RNko4NGlfNmpxME9fbGpiY3kxX0ZUWHlpSFHSAbQBQVVfeXFMTTk2N1p2MDc5ZEkya2Q4blV0T0JFbjZrT3ozM0dBbWI4ZVE5Uno3dXJmbDhCZVRLSEUwb3NXRlRRdjFnOEpZZFhwMExIcDlFZXgzRjVpbGoxQTBabXZ6NHkwRElQOE1kdUNobUowUTVvbkJmT3N3UjhfU3puaUphcGlWbnNjYXAzdV9Rb2YxRHJ2YlBzTmRuSFpSblBYanBRaGl2cV9fWTUzZWFWc29aMjVoSEdF?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4561",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "INDIA BONDS-RBI's first outsized rate hike in 4 years drags Indian bonds lower - bfsi.economictimes.indiatimes.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ0htcGtyTDNJYi10cFdib2VhbWhlT19GT2FmTlhYLU5abHBkaUdTMWJyZlVEcHhfajlDcEgxWFAyRnRKUW9WM2hXWVFNQnRLcnNmdjJPcE05dWZZTnZ3ZjgxQzdlZWVFbHBaN2FMSUx3aTNobmljb2lPUmZ3dk5jbV91SFo3cEFaUXJRcmlyWU1yanpmSUV6U3ZCM1p6djEyT0ZIY0dvWUhQQUFTMldZQ0x6ZlRjZ3VEclhUcDVJR29rVVhiQTRJWGlEOVd6UUh1eURvNtIB2gFBVV95cUxPYlFZYlBkS1Q2NDQ4eVJVMTcyNExDZHc3WGZsbktNcktmLUQ5NTI0U0ZxQnA2UUM4RFJDX25XR2hJMnRQeHRZVnNEQTN1UTVvTk41Q3JFT1hfUlJleE5YYWZnU0pScnJrTGFUdFYxbExPZmFGNW11SjJuSm9FRG4yRERzT1VDSFpwSUFqam1XNEZMaFZ3cFNmXzZaQ3ZjcU9BZVcwaVpiZWx2bzhfeU05WWZaNUNOWWhXS2s5MzAwY3NTcGduVXlVZDRwMmFPRlJ6YlZlMU02RG96UQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4562",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India bonds slip as market braces for pivotal RBI verdict - TradingView",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWmVnTGhGSFUyTE91MEVYWTMtSk5iVzQ0bkVaZU5IR28xY2NmcVZHRmpXNGZmeW5MMjRxMlNpaTlMY3BHbG1iTExhdDd6dUNIUmJxYkJyZTBfZ3Ezck1oQkVsaE12cm5wQWVLRzF2eDZOUjNkSGZvQ2h0bjA0eGVqckFLeE03UnMxTDZSY1NGUWxkVUtvd1dEUzN5c3dab0hUWDdXb3Y4VGRoTDZKdTg1Mi1VVHZDcEdlaVRfREpqcEpBSUJpZ1E?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4563",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India raises key interest rate by 50 bps to 6%, above forecasts - Anadolu Ajansı",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUTl3SndLdm5YOUhPVFd6bVJOQzQ3T21qdGZQVGUwR1owRG81U3VQaUljTlpNMnpudG0zTFVVZGpSbTdOS25Vb3Q2RWo3eTc1TGsxbTZHYmJBRWJqY3FzVFY3UUh3WnNxdE95WFVMcUVManhZVkFrTDBnZUVRZUZ0SFBmQVZhYUVxd1pPOURyNHl2WG9HN19oeGk1SktHVC1wbDZUUw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4564",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "RBI raises repo rate by 50 basis points to 6% amit rising inflation - DD India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVk4N2RPU3Z4NDhPZkJ3VTVpcUlaX3N3NFJNYmlpYnNZZU9kWU1sdk9BQkRROEdSUks1VW5lX0ZvQnRLSmZnTFFRYWFYT3BJOFM3cnpzZElmbVZhWjFMX1d6d0pfb1BicUhORlh5QkFaZWRpb0FyS2JsSGdOSkNNVEdrcTVGWFNrdVUzb1FVdTRXWm9nbHNRNl9TeVptQQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4565",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI's 50 bps rate hike: How much will your home loan EMI increase? - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTkUtSkxuTXozZGgyZXFoNjFWMEVCR2luRFdFZ3RVVl8wTElBZDNSM0d0WHYtU0pGNmdEMGZYWTVTcWxXZXdNYmJ6U3pkMWU2aE8tLXVYaEJheWw0a05LbUM1OEN0VDVXR3RGcmVMUmVfSHhSMGltMnRwdlN2ZUJaU25leGhxZXAzWHZpVkgwU21jZUd3TkFKQVRReGRGclM2YlltVkt6YjJoUnNvS3RodDhLUFB4ajdHX2wxQzQ0ZzRrY1QtUWE5eTl2SmNjZldLdmp2dVpaLVlLZ9IB3wFBVV95cUxPNGU3WUQtVFlFMmJHM0RodDRkR3lzemN0cjJMbEIwd0J4NXhRcnNsVWVpbnplSDVWaERYMEdsZGNUWllmdm1PQmR1c0FyVlhzSGVmUFBCZGV6TzBjU0N5RXpuYURnODJqYmF3SlNnQmY1eU8zU2FiMThtdzcwcUJpVExfQjlaM0xrMWlaSDhEdkRIT1ZsX2NkUEsxeUZHM0pST1JiOV83cXlmRS1sWlZiektmZDRMVWRJNHZFcjdGTTJFYkt2Mk13dGhidTM3NTVFd3Fxb3g5eU1pWHlrTGlZ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4566",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI raises FY27 GDP growth forecast to 7.5%; inflation seen at 5.3% - Fortune India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHQ5dUpNaThBejJPdFE5MVRGV2lGak1qQXlQaUdlT0dCYWc5dnBxamRObjJCSEszZDBrdzlpbWlJdVNiZ0paY2hQNElCZTRNX1JNTzhKYUloOFNlOEI1WUI2UTBFTEdjZEJ5by1FZzQtejhvMGlLR2RGaUczQ1oxeWF3LTJzMTJneVd0bGNWWTVVMHVYOVhmVF9uMFVUYnFxMkV5enNIcWdITmNtSFNLMjEtSlFrSHU1YVpGQzM1ckbSAc4BQVVfeXFMTmpTSFZDNVJqdFZYZUF0VVRQYkpYZTYzQWV3Qlo5RVJEQ3ljZ2VjTVl4SVlhdU9hLVpoZXdrVDVRMzBEOElWN2NoVHNJOWNZMU5zSEl3NUFMUGlGNGJQSHZMcFc1ZThiY2RFNF90T2paTWtUNVdXcXVTek1Tbk0yejJOdmtwNzM1WHFXMjIxTHcxY1hEbFdBc2FsVUlhRFdzSkExMWhnYnlUdDN2S3hJUG5Takxfd1lWT0lOaFN5cW5TRm1fazhDbXRTbTNuZEE?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4567",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI proposes general-purpose bonds for banks to widen funding options - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnZ3WktBSElIOTZTYndBZFpycVg0bGI2TFdoXzM1ckM5MWZsdmkwalBSRjNFbmlWOHN6ZDZQWVVLTXBBOHZ3dS10YWswSFo0RDRyMjJzcGE0Ny1nOU9JeDljZTBoWVJBek9BZ3FHOXdBQTM1Z2U5SjdJMl9NZWdDUF9IdWdqSW9oQ0xZT1M2MUd1NzBYZXZoSkpfbVk4SXZPd0VLbXVaWWFKZU14TlRQVmxvdFdpQU84N0d0X0F0dnZlZkXSAcgBQVVfeXFMTml3cGVyQ19TenhVRmYyWldSWktKRGl0Xzg5djdodVcyNW1CaTVwS1ludzExdDRfdTVTVEplcHdXMjhodXc4YTBsYnFIVnQ3aFYzbHYzNUxxbC0tTzZ4NENkSmxNSHE2Rm5VMjhhdjVyLTE0cnJvUmdKRDdmNjVsaTlqZUFTTGZVSWVtS25nZ0JxSThodmVRaVNwM2oyZE1MdExJWmZWSUUxSTZGNmltbVFzZGdPY3p5eDZnaE5YSlNaTFhyYUVPZE8?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4568",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "From inflation to global uncertainty: 5 key takeaways from RBI's big rate hike - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ0tNcVNJZFQ5VEtvRzJnc1hpZXU5b0lFaUdHQWdfQlppbkxKb2s0MFlPaUpHSVp2a2VndXZSQk5GWnFRYTc1b2l1XzlzT09sSlA5VWQ1cWlIRklkSzlHcWxmMUlhUnNjTm5ROVA5dTVjamZqS0FtN05TcGxlbHBGMW9QdmF3VmRrMnQ2d2J0OWRwZEl3SXNhX0dZWEhuaW9KQ1NrRTdMRkpxU0dLU3VjeG5lNHFnVVlQc0pmMjVFdlJsTFExRXRwZFRiNnhhSC15eE93dWJwNER1RUdVRWfSAeMBQVVfeXFMTWtiV051ZkYwdkJEUkRQTlprNDNiQ3pnYjYwZVE5Rk5wX0FzS1ladWw0NE5ncG0yeTVucmhSaU90Tjc3OGljWlZWcGNGVzh3a2JfYUFaNEdJR01fTUhPSkJzUWp4UFd2UVdibTF6MnV0NmtiaGg4dEpSM3ZsVmVxVGgzVmJPa0VpY1UyRGJkNk5mR2xSdk5vSUo1ak96ZlhFcFZ3dURwQmJGNE9FSzE1WW03T2htSENJYnRhNDZiNHVzdENidzZtM1RiUmJsRGxQc2hIZ1hPazlZS2NaQjBNTkwzd1k?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4569",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI governor makes strong case for active exchange rate managment - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQX1VJYlJ5bWx4Y2s1QzU4Z1IwTm0tajVlTURoVENSYndzbi1paHhlQ2tkenh0S0FnMkU0RzIyRlo2WFBlcTVDUk5qcDNtRGVTMGNuS201dERZRVQ2MC1Fakdid3lNOEJJdmVLOFNOYnM5RW42V1NXckhhTld5Mlc5cEhlLVh4OXBtY1NsQVF2eWZaWFAtb3ZxMmdtWV83TGtlRTFieXMyZ0h3d1J6el9xeWl1Y0hWaXh5SHhjMFdRMVRIRnJibDB1OGtlNVZmZVlDS19jT1FadW0wem9pRnpTdDVicmtFWnJQVUo4Q1VPT3dwWHE4bnAwQ2t4SEVqMEVfc0tjMVd0ajhCVGlSVnkxWlhqekJTVnN4Ml9jS3BjZHhtMzBBWjRTTDQzYXJhX3Q3dXdscUdR0gHrAUFVX3lxTE9aNXQtakJfWnVpZ3lmWUtoa3RXaTVKdmZtNVg2ZFFoUGFVWGtEOGhfZ1Q4alRWcjlSbndvOXQ1a01lOWFBY1FXanpjOTRLY2xRNFllN09XWi04dk1paGw3blJvXzFPQ3JndFVjc0pXTGctVUdNenI1V01KRi1LNWc2SG1jeFpXNWcxNkZCdTFhSFcwRnlzcGJ6WWxiZTF0dVBTRG9nelpoczdTd2dQZmowTmlpUzZSVTlzQWFSR1VINHlPUGxOTGNUN1V0T1MtTFNqcUotQkZRcVBrbGVYQjlnSERtRGtKaWpqLVk?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4570",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Quantum and duration of future tightening cycle unknown: RBI Governor Sanjay Malhotra after 50-bps rate hike - Fortune India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVUlIRWxhZzE5YzlFenB0VDc1RXdHVVZIWDlwbnd3OWd3eHZUaXFrbjBJb3BfdkxMR0JFSnpwVmMzNi1rV1NiWnhfWHBkcllFbnNXMVZQTHBudjNtOVJGLVpob21Ydk9YNEZVTHg5TjJwQUR2aDhhdHNkNjZEbzd4SnpsdVZ5Mmo0ZmhaYzhxVUFNMFBXWWtndDZUbUNaTzdta3FEN2dvelNkamNZVG1kbGdoZ1k1UW1KSjJXQnpOU1FUNUpzamZLTlB6cmR2SmtGdFhkaWE2Sl82eU4zYkkxUG5XTHAzU2c1dU4wOFZUbVBYWkZqZXhBNzVOd3bSAYoCQVVfeXFMTmVjMEpVc2VZeWJmcWxta3dLTFR3RUc0VzdCWkFJc2lUd0RKYmRGUG5ieEo3X2d5OGF6dHBXeVVZSXcyWVV5T0ltMFF2SG9oMkVQdjhZNkpHN2ZUTDBCNkRtMFZwZ2ZWNEFyT2szZXNhZ3k3R3VpOWxFY0ZzNHRRdUVzUlR5UWplZDhtUllFeTNsdEdoYUZ0YnZhY3ZjT21LY0I2RDl3N3FSdXB1R1Nsb1RmWjU4MG5uZHRpWkNDQXpHWG1wdHoyQTRHbFRTOEJoR2pXZjNtN1huV0ZZM2cydkRGQ05NaDhqU05KdnJaZTllMnlOVW1maGYzMFg4dHk3WU5oWFpjNUU4blE?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4571",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI raises repo rate by 50 bps, hikes FY27 GDP growth forecast to 7.5% - The New Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmNGOENQOWF0enZzYnRWcGpNeTNpLU5FMUY5QTE1b004OC1fTFUtRENiN0h0M3FFS1B3SXdSc2Z2Zm1OcFZIekNGc2J4Q2RROFQ0ZlJwQ2xMcVowRjBjZnJYR2RJY1h1THI5RTI0YkQtQm1YdGJ5cXByY0paWFdSaVJCa091QkhPZFhQS21hM2M1TVBDNWFuajF6NDFPOUtVb1lwV3owYm9kb2VyYTgzelZHdHA2REpMcFhpMmhB0gHLAUFVX3lxTE5GV0dwSnN5ME84N3psX0g5Q3IzTnEzaGRqMTBMaFJXUzdVMm5XbkRUNEJzYkhYbTFBYlpLWUktb1VWamc2R1dsTWExbDl5QzAxY3lDU3lxTGtrREQtRF9iSUpZM2dfMHo1UERZZmxoXzk0cjJfRDZ3X1dOQ0dHQVRHTEs1TXc2Y0MxMk1hUWxlcTBsVWtpYzhjOUM3b2wyOUN1YjRtaDFfLWhzQllFSFFLbzVMQXFqYUZXTDVhUVFDclJKZEFnVklfZlM4?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4572",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "RBI Hikes Repo Rate by 50 Basis Points: Key Highlights, Inflation and Home Loan EMI Impact - India Infoline",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWDNPNmRFU2RBenB3VHMxOXI4S281MEdfY2YwT0xaQy1za1J5RU9vc1IxdkJjNU9lUkUySlRPTFp4Wml4by1GU0lBV3hNTGNYQWpMTmVOWTlsZkZWRHNjSHpXa05JaDkxUDNNZEFSZnJldVA1d0tFRVM3MUt2OEZyZU5MdFZiTFBnSWJSWDBRT1o2VHQ0T2xMd3hXdHJXU2hQc250aGdiWW9KMGVoYTlvYU1DUnhaSU5QS1dSbDYwQ1VEQWc3aDhmSFhKaw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4573",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI MPC December 2026 meeting: When and where to watch rate decision live - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRGwzX2hoOUtJNDVFN0hEMHA0Vm5kejRTVklsS3ZhYjVxU0Z1ZTNmNXdQMzlBaU1qUl9kZG9kd0R6aWZWNEd2bl9jS2d4aVd0bTJZOWFaWnFteFB0cTFZUlpFYUVfYV9qRTdZbTNjRWRnWEpZa1YwZDRxWXBjZE96SXBqekl2VUtGSWdueDJxUGNacDdaZzVZYmhFdzRySVJCemVwVnJqdGc3UklCZm50cE92T2UzTUs5bnhvYTZCcDJFUkVoSWpJRU1FbUk4NS1TZ3BHSEdSb9IB3AFBVV95cUxPeU10bU02WFBtUTlBRU9lb29EVm5HTXh4NnZra3pjbURTWGZrTTYwYWwxVlp0ZHl1c1lyZDZtMi16RmFQc1dEc0YwZkdYZElYell2NEZwckNuRGkwVlk5SExjX3M1TllqejFsdC1yS2JqcC1PRmNzMGhuLTFHSVdDbUM1cmxjQTFRQ3d4bV9uYnl6S3hZbzB1Ql9HaXVCTU9obEtVVnliaXl0a01pRWt6MTlReHUtTUctNWNRekt1a2hOQm9tTjcyZFJKa2sxWC1zQV9PM0hWMnViTHhk?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4574",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Rupee rises against dollar as markets await RBI's big rate decision - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX2VOaHBfTlgyal84SzZxOUVLV3lPODJsak5kSXF2bVdTZTJwYzZmdnY4TkJCdEUydk0tV2JxYTdBQVJfUldNcVVuTDRGUUU3Z1Z5eV9jNW5JVE9NVkNFWE92bGhrSng1eUVOVENVTm1EajR0MW1oSFZiUkFibk5OZURHVExYUWR2OS03N3VaSThQN2k5cGxzUHotWG1pMXFYRzA1OWhiYTV6RWdsUnMxYzNIcldLYUxoZkxHSndTRWkyNlNpcWpHTUpaM1daVWFvT2pHQVJnd3BxZWUyck5FNnR2SG1sTDTSAewBQVVfeXFMTVg0QmtIMzg2NmVwb1d4UmJhc1NOWTNsYVJkSzRKUXRXeXZ5M0VYMnRWZ0MzVDNUM0xnc09tQURqY1FteDdJck9LWjlBUV82VEdRNThmUmZWdjl4VFdXMnp3VjdwSG55bl9JZkxpZmlHNWhjdHpnMHhLMTFWU2c0Z0RULVBuMkFvUGV1WlBaSWVJY0JuQjRacVNyamZMLUVtT2lEYkUzY2FudVg0MlFIZG5FOFJrbHRxSDRCMWNZYXFxYUE5VXhmSkF0R3J1Y3RHbXIwLVpQTXJ0b1JUcFJ3ak8yRDBFTV9rZS05bWM?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4575",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "11:11 | RBI's 50 bps rate hike, Bitcoin's slide, Starlink's India launch and more - CNBC TV18",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaXh4OHp2SzlVU0FUcUl6bGlkRGtiR25HWnBxRlZnOTR3VHBTdi13aVVnVzRYY3BwY3N1SG9FUl9yM1dYSzdWS0xuenZncFRCemkyRFUwUXZkb1FYbzlReVBiWXlBQXdWZm5nQ0M5TUI4UG1Db2xRV19KTEZtcndpcmhocWdzUk5VSkxxal9rWkxSSHgxN3FFZ016T29USHlpcXIwdDZaaERZdGhmWmJmN1ZXTjhpVlhJcmRwMzBNLU9BZ9IBwgFBVV95cUxNaXh4OHp2SzlVU0FUcUl6bGlkRGtiR25HWnBxRlZnOTR3VHBTdi13aVVnVzRYY3BwY3N1SG9FUl9yM1dYSzdWS0xuenZncFRCemkyRFUwUXZkb1FYbzlReVBiWXlBQXdWZm5nQ0M5TUI4UG1Db2xRV19KTEZtcndpcmhocWdzUk5VSkxxal9rWkxSSHgxN3FFZ016T29USHlpcXIwdDZaaERZdGhmWmJmN1ZXTjhpVlhJcmRwMzBNLU9BZw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4576",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI’s outsized rate hike to check rising costs, GDP growth forecast raised - The Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZENSN3N0czBPZjdHU3pRWGR5enBIRU5vTkJxVzZINFVPNWdMeDIzWW96RjVVQ1hTSkJXY1ZrN3E5QnRrV2V5QUJmZkZXQ09GV1BfSkJhV1R0ODl0RkktWUs0eXZxMldHQ3dkZnBEbjBkYUVCYVpKekV2Y2djVE9wcngyMUJUZ9IBjAFBVV95cUxNWW9OalpnMjE5Mk5qTzRWWnJ2N3FjYUVVNjkteXZ4amZjWEx0dmd0ejFUQUowUlhXWHlFWmlmR1YwdEFnd2FxU25HcFlPcEY4RG1TVVp3YWZhRTliXzNHTWhIZ1YyUlBRa0hnZEZWYXlTOVNlUEY1bFpsZm45YzRHQWtaZHU0OS1oaVNsYg?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4577",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India targets $1 trillion in exports in current fiscal year: Piyush Goyal at Global Technology Summit - BusinessLine",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeGs2MXZnUjQ2dGNHa2JMN0FXR2tWeElOUHB1YXpLc3VweDVwM1hwUFFvR3F4WXhLSEZEa1RMdzJ2Y2RqeHg3dW5wUG93MUZScVpBUThIbHgxSTZvUF95Z1RoWkU0V0VSUkhDMXNVSVdFNzVRYjF0RVVsczcxU0Z5VnVBM3RNNTFWY1ZOemlENXlrWWRWQVVKbENqNDFEeUVRSTQ0VHFyaXZuSzBSdkotZEx4QWJMcWdzZGVZcG1nZDNXeVFTb05hWkdhMjkzSjRlTW4zTmJIcjhYbENnRkVUZTVZaE1KWHZxRFAzRjZVVnRKbUJTenRz0gH-AUFVX3lxTE9OS0dmRGRaaXpoNHpyWUE4NjQxY3lSUU5od0FHUU5DSUNhYmNMOXcwYXVVTmdxMHFBS3lJTVlCcjh5bjZpOFZpejMzRW16cHZzR0xKWUhzQ3lGeU1ENHZadXQ4U1ZCR3k5RGNRNUl1NVdHOXBTNkVLWnVVUy1RWlF0SXJpS0JITllVOVNPSjVjVUhqdmdqdHl2YTJIdGFka1UxQmZ1TndZMDdQelFoM3JDMk5YalJST3J0YUh0SDE4dUNZd2tMQmRkRmFfOWQtWEg4Yml6Ni1JcGdrdVJIX3Bud3Q2Yl8yNm8xdDd1WGlyWjRaSGFieGVTd3RCQWxn?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4578",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India needs to import additional 3 mn tonnes of sugar, trade body AISTA says; seeks duty waiver - Daily Excelsior",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTDNKRFBueEhWclk5OWk3SThTYWh6NllZWlNXUFNYa29yLUdiOFBSa2owTDlVM1hhUUhHbzNhRDBrRWRGdXdZNFlUb0FKRlVzVVg2ekw1QW5Xbk10YkNiTkRseEFzdUt6ZFpTc2c0VXl5VFhCNUxINktqZkZfQXRtbnpHR3hMSFpoYzd5NmplelcwQXlNcjFvbFQ3dGFYZXFkR05VTkVUWlU0Z2g3VFRmZDlnMS16d2JDd1Q1a0dwLXZteTjSAccBQVVfeXFMTlVUVl9FaTVkZ3l1VG1fRkl1bTJCdl9iTDcyLU9Tbmx6VmdwcDdCUnhZbEVDYTg1SHhCWUc2QlFnVUsyTFBONUlRX3pFbG5qRGRqckNfbmVtR0xJa2doa2pnelVrSkZPbzFmLXFiUnp4M3JfbFBHdmEwYUZ2dlNUaEdWZWlyNms5cjRoTG1qUnNZS1NON21rcVNsWGpIeEE3QW1rc1FmR29uTmxwQ0J0czJRSnJHWl9peGdBWjBKYlA0NVRiMFBkUQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4579",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Why RBI went for a sharp 50 bps repo rate hike despite strong growth - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdUVMWFVkQlVHeE1HTmx6TkktaGZldWtXSTZpLUFIS2RpVndRdm9ud3pzMGk3TTU4N1Z6VG1uellsbkc4Q25xSVhoa092MG1SYl9OR09IWU50MHpMR1VqU2JhYk9nNDUxc1lGek9YTHk1OFZOem91NGNfdXJhbWlVdHFldjhBam1CSFlyUV9BYUNQSlZhQXJlbFhZcGtSRVVLdUEwcVl1RUg2enpLT1B5RWhvSFpPcFhNM1ozdjZSMkFLRlQyXzBjeDhNdTJ0NHPSAdQBQVVfeXFMTmJSZVpyQThSX2YzazZELUFManB3Sm42OEFrRGdmbmx2dS1LeDFkbVFBaEFkVWtUb3NUSlFLSzJDZGVsMUZxU1B4TVU4VU9ERzJnbU1RSTgwOGd4RFBpWWlITWx0SlhDMVZhTzVPUmtyOGtZT3ZpOGdMMTFBMm9EVTR2YjBSeTFrOEF2SUdWcnlsQ1pxNlVPVGMzb2NLdVcxZDRIbzExSWFFRE94VkJsZ0VLTkpSRmlYdFN6SzNIT1dUbWRfYVY5dFJFUWwxUTl2aFpXNXQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4580",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI MPC Meeting 2026: FY27 GDP growth forecast raised to 7.5%, Q1 FY28 projection at 7.2% - Moneycontrol.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSG5fX2J6aWFiVWRUbGZ1UVBjUV92d09OdlFxdVZSNHlrS1dHc2NuU0FlQlFpbHhST2ZrVy1TcklHRTVUMmpGTHYyQlJtTE9tZDlFMUpqdHpvd2M0eU5iNW1yTzVRUVdNTWdITVJEb04zNC13RWlnQjZXWTQ2MjJxYU9lOFlraFdNY3pIQXM2cmtZa0J3Nk9oQWt3QWhPN0NvbEUyekV4QU9ValJDUHdZUm81X2RKTFgzWlNoc29OZXpOQdIBxwFBVV95cUxQSndmNExXTlkxaElOS1duM18xeG15SDBFYmlfQ2pEX0diNWhmWjZJYjhnc1A2eGVnY0dFLThBR1RUd2s1czBIaFFOSjY5RVNKYU1pR0prLTVGaFR4eGxnejd3NTA4Y2hpZTZhTEJOcVdESjdIeHBJSzQxU05NaUhPOEFyYmZMWUgwYURjcUN3RDA2NkZaM0QyT0h0Tmt1M3IyOWVMQnp6Ni05LUxQd2o0RDBEUVBReVhFVXY1NDM1aDg0YllqQWJv?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4581",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI bites the bullet; raises repo rate by 50 bps; hikes growth, inflation forecasts - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSkZjc3Q2UjJxdDMzQTZYWHdTWUhxQ2FXeHBTY1FRVXdvdDNQQy1qN2xTT0VWSnRVcjU1Yy1yNXBHdlVSc3VNOVRaR2R2TkRQcmlSWmMybEFCVHUxVXh4OE1Ob0N3azI0a1I4UjUzR1NsdmdYb0hVYkljRllXOWl2RWlhSjZMVVU0VFFUd1V4RTQ2czJERjBpQy1RTF9CUWdkMzRKRXVoUzlvUmRuamZCRnhGV1luVGhISlplNlo5OE5UTDQ2eHpUdm9ZRzRYT0l0NnN0eW5XV0NOOEY5djNjbG5RYXc4VmhyRVJXOU5mMEp4QmVhNTBlRFdn0gH_AUFVX3lxTE5mWmNQVTVVMGFJX25Zem1aUVZoSWthMVRPdWtxMVhVQXBVZWF4NlBnNHA3cXJKaldZcVdGQ2RVeGRfQ1E2NlpiQko2NjF3c3VpY0dCSnpOVUZJeE5mTnhFMUk5TkJ0b3NQLXF0MzdkX0tsSGJDUUtQLWwxRGVUV3JkSUFSSG5ha1h2YVBEVmFnM2dIWFRFbHhEQWNYcDNwSXN3OGxoY2x6Q0hXRmQ5RzFEaDUyNk9nOXUtOTdnYzE1ckMyQnZFNzZxQnlmYUlfSENHU3ZyYkFMR3BoNjBzcVpmTXpmU2NCUFhCcXBtNTV6M0hmZWVZTmVqTVhYbjVhdw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4583",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India's foreign exchange reserves fall below $700 billion in week ended November 27 - ETCFO.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTldXaUJvc2tWOU9DSkl6SGV4VTZLenp2alRJNEUxdUI2RDB0TWxFODFaQVlTYkpDNUNlcG9KcjlWaTVTQk51bks1SEN2ajZFZDBPSlFuN0gteUNqVXdHME5BWkFSSWU5aUtFc2J6UVhMTldSVTV6SWotbWhZSm5PTGRXRGkyNEdkVUJHM0E3a1dXWXAzaXpneWFSZnpoQkZQc3EyekNkNWtaczlHSk02bzlQMkpubFNrSkl2WWJ2ZUQyY0Z4YjlTN3F5NU42R2huZnhBMjRlUkt1Snp5dUl5b05CV3Q5OEtRcGFTRVkwRVhYLVlSYmRId2xEaE1kOTFaaFFLQ3BjWWNwS1owMnFJVDFJeVNSSUJzN1HSAeMBQVVfeXFMUHN2dFFkREFnZ29kQVZWSHZRV3k0WmFrd0MtS1RidGprX1U2N0NSeWZCaG9rZFRGRmxQWXo1UmhhbGVxLTlfVHM4cXlDS2xLR1N0Y3N6MlVvLVAyVVZzMlVNNWZmdm9MbWFYRGxPOHl6WkN5NnBjaG1YaUpla3hJbzFaVGhtWlc3WUZwR0hGMnNtZFRETUtncHItZXkxeEZSVlBNWjJZNlZwQnRSRVR5MWctUEY1RzdoUWZ3NTEyVFg2enhKN3NTSi1NZ3daOGJIeEJoS0owT2hhb19PWFljanBjZFE?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4584",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI revises FY27 inflation projection upward to 5.3% on global risks - Awaz The Voice",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnFtTG1nc3V5RGJwTUdsOVctTTd1TGRGMmwzMVVCNDdBV3NsSFZvR1RrbGsyWmJUSkp5Ni1FRDJVMEwyNVBHWDVLZHhtMUppeXdmb3RrTEpLTnozLW8wUEc1LXRaN0ZVUFZpM3ZIUzVsUFJkazdyUG5PZ0lwYXM2Q0luazFYbDVSZGNlNkR4U01uSVdLSWloU0Z4SEhwV1JUZDFfNFNvMmM4T1J6RjRZcw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4585",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "EMIs aren't the only worry, RBI flags a bigger threat to household budgets - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb254X0F2OTRGdEZ1bU85ZUMwMTFLQ1M3RENBVEF5cFZhMkRkRHBNZERPR2QyazNNaDlDczd4NWZNZ3A1UW1xUU55VWhsdFc1aWNGLTRKbHl4dUx3MER4Z3FIRUM4ZTRsQzVRdU5lV3M3ekg2Z2FuZ2ZrR084TkYxeGV6MHNpTHU3eEdoZHVWbEhpOUFtTHV2LUEtNTFHSkFUdUJZNlc2QjA2bHRSaHg4NUhaZFZPeXhHNFgxcGY5Z0dzSFVoYVBjRlYyOG7SAdIBQVVfeXFMUGxqWnhick96dGthTGFJVUVBQ3gxVlVHaTkzekVHVVo3VlgzWndMR2FWYUhMSEY2MXU2TDEzSGVWZ015RFR3X1ZrMkRZbDVISkxtZV9JdUhkV3YtREFVUlIwUzlJSzlMQ2lOVy01UW1rUEg1UVFaYTh3NU5iLUdIS2dPUmM0Zk9MMmJIc01KZ25JbzgzLW0xTVVPWUQzSk9fUEc0TzlMSkVka0lvdlUtdkprUG9wQTdSTTRhcVVwTXpJVmFaOWI2aGpNOXF4UmhKTVZB?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4586",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI hikes repo rate by 50 bps to 6% to tackle inflation - Rediff.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOclkzWk1lV2ZJUHJxbzA0eVZOZVlIV2FaenNSc0YwQmpnYmFfd3pGeE9SdkUtOTFDTlVyanhUUUY0V2I5dmMtSzFfVHNiZzZybFJmcjlxVEE0bWFadzJla0RwUy0wbXJUOVlVa0k5M1M3MDFpRkoxdC1DMldfRkJKcnJPU1J1VVBTOW44NmUzN0hfTzNHZXN6bTkyVWNTekk4UHExZVgwQXFUdVV1eTRZbk12cVZLVFF4LXdOV1ZkX3h5ak5Fbl9BREdn?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4587",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Zee Business. . RBI Monetary Policy: Governor Sanjay Malhotra का Full Speech ब्याज दरों में 0.50% की बढ़ोतरी FY27 में महंगाई का अनुमान 6% से ज्यादा FY27 GDP ग्रोथ अनुमान 7.1% से बढ़ाकर 7.5% किया MPC के 6 में से 5 सदस्य 0.50% दर बढ़ाने के पक्ष में #RBIPolicy #RepoRateHike #SanjayMalhotra #RBIGovernor #RepoRate #RBIMPC #InterestRates - Facebook",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPX0ZCVlZrVzRYZjFwRjUyWGd4UlJnUmQzVXM2VEpiWmdsYWVRbW5QMlJWcHpzT1dZSUp3WDZTdUtjbVNtZlRPWHoxemx1WUZETm41aDhKQW0zaU96d3pOanBuS1pWaHd1OGFQZE9OZnYzWG5jSFJReERMb0psaml5SHF5bmFmZ3p5Uk5HTG43SmUwM0UwM1BSQjVtQ0JlcFlRNm5NQ21ES3JMSGZ2ZEk4bklna21ZZXEta0U4enVncXFKbUxUWk5sU182bEh1eTlid09vV2YwOFRLZHZWM2VYUlIyVkhYNHE1QW5EVjBBazlBRTg4Y3Y0Ql91RjZneTFBWkpDaXpVd3dMTzhwR01KX3dPbWRKV3pOeXRta2cyc3hGZHpwUlVOYlhYM2NjeVZ3MEhXcWF2cXZBcUlLMzBJdE1SOHp5QTlBeGJwV1BOSW5jUDJTX3lYMUt4WUY0clZ3MmxfRHVYckZMOW1DaXNTMUkwZ212MFhlZDR3Q2FuMktCQQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4588",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "INDIA BONDS-Indian bonds seen little changed as market divided over quantum of RBI rate hike - Deccan Herald",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZV9YejJBYW5lRURMQXQ3SG9ybjdTamNGeVc3UmZpeWVEc1FEMWItbVdhVnBVcS1RSXZRNXBDOTV6RG5tRGpZd2xTQW1RQ2xSUXM4SFNtaXBpdldYVlZnLVdhZGhzRTRyRkxVczhRZi1XNnBRLTVlNDZzZXo0TXM4a0NyNzNsalhsX0pCcUdyMkstY0xDRHBvbTM4dzIwREQxOHNaM0FvSU1qbzh4QU5Ic0xlaFRFV0pNajVkV2V0UHdkWGNNdXZRa216YnpER25hYzI0WXVkNEJuamVDbm8w?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4589",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "INDIA BONDS-RBI's first outsized rate hike in 4 years drags Indian bonds lower - marketscreener.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTFB6R0FFbE5pLTQxSUloTlZVWDBTTDB3bjI1cTlwc2pYdFk1NVlOZTlEV0p1OHI0OUpUdTVTaW5UOXpyRHZkbzZ5VXd6b0I5dm9CeXBZbk13QzV0cDR1LUgzbU1rTWZXNEhvMlNJa0luZ3d5Y3dLcEM3Tm1RYm1EeVk1bUFhUmtueXdxUFhiWGdtWDhIUGg0LWdGTFRrcE9xWUlVaDZTeWNxZmlBNEZtOXFkU3A3Q0tqR29hX19tX0ozU05WWlRRT1JvUQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4590",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Powering the Digital Economy Responsibly: Rethinking Energy Efficiency in India's Data Center... - Moneycontrol.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRzUyUG42emZoUVVYRDViQ1gyYlJ2V1M0M2VJS0R5bW8xaTh6bTd3dE5rR09obFlyX2l2cTNuQjVfQ3VEWjlabl9xUUdleTVkWVJ1aWlqMEtEMUk3Z09TZU1uTVhLX2ZOdzNTZzBnQzYwaWg2SEw1R2Z3WFhOX19MZTdibm0zVFB4cF9NMTJTd3FNR1B1Nk55THNYR01DbDlzS2ZGbnFVOFZYcmN0TmpGM29sVnR1cXpNRFpZWnpuV2Etc0N6QTBwZmdMbU42VHVISE1OcVVCRmwzUERJWHpRNXU3QmZlak5ZaGd6c0JiRWdDakXSAfgBQVVfeXFMTTE2LUxsdTNTTWJSMHA5N1VkdndLVHE4RjhNek56Yld0bVI0SE5jMXNGNGx4REdUSzVlQ1VaRUptalNnc3lXYkJZS1Y5NzVyYnB1SUtRUklFTFBsZVl5QnF3cDV2SzBaOS0wZllVV2JfWWRBWnhPYzJTR2ZqSTJZc0pwYmdWdHRGYjFrNVBUZTZnbEpVc2pYZFB0M0trSzdRTEpQUVNuUG5penFrMkExMDZMMF9vLUR0THI1SC1NYlE2RTg0TnV4S3JrcWxIdTg0Z2RnUGFCOUlNT3hVNk1xc19UdV9IM1AwR0lMZWVHbVJBUnNCNkU0Z1Y?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4591",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "From Coupons to Code: How Technology Is Building India’s New-Age Rewards Economy - CXO Digitalpulse",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3hnN2d6aHBPMkFibFBnSkRwcWNEb203X3Y5T2I4djlJZHdQSWVEaTMya0hXeEpqVUZzVWo1VjdpTWFRZVJpcWI5NEl6Vm9ScjVkUmZPZEtBWnpSSnRvcW1rM1llVW82UWloQnU3ZHpKSGhoLXIxMDd3QWFXdExmYnZHZG5FdlowSjJEYlFNRndMSmZJd0VlY3ZHR2VKdjhJd19qYnVJb2ZoQjNtMDlybg?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4592",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India stocks, bonds fall on outsized RBI rate hike, rupee rallies - marketscreener.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUFpNRnhYNTFYSHJGZkhhM0dzT08tVHlzazlUM3RNVVVyTzlHakZwYzJjS3RidUx5bVk1SHZsaHB3Ukg4TVBWX2V1S214WnJhb1oxTEEyNnNKMC1VOWtBTHdrSzVZSUpoSkZLSDdObU81YVFYcTBpMDEtcHh5WVhldXZhS245TWVYcHh6ZUtyVVRSZVdnc3p6ZHZVYXVZVS1GQjI1bDJkZFRtVFRma0RXLTJNdU1Vd2s?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4593",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "India Wins 12 Medals at World Boxing Cup Finals - GK Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1seTRFTHdlclBYTE9Sb2c2OXdOdXZSdC1tLTJ0VzBBam5zQXdpZ3E5V3pkQ2ZNYVB6MFpNTzlIMGVMb2xhWmVFdWhJWU9NX0NZRTBvRWZtQW1IQmd3dmxURTU2TFB2NGR6UnUtcWVkUW1MQUpjZVVfVm5PZw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4594",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "INOX India Signs ₹500-Crore Gujarat MoU for Space Manufacturing - GK Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenVGYmJnTWRfVHppb1hneVJQdG5qM2ZBTExfVlp6b2VzSzVicExsbEJOTHd5ek5QTktoNnZYLWhld3VrTHpBR3NuTHJGdXV4Q3FVSjJpV1FfVFhuRUdJZ0JoUFc3ZHZQMlhWWTAwZ1BtTWpyQzFBUlJGUFYyN09INXRrRXJGWE5SWERyS3ZWR1g1bXFxRHVwd0FUcw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4595",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "Indian Navy Day 2026 Marks 55 Years Since Operation Trident - GK Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVkpyYnBqQ1JNRm5yWTFRNHNxd1psSFEzdjN0aHVhNFFuY21TVW1EXzZIdjh5U3BQblRhUHZGTGI2Z3k2WGxBa1JXaFN0T1hhYk8yVWtoZWswUC0xby1mN2VLYzNWVzc0WWNndDVvRlRyc3dqUmU0VGR3YjNnSWRTb1J5cjZFYXU3OGlF?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4596",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "India Sends 29 Tonnes of Rabies Medicines to Venezuela - GK Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNE4ydW52M0tRZTNVZVhnbGt1bkRwZThacDBaWjZpZXFfa29wNE5iY001OXpJNF90akJuTUEwdkZFNlJ5V2ZXcUFEU2xGSzB0emh3T1BWN2RfLUpwUDBfVlRKUTEybk8xVnM0MXJqZmlHRFB3d0NWRUFuSmVlOGhDUzk1OTg?oc=5",
       "date": "2026-12-04"
     }
   ]
