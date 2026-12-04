@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T22:35:11.866169+00:00",
+  "last_updated": "2026-12-04T01:59:52.439923+00:00",
   "jobs": [
     {
       "id": "job_5",
@@ -8551,6 +8551,45 @@
       "source": "Google News Search",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnlJOUNsdkltQjlHaDEzOWNtc1RmRWV2TERqWWhKUkRVYXlDcmt2a3hMaGYwZTdGZUZ3amVnU0R0NDI1MjhGOEZNNGw2eVp2TVNPMmdUX012VEhoZndRbGxHd2lsaTNpd3g2QWNWQ1BEUlQ5cG5aMVhFNmc5Z09ubnNqWE5xMTl0?oc=5",
       "date": "2026-12-03",
+      "qualifications": [
+        "General"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_4438",
+      "kind": "internship",
+      "category": "Internship",
+      "title": "India: Spyware Use Violates Supreme Court Privacy Ruling - The International Commission of Jurists - ICJ",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWdzZGJzNDg3a094QTBUelNiZWY1OVEtVUVNbUMtY19NR3o4VU1LVEw4UmEwSnY0U0x0bktaQlNTWEVkUk9MMXlvUkZ0eHAtMVNUMWFrRkh6M2IzU1I1Qko2dEo3dURva2NaQnl0ZzdWZE05T0xYQ3pmUnhDd3NUQmZ3?oc=5",
+      "date": "2026-12-04",
+      "qualifications": [
+        "General"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_4441",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "Uttar Pradesh Home Guard recruitment candidates stage a protest seeking the release of the waiting list, in Lucknow on Thursday. (PTI) - The Shillong Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObVpPRmFyNnNTejMwYkVKRUlDZjdrWWQwWWxGYjRDTGhIQjRlT2RjVEsteUdZdDZaQnhLdmM4TXBNeTNYcjNldUxhc0hhNVN3N3dDNF9zNHA0SWZqN05WWC1TUmZLd2xqeVAxTjR0bnJnNlM0VVdRZGlvNTFOS3dVVUZTQ3J3OTMzME5LMVRTTG5MUU0wLVUyX0J6TC1HLVd3NTNzWC1xMHlIRjBHSTF3ZzFnR3daS0tRNDIyeENxX3NJOTdRZV9idkl2dnJwVEJjSE1VNWItOWxsZEJZUEZUeW9uM2F2WFh1S0J5Z0JWR2hDSFAtT3pxZG9ZcFV0TlNk?oc=5",
+      "date": "2026-12-04",
+      "qualifications": [
+        "General"
+      ],
+      "state": "Uttar Pradesh"
+    },
+    {
+      "id": "job_4442",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "DRDO’s mandate overhaul lays the foundation for an industry-driven defence R&D ecosystem - ET Government",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTVJOMmFxUTBjWGFqTU1VWENJNG02QTZvTmpBbE5GdnRZNXM0S3NPVVA4ZkltVzJvS3hOd2VsdWU2VExZZE56ZTYwdU5NRFN5VDZST0laa1dCZFM2a2w3bUlXbGZmQ1pZR1V3b1V4YXhFd2dXeTcweC11ZkoyeFR2aUFwWVlZSXFYYzVWaHdDVVpYZm16LXgtUXFwMk9OZnhWc1JhWHBTRVB6VV9fM1ZyMHNpQ3dNZ2NMM2JxOWlGWXh4anJYVmJ0STdab1FadXFqODBDdC1EdTM2eFlJSmIyRHBkbFZRY2pJZmFyRENB0gHzAUFVX3lxTE42ZzdCMkZBdW9Lalo2Nnp2MjlQZ2pSZENzMHdfWkxUZDQyczRDWkI4WE1jR3FNVkExMEFONlZJZlU4Z2h3XzRLNVlocWxhRjJJeEpaUzJiWVp6Tks4UnVyc09mdU84c2NPX3ZFUDhGY2hDOXA5Nnc3bHU5U0VhMWRMVHBCM0RSWFVRRHR5NUdIUnhJRnMxTktGeDBUbjhyN25oeHBrbFF6SUpDanFWUzBqOHp5aUdkZURCUmJ4T3ZPZFJfc0djdlVnS3RTcjF1c2QteTROSG40Q2c1bHZEZzgycTc2NjVPajJxY2Z5RFlsMnIzWQ?oc=5",
+      "date": "2026-12-04",
       "qualifications": [
         "General"
       ],
@@ -42559,6 +42598,186 @@
       "source": "Google News Search",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWUdKTTdQMVlRWk5VenozclZRS2xneHBKaTN4UEx0bzVyS05Hd3pRRWxva3hQNDVjNWlnQjA4U2I1b0FhT2Z0R3R4MW1FWVpIQVkwNVNfaVVHZDJ3d3hUVmVGMDgyb09KTlQ2YU5Ua2NmTVl0NEZlR0VGSXRGc2ZZT1RSRkV5M1UxUmpZS0lFa0FYeFFmYUlZSGxpUUNxOGhXYnZveVZXTmNIVTF6RW01eVVIenRsSGZLRmwxRmFSYTJoem52aDdkSUIwM29pQk1LMTdOQWktRjlxeHZLdkdjLVB6Qy05a1o20gHvAUFVX3lxTE5EeG55MFJYWHBwcGRieWhBMHlYdVN2aTg4eEphc3pxQzJtSkp3TTg4emdTXy1UTGFzemFRZWpCWE9VWXZGQW8wblNiOHJ1czRZNzNmekVRYjEtbVR3d2dSaGdSRmpvYjJUaUVUR1kxdGhGSnpEUXFNbmVINnJ3TXFEQkFzT2F1WHladm1OTjZOMEl4eTV0VEVibFhIalVVd2h1ZDZqOEFETmM4bTVHLVY1UzJna0d0VEVzblhDQUthbDJhelRJeFdlNmoyWVhZQVpHcnhMUzhlMjctSGlabm1fM2FUcHp6aW53M21aNWg4?oc=5",
       "date": "2026-12-03"
+    },
+    {
+      "id": "art_4436",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Supreme Court Dismisses Shell India SLP, Keeps Amended Section 153(6) Question Open - TaxGuru",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDdWSlNFaU5lRUpNY2dKMm50bE16dVo5MjB4cmV6TFVPbU9WSXRZNkIwUEJnVXdGMm82aHpXSEN4Uzhfb3JPbXlOb25yNVNFeUhxMkJDQ0RxVmlvenBuTV8xN0xTRFFrSEpYVWVjYmlDN1pmWm5iUmoweUl4U24zWGlSY0xqUWdEWlIxVFdjYlRKVEtHYlk0WmJrZW4ybTltSTRwQmFIUU9ZQzhhRUpV?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4437",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Supreme Court clarifies TET exemption rules: NCTE qualifications at time of appointment mandatory - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQk1CQU5EVUZydFFVZklMMDdXZjljQ0h0cFdvOUYyNzB6UVVKT0FCR09waUpCLWpIb0RRVDNta2xVUzJpYUdFTFFQU3ZESXRUZGZ5OExiaWswazQ4T2lJNkRDdjd3YXF2dHFseVRJZzdLVi1aVUUzT1laMUU0NVJOS2VBX3ZtT1RwQ3hBM1JRREtwYXNYemFDUjh3QXJfenhqZlNXRUVoX1pfd3ZMcW9uM0FQOFpWTmFBM2VZSkg3RzVmYWRwNmJnMG5rekJSdlEtUXc3QlJfSEhYa3BnOWVXTXlBZw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4439",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Indian American author Reenita M. Hora brings award-winning ‘Operation Mom’ to the big screen - The American Bazaar",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHU3Q1pPS1lfMUVreU1WMEptYVFkQTZ2VkN0NS1fTmw4MGhCOW1TVE1NZGtpUklQLXVzVEg4T3p0elhuWGFOMnJLUmJjZFZvM3k4OVRjU2p1ek44RVhONktnUmlmdnNsY1dldG0talpWUFV1TjVZWk9UczFfN2VfX200S0F2a2JsSTZnU3c2Q25YQ0trQlV0WXM3dHdVazFxMDVlczMxclRFeHRoY0pN?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4440",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Sagar Badwe Receives Second National Award After Swimming Gibraltar, Representing India At Three Deaflympics - ETV Bharat",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaEFBSzY1LXlwc2x3MllyY2JBOVY5V2F4eHRiOFVHVExoUXNwYTVRVGJvSWNtYldIZDhzZXk5RUJINDYwVDVkTVhaZnlmUjhxbjQwVkFWeWlqaXh5T18zN3VxX05jTEpieFZfYnJ1TVdCSkZ4eUhqWmEweV9PNjdncUp4WFZ0TE5iUWZxNWJWdVU3SmpqR01NM1ltNmNxaDRNOUNieExxWGowVDA3bXgyMFRDVjR4SGhTdXlIME51SE52R0IzMVFvMlpIbVVTMkdYZ3Rxa0pEdjHSAd4BQVVfeXFMTmQ3WnFCZXF1SkhtVUNqV3U3N3lkQzg3X1FBTUdfOWJVMnZrME94b2otdnNxREZaUklka0poY3hNczQzTjlBUTJ1OHFEeG5iakpoU01Lc0RqRmVBZVFVRzRWYmhKclpkNGFGX01BbVp1VU1CUk5SMmotZTRuSGo4RFRBTkh4VHFjUG55RXFETWFTenZweF9rZ2M1UHI1eGk5RTRQckhwcEMwN2twTGJYaUw2QTA2Q0M2eXRiUEdzSElFVVBsUDhmVnVLN1BKUndWaktLQjVTVjMzaG1oczdR?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4443",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Lok Sabha and Rajya Sabha adjourned sine die before winter session - India Today - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa096NWd0UG1wejg1RkNqa3lxbVk4QnktYXdqampueVZQS1l2dWhHNGp6OEJsUVFOOFBRV1RCZTJzaEJpc1Zpb2Z4QWtTMXBiQWpUR1MyRThBZGNneV9NRXJQa2hCdzVEVGw0Yjhya3E2YjY0THFCQkwtY3puODlQbE8tZjVGRl9vRHpCcmdadnh3R2RFMHFnRGRSZ3J0anBSZjFDdGtVbFhlTFphZ1phZEdoUWVjWm5oZ05YRmlUVWJKSk42aElr0gHMAUFVX3lxTFBXeWdQY3lhUFZiSnBTM2FIMTdYZXI3N2lPVTNjc3lxZW1kd2JWTHU1SUtmOF9SLUZieUp6aTdIMjUxeENjd3dPdm1sMlVpZHkzTmMyemZ1SzVUMzdGOElHMk12a2JnTG5PSjAxel9hR0s4RHM3dnQ1T3hxZTJQbm5HTTNJVExkMk5PMElBX2VzWC1wT1JVOFI4czFieUVlWHY5c2xEVDUxX3UtR2NtVUdOcWVpSWZEZHQtUWktT1ZUX0JTSkRZQ0NrX29QVg?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4444",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "RJD MP Sudhakar Singh confirms three-line whip against delimitation bill in Lok Sabha - India Today - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX3daa2l1RC1iTjNIZjBjUHJRWlhvTVpzMFI1VjhsZUZSbWpqV045TzkzNDJMMWd3WEs3d1FuRHBheUp6WXJFajFKODJuLWo0LXkxM0xKX2NJc3NhWnFRVjRoZElaTTZoWk4xeTZLb0VlN2hLWGhSRjJad2xObHhZdU85UWtuZGxaTTVnd1drQ1Z3ajFYTFE5TXpoN2tYdUNrQUg3UVBZUTZUUW9UbFU4NG4wZDRxRjhPVkFHaGdMWHV6eTByVm92aF9nbTlWdTTSAdQBQVVfeXFMTXJHY1RwYWtSYmhJVlkxMWJQZTVhSDlOMU83Q3ZQMGVGTWNxWHRYREkwc2RsYUc4ZlMzQnFvcnN2LUl5MHpCQUtWZlRIdmNTMUFlb1VjUmVSdmZNby1NeW9yS19tMUY5dTdKRDRrajBUSS1JTE5KekdFQUJCT1hwUXIzTFJCWFdtcmlTSlhQMkJ3SHRIZ2JKTHNZbGtaaXNfOXJ3akZKWmxRUVdWQUpDWU5jM0R3cWFBSnN4RVBUZ1JmQTJYRmh6VXpOUC10cVBPWWIzamM?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4445",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Congress prepares resistance against government amid delimitation bill debate in parliament - India Today - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZllkem5kMUhyaUQ3SUlsamxWdlh2TkNJX2MyaXhLU3RxZzVQeXRxSF80OWNzSTVrZmdBTFlpTWNWVExxYXhYdjJ3QUhIc1I4dHpWNW40NXFkRTlfQzBfN2FFelQ3VnhVd3dHQXpHSGhNVlowMzZ1N1V6TUxGQmRYRmpCODFUTmdjN0l3YXhJMzQ1LUNYR1ZDR2Y4WFo2YXNSVUVCdERucnQxOUFFZWJkSXFzQXpyWEVVbnZhOEhhZkdhNy1yRDQ3NDU2U1NjTEdGakNwdDU4UnMtZ0Y20gHiAUFVX3lxTE1sUWxmSDhNUzlNY1RrM1ZYNmRLS0hqTDFKX1hsRWdQSG82WTJqN00tUGMtS2xNZWMwSVFiTGNvd1F4bVYtc1VHd29PcVRXMFRxZ0JSZEc1eFBLZ2Ytdk1jbXJKSHN6OWdRTlFTbXVlaWZiNU0ycUpsY0MyN1V4NkRTU2RPZXJ2blVJeU1mMkNrOE9ZZ1htWFR1MHNZeS1FOHRPSi1qWTEya3paOGJVLVk3RGlGVTFtLTlqTld1aS1PRGdaX0M1N0hGcnFEWDl1aEhBVzczQWxMaHdsbnJiRks5Q1E?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4446",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "PM Narendra Modi hails quota bill: ‘Biggest thing done for women in Independent India’ - The Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcm8tNVZsemU2QTQ3VmZJOUdTYmo3ZEV6MTJNQ3o1SkJzMi1FdHBLRy1pOE5zWnRpU081UDkzYk1uY3NoeEJXaGdfclh6bWlTQ1RZTFdIaFdtaWR0bG5UUC1ReUJZeVJIQU12WFozV3llTEQyMFdpQm9MM1JWUXp6RVZobDFkV1lJQ0xNa3haS1IzZXRpZnI2NWJqTU9qeFIteTYzRldWZFpIQlFXcFNKeWc1a0NoTzdacDh4MkFycFR2R2k3NTNlc1N30gHQAUFVX3lxTE5FeENzWGNQS3psYWU2TnUxT1Z0MFBvX3JKVXFDZkxRWERmRGoxSHBmVGFSNy1xUUMyVWttdkhHU1dGczRTWENaYVZTY3RjRGFpQVZiRHJuLW50MTdwNlpBYzZkUVpTM0pvWlNtYUtIWkEtckFId1F1S0k3aEhydWFSNWlaa1N3YWNrbVYycnYycDhMNy1qc0VXU3J3dmRWNEktYVVpMmdHSUFRenZ1Z3BfUWFGZV90dV9FXzFqbmNENUtLUi1kZWd0emFxVk5lbWM?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4447",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "177 MPs in Rajya Sabha voted in favour of delimitation bill, 65 voted against it - Telegraph India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWxJdk5HUXNrNHRtXzRvRXA4UXNMYVZYR1dCZXdnZTAwbzVPNTBadkZET0wzX2RRc3RQd3JXNVVLeFVSZTh5TlF0WFJhQ09yUVRCM3BHaWZ5MG1PdXFBejhua1ZHOVE1dVhBOEc5UHN6cTBuWGlVU3h1VDlQM2hSMUJXR3J1Z3VZS09mbUNYVS1uUF9QaEhZX2lHRng5N2xmbTZIU1c4Y3RPNVE0cEtIUGhKVkpPeXpZWl9STUxMUDd0c3RIQ1840gHMAUFVX3lxTE5IRHA1Vjh0NFBfY2x2eXZtOTVwa19jOVBtSkYyTzI0VjZUcTY0eVRCVGhOYXVORWlPQUo0VVd3Zkk1OFFwb1Vka3ljVS1nVVVrT1hTOFZ4Qkl0N0ZhRW82RVRsdGtqdnRHZ19VQ1p2c3BUR0RiQ2JSeWctVUFfY0lHVDlNODRMTXBjMUhMZkxsQzhBTjlHYmhwYXg5LXoxaHdET2dtdWx3Q01jTmF0ejFkXzRlOW9HMDZFcWFVY3IxOXBYX250TXFSX21mRA?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4448",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "\"Monstrously sized Parliament will not do meaningful work\": Shashi Tharoor criticises Delimitation Bill - www.indiagazette.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcVNseGpoX2VuNXBwTUQzLV9vOXg1Z3NmT25YLVdtNDN2ejFVUEE5a3JRQ0xBbVJUMFUwUEJOcmlJbTJ3d3h6SWx4Y1ZhVWc0RERsazBrMDdlc0Jod2ZVbjgyWktSYUxDb2EyZ2RRSGNVYW94TjZsTTV1cmhpNDhXTzdSNWFINFZCM3lxakctOGFXdHJNNmhqZ1ZpaWZqUEZFZTNaYnB5ZV9VSVNKVDBKbU5oYTBaZnphSXJOVkRYallmX2VVZXoxZFRxUUJWOUwzd2tsdjdnSG5IaG56?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4449",
+      "kind": "article",
+      "category": "UP Vidhan Sabha, Vidhan Parishad News and Activities",
+      "title": "Ferozepur village sets up its own ‘Gramin Vidhan Sabha’ - The Tribune",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUVc0dkY4SURkcGIwdEoyMEtpem9wVlBsOGV1em5JS1NGZ3dQUFotb3NJeFBTZW5fbnFIcDJqSjh4WFBTVUNBaWgwSHZ2WDZhN2VzQ1pMUXNtbUlDeU52N3NhUVRqSk92SUxtT1l3OVRjeGV5eUZ2YjdwSUhremw3bDlPUUNJVFRmU2VWdzdIbmF3TnlOdEpTWkpSYWFEZw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4450",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Committed to mutually beneficial trade deal: India, US - Deccan Herald",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMElDb191eHUzUkFoOHdPdnJkVDM0QnE3aG5QMmVkS25KRHNQSWFtYnpGUmxtVm1fdnIxX2xrWFZrRlJPVHROd3JzZC1pLXVqd0tFOGpfMV9EaHFmbXJDY2Z3aVJmR1daRmV6enVRZEhrNkNWZ1FtNFhZSjhOdXQxVFVZN1FVUkctbThtX0VDVVZvZmFURTVVTlFmSQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4451",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "US trade tariffs: Should India negotiate, diversify, or hold firm? - The Federal",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tbXA3Q2Nnc3VDZDR4M3UtLXJlWEsydklIN1Q3Ti1xUWFFTXV2elhhUUduTzQ2NEhDVzV3a3FraERlM1JLVEJvaGpUb2s5MTQwdThFal9fbDBNdU5pZnU5cW5wZ3l2WF94OTNOTzhNZTVySDFmVHkwMQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4452",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India, US to finalise contours of trade pact soon: Goyal - Daily Excelsior",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDZiQzB2WHlHbmdtV19XV2pLcTZnNl9XeWxpWDVPQjVLVllUQ2U1Yk90cElhNXhvQ3hzY2FXeEZuNTJZb3BDN2d1N1Zfa0t2Y1hyY3BOdXpOMkJBUlJiWEpYZHlUSmpMQmY0RHozd1E5bi1uR2Rma2F5YXBJb095QTRPZTRDM0FiU2wxd2k4c9IBkwFBVV95cUxNdFlxVGlRTlFKemtJbHlvTlBjT3lWSEVTZzVWTVN5QmlTWVRXTFFJNlNQZkR3cXdieFJHWmFrNGd1UjJRM2dnbXIzcGV2Z2d1LW5XZVlvUkFVRVpVMnNkRWE0a0o2MXZwSkdoNlRmTEJBN3h3TDVVUE51OURldW9GakZWMVU3d056OFRUVDdTUjZQVEU?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4453",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI tightens universal banking licence norms for small finance banks, sets Rs 50,000 crore asset threshold - https://www.indiagazette.com/",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZWJwY19qRkxUSzFEazU1NTJMNVlJTEtGTWVMMVhodUd3ekp2SHdoaEZfQ1JvZDQ0eThpdDk3S1A4bk5fR05kdjVjbDliVElMRXNPR0NzVmdJRC0zQjdFZnpjWDFvS2tjalBnUFJHNEtZQmtORHRjZGo5SkNfZTY3bktiYW1UQTFtZVhCMHNZR2tBQVV0a05wVXYyOU5TUkgyNkdOSy1naE12MXdzQWJuZVJnNFRzNExuZG85OThmSGFFVUJGcGNFS05QQ3oxZXlDaTB4RFpfYVBsQUI5SmFTLTJR?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4454",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Cancer services may get hit as private hospitals push back against govt’s trade margin caps - The New Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcE9UalZ4RUViUEF6LTlRZFAyNTZvNkRIa0RyYTh5aUQyb2VkQlNwUE03QlpJNjQ5UmpXOVp2WTdTNmJ6eVVtbWpDWU9uT3VOeklPblpkUnU0anJncXJvWDVoRVFWZThIMHRzZmVkVE1oNlFZcmNCXzdUMUtHQjJVT2ZmMk5OWTBsZld5aUtEZnRSOUd5Ny1GOWhYUlZlOVF0d0dfUlY4TFh2ZUhGQlNiZm5LcWlmWHNVR2FZc0o5NExjRmZCQllHVHBubXlMdEJrOGlxZFdidG3SAeYBQVVfeXFMTnZmQkZuRWJKZkF5NzlETXhqQ1BJOTNhZk1ERjR3UFVFcEVKTHIxaksteVU3UTlHcUpkN0F0X2RsVWhadDZkODZieEVvd2d6R00wQmpPNkFsdnFkbDJPeTdCZVgxUlB2dkJBQUFVTUp3bHVJOWtkQTJteGZ4TWFueHc4ZW9zODdXaHoyWkZJT1ZiVkMway03V1I4OUNQbkVhSGlMdG5LUmNBSk9aSGZjWDRBcWpQQnlnU0s3WTlPZEp5LUJmQ1N4bzBkMW9nX1plUU5XbVowZ0JiYjRnb3EzbWpucWNmY3c?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4455",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India, Israel to Begin Third Round of Free Trade Talks on Dec. 6 - www.marketscreener.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTWw2MG14c2NORU1xV05Oa3JtM2tOV0Fka2JkdnI5cjRjQ0NNRlgzOWV3dS1LamhsSXVoR1RQN2dsbmJpS29scklqOEw4bkkwbmJuSUNWRDEtTHpjLXJOU1JCdFR2SGpkZGw5eUdyUmF2NGlFZ2Z2UHNPeEdfcGdueDZqdFdmWVcwa1U1aTlCVTVxUmlLeTBHZG1EYUtuLWowcC1GLUQ4MFlWS2owV2NjeUtGYzhaZw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4456",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Gold price slump prompts Indian lenders to seek six-month relief from RBI - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY01EZzZOUWd4STlVQnJKd3VTeFZkYnh1RlRIXzVjOXhqcHNpNWZjaFpkX3pOUm9SSDJJS19Sb3Y4LWhsbE1YdnhpaXVEOXBRRUlPeGZVTkpINEptM3REai1XRkQwM2gzaDR4WGMzRWoyWWVZYmxIRU84WHA5enZXY3QzUjJFcVdldWlIOFJyc2E4U1cyblY0eEFVazNieEQxY3k5S0lVNDRPQ3dVUmZ1Y3FGRENyOUQ2SFZBNGVVeDlOcmdlbU1CNFpMVjBGbXhVOEEtd29fVdIB3AFBVV95cUxQV0NJZTZfYTYxekZjNF93UGZ1cWY3MTRhRGZvM1BYT19oWmhkYVRUMVNNeUNuZ3RkeElZaUsyM1I4Tk1sLVBXekpVQ21yRGd1V0tiRDNDa1lxWXZteUZ6MXd3cTVucDFiQWNJcjB3dHFLRFRBanQ5d0NEb3dnQU44MW1seFNKdW1RSUtiQTBfVVNvci1tUWNCejk3Rzh3aVY2M0tXSTBZZGZXX0VnX1NDbERMN0NkNVMzV3dSczJfS1JYYVcxUzVuNUh6MVdrY3A3bGRSUlE3WmcwV2R4?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4457",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "Child Leprosy Challenges India’s 2027 Elimination Target - https://www.usthadian.com/",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQazJCend6TkdIRWEwelB5QjNualZ1NzhPclVNMnhYQnMyNFdjNEVBbFlzcmJ5SzhxMEZNN0tSUlh2VlBKeEVDdjJYZFYxNjdFY05Ndjk5QXh4Uy11UHA5SmIxSGtGbzFBS0gwLVE5dWxDa2R2bEhWRVQwQUF1OVVIWDBDdHcwbS11LXc?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "art_4458",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "India Records Strong Steel Demand Growth in 2026 - usthadian.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEtyT0FvY19oWDNYMDk5eW1pYlRYYUVyZmE2VmtEellSUTlTSkViSDJsRWFaWmwtdFhIRnNaYzJnaExQYldLcXpvUmEyaEhyeHlSem96cG9DaGhQM1ZFZ29zMEdYdTlhRk5PWFQ3RGJCQnVFeE9Hcmt6M2RtTVVnNw?oc=5",
+      "date": "2026-12-04"
     }
   ]
 }
