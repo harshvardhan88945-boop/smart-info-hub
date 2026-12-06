@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T03:50:58.381860+00:00",
+  "last_updated": "2026-12-06T06:57:02.951983+00:00",
   "jobs": [
     {
       "id": "job_5",
@@ -9983,6 +9983,19 @@
       "date": "2026-12-06",
       "qualifications": [
         "General"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_5235",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "If a lawyer can work efficiently in Singapore, why can't he do it in India? Justice RV Raveendran",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/interviews/if-a-lawyer-can-work-efficiently-in-singapore-why-cant-he-do-it-in-india-justice-rv-raveendran",
+      "date": "2026-12-06",
+      "qualifications": [
+        "LLB"
       ],
       "state": "Other / Unspecified"
     }
@@ -50189,6 +50202,195 @@
       "title": "OECD raises India’s economic growth to 7.5% from 7.1% for current FY; higher than other major world economies - News On AIR",
       "source": "Google News Search",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSnZlQ3lFY25XNW03NFlCeU04alVDWkF2dXl0SkFWYmk4NGlUVWstamZHYTA4MGZxUjVyNmg2NTRtOGNiMU9iTzF1U1RINU1KQzE4ZGJQVTI0b3AxY1NuWFBhX2p2S1d2OXE2NkJzTV9QN0pxLXozWWFfUkNqZkEtdEVTSndXYjhfa0NpM1hpdTlMbi1BbWc?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5236",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "AAP wins Punjab ‘mini election’ held under Supreme Court supervision, bags 44 of 52 wards; SAD gets none - The Tribune",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZFBaY1F0R0VfYWhiVWVUU1YtUk1UWGNwMVVJTDVEWTlJZHg3UjJkcW5kOVE2dktsdUEzd0VyQjFYQlVhTVpWTXJiLWRBZk1NaGo0SlNBNVJSSldWYndpbVctYTBqa2sxdjc4Slo2OGI2Q0N1cEdOZVhSMV9SSTJxeUNTWVpUTGFDNUMycmJHTmNWWUVwQXZPMTRXTF9jVFlSQWpzMndOWTBNVnZJMnNZeENlN3pQX29VZVZrbFI3aXVmN2I3ZGw3N19PRlZZOTg4MlNKME5FWEQyQdIB3gFBVV95cUxPWnNDaGxqTW8xY3AxWURQdXJoeldDUzNjVkRDV3VUck5XYWdWWkowNDh6UTEwN0hGUFBjY29XNXRVRTFPcUFIX1RpSThJME10Mk1CT2hjUDA2SlI1c3VhQ0JHMDJDeHFNamhHelcwLU50cVhMYlgxRXNNWmg3eGdpWkxlaXBuUS1SeTBaZEhRbFJEa1ZuVjZPd0VLVmtzREkyaExIT0FuWlVCYnlCdFBmT0ZqRkN4WFFyc3ZVYnc1Rnpjbk5FNFg1WTREQk9iWk5ILUhTRVo1VERNRmhjTnc?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5237",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Virender Sehwag's fearless legacy honoured: India great wins Lifetime Achievement award at TOISA 2026 - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS1VKMncxOG9YczkzOURSVlNBTHAwVk9TNjVqQ3J0TVN6eXlYVk5QLVdMWklWUVdzdVJXSFR1akpmb01KRVN2RlhHUjBWSzBtWUJ4SjNCNjFoRDF5eUZMcmI5dVlEMHJwYnU5b01DOUM5THZJdHRYRnZSeUlwNHByWDNVV3R6RlJacl9FVVRobW9mWEdXa2hyYW9Odl85QTdLMldtVnRwRHo4YUtWSFlXc3IxMmVUWUM1dzRZY1NwdzViMDZMNW5OSmRwOVR5bXFmWlhGeW9aUDVCa0I3UlRkemJkeXQxMG1YX0FzZTZoNkFvcThIa3RFamlZNkN1ZFVKMmtyb9IBigJBVV95cUxONVhuWGpyR0VqS0RHNm9iQ0xEMHJnMDNHOE1WQXVST2gxX0tKSjMxQzVERHVjVVltcXVEakN2RlFlUXZwVE5kRld2TV9hcFdiNVYxbDh6U29hSlQwQ3RTNDcwbjY5WWMzTG5yNUpucVVpdlVxSjhqQjdpMGRaSFJVWFVncE1kRFF2YlpKTURGNjlncTl6bXlySW9ycTRwY1p1U25tVlFIMDdmOGI0d2p2M0s3cTY5aGFsbVZMQ3FLYnZKTlJDeW1oaDVlZUlJRmtrT2pBd2dwYV8tVWdhN0o2NXU4VTJNX0VQTmQwV2lXZlZYOXV5YWdqcENOYkpuU3RyZURJRG9oNnZodw?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5238",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "The 1905 Mysuru Discovery That Brought the Ancient ‘Arthashastra’ to Light - The Better India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZDh0OWpyTEJMQlpCLUdtQW93ejVyVFJOUGpndm41VGwtVEZjZEp2S2prMzlrV1daYUUtTXZHQlRweHlPRkM5dGp3R0RxRnU4UG1qUndsak5nZDVad3FqUG90YXk2c3B4cHBZb01XNV9HV3owaTgzTFEzLWRndm5SeXM5bHRVVzVOdTZ1XzAtZHE0Z0Rxc01NX1pHOUk4aWtlQ0RQc9IBqgFBVV95cUxPUi00aE9DNkctdzEtQnFyUnA0RkZsbDFPQ3lDUEFQXzRaeFpXWjFfNzNXUi1hQzUtelR4dW1DdjFPX1N5NzVKRk9hVHY0am81TkJ0SklGZmp2elJxMTdKQk8xOHRoOU9paXFaQ0cwSzhDNTJyLWVKSmc4MjJ4Xy1RU2xiMTZmckNDeDJaZWRDYnl2VHkwN05YaEhpYTdYZVVZcEo2Tl9LeEtTQQ?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5239",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Sunil Chhetri's legendary journey honoured: India football icon wins TOISA 2026 award - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOc2hsRmVHQ01nejdHQ3pfR1BqTlhnOUFUOE1YaUZEOE1HbFpIeTV5WjB6UVdnQi1mNmVoVmVubjAtTDNCZU1FTmdpanAzazB1SWI5NS1CWEljQ0U5TlBDcGhRLXZBRXFLcFduNy1qVFptSlltTmFBeU1rc0h0VGpxWktjeUpic1JDa1FDNlQ2d3BEWlVvRXFIUzU1MDVRa1YtNk1FNmp1dDJ0RGNlQUoxTW14dzZDNy1odGVtczF5TzhvX0RvTXJNN2E4MFZJTjhYVURnc2hUVHIwb19jU1pjVzFlRW0tMXhwR0xpQW5RQdIB9AFBVV95cUxPT244djFVeTNkQi1uOFJEbGo5MkxJZnA1eGpHb0lKbE9Tc1djN282YkZiai1XeXd4cjhIOXZqZEJxYTVsQjlBMVpEWXB3TFVheGxlWF94cGlQQWpKd1JKNzlidm50QWFFSXc2UmdMTC1QZGd3YjJkaUR5blpWLWlJQ2xhZzVhUkVHN1RrdVNFZk55YUlLcUN1MHVGbmhWc1didTQxLXE2NU8zNWtSMHRxS2d1Zl81Zl9DYUViVk9WWVBFUzU2YWlReHVES3dvczl2dGVIdXhJNG1pOFR0eEd4RTRlQVVkSndwMDZ4dFp6LV9SLTN4?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5240",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "India’s plan to supersize its parliament has sparked fears for its democracy. Here’s what to know - CNN",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3lPbkh0emc3ZVduejRaVmZfeVlXMmZNRzJpT0NocjZ5Z3BuZzYxTTd6enpDTlVrQThJZ296Nk1uYU16ZnZub016Zi1OQlJ5bFRwSG5KN3ptLThuQnU4TlRrN3hTblctRG1mRTFKckcyajg0bGljTjlnbnR2MlFUanctaGNSQQ?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5241",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "State assemblies push forward women's reservation bill ratification after Parliament's passage - India Today - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZFpjbmZCNGNjMXVVY3FSZUk5QzZqc1NnMGdIckNIM2FSTGNnSjRDNVRxTjJRVW1wYkRRUnI0cU80ZUIwY0hqcFdtYlRpYU5BakZDd01OLS1LVFl6bFgwQVlpUHRTOWZ6RUxIb21wTUxzS2J0WG8wZndWM1N4ZU9GOFAxSW1ZSTZ0c1EteUJOaEw0aENmV21lZ013WmFWX251ZUthMUlNMlZveHRva2dzODlfUE1zUXZIUEtrdlMwWDlpYnlxckZ0Zi1uLXpaU25fazRQV214TnVQMFXSAeABQVVfeXFMT2JwRjVDNTlRSVNDSTBRVXE4bmRsMWRaMzRfZHczU3FfSHVpRy1qSG4xYW9uWWJVMlBtMERPYWs4eXlsR1g4OFE2QkIxSUhPNnAwcktMUmNFZ01MWFhBc2tMeXVXQ1h5VmI2ZVNpNExTY1ozLVgxOWh4dTBvRUtTd1F2cHhrX29ma1laZjBFbTJPV01qUnJaNmdPWHhiOWhFWGVUeVR2b1dITXVGaXRaMTVtMS1ScVBRdnFudzVpTUR2ZjZuSVAyR0gzV1VHWHBPclZnR25nUmVXY0xCSGY4S3A?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5242",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "India news: Dozens dead in Odisha after consuming illicit alcohol - DW.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjAtOTlOVE05Zmxrem8zeTEwUTBuTC1pWDJvUnVrWWh6NllYdTZ6aGxIOWc1ZXNKdVQ3SGowSVNCeXMzc1BuSlZSc1FJcmhNMUJTSGFSZ1VkYUp6RExoa2c1dllvTjhXeElhclVXWno1Vl9Vb0JFWkRsSkJERFVrYW1NMF9mX1BFbk5QMGxTeG1TZzFUNnpTRlVNckhyMDFFT3c?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5243",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Delimitation bill's next hurdle: 14 states must ratify it before it reaches President - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd2RQaGM2S2JqbkhfaEVHRURKelE1ZDlNaE5Jd00yelNBYnVwSHJmYzNHdFNPTTVCbXd6cnBUdDFTcDhhN2QzaC1ZYWNxSm5sYmU0S0lJUmdxUFpEbkd0WlMzU2ZJTFIwckdPTElsMU8xTG9LdlVHTTFCd3p3Z0VLc3F4R3d2VzN1T0dGb0VBMW1vRXlOUDkzMS1iNGd3UGhCV3poNFhxamkyUjlRbjRBclB5VExtNmFGVXBnOUNfUE5HQU1weXY5U3o2NnJfMmtLQ25ULVlRZU8yUDNnc01pS0pXc1NiZ9IB6wFBVV95cUxNYnBhRVo5TEk0dHpiaW9iMHdELTQxUjJJRXhqcGhzbF81VmtmNjNBcWg2dVZ1U2lwMmNlN3VnR09Ec09sYXJzNWMxb21rQ0hpS1h5T183V2xjRzVlZ0JhdGE3dUVKLXFzTjJLN0J4ZVQ2ZWZVeVNQd29DX0pVTGF5SUN0ZVFQVVZHUWd1UGt6WFdfaHh1SDRsdC1aYWR4Mmk0YlJMV0pPSzJvUk9QRGNlQVphajRlVHVfb2xYbHpJZEJlN3VXMjU0cndEQjFzN05sRi1SNnRmdUNLTkZSQUV5UDBrLUdaRHdoTFJR?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5244",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "India's parliament approves bill to implement women's quota - Denkstrom",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS2RpVWt3ZDlreHpFRHNDc0F0MzlwbF9BWkItM1JRZVlQbzBIcUxSaGItOElVa0RlLTVFbW8wWFliQ1VfN01FdlNoLVZEdV96VDZsdE1OdV94bkVUVnpVUGFsOGtib1FvWk1yQWI3MEJRSjRqM0E1RGtlUTlZU1ZGME5MRkY2aTc3cF9ib1IwZTAya1lZbTJJ?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5245",
+      "kind": "article",
+      "category": "UP Vidhan Sabha, Vidhan Parishad News and Activities",
+      "title": "Anjana Tiwari who became Aisha for Nikah self immolates outside UP Vidhan Sabha, alleges harassment by in-laws - OpIndia",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHhsYnhpZzFUeXZXV2JQcmFhRUdfRk8tUFpyNnlBRnVVekNjSXdJVDM4UVB2OWJXeWMtY2FPVUpYNGpob1lZZGhaR2tWVHIxV09xVHlDWWlhNXExOTlTUGc5d0lsS0JSWk1FdVdHdk1oV3dvZ1hwNlBZSTc5Q0VWaVgzLTZ3ZXJoSnBaMVJJRkFKeDZIUXFXUTBlcUdIWDJtelpjZE9sX1F6WXNDZVN3V09MTnN3VHFlOFE?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5246",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Decathlon India elevates Anupam Saurav to Country Digital Commerce Director - IMPACT Magazine",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTjUyTi10UTJOeTlUQXIxdzUwaGdzaktHV194amdCRjR4VTJWM2ttZ0pxbGlTZVRYZHZyMTlqNFhjVndTcUIwa0tkempXVHFYT25oV3BBYTRZSnhtcFFaTWJYOTZFb09MTDBiVHdnRlU5MVB6UjRIa0ROd05neE5qeHR3N1pjMFEzOHB2WWZXVUd5MnFLSU4yRERVenFiRnNpd0dXWi1qN3RlLWpvdE1IakNIeUNRVEF3VWM1dHd0UVRLS0hndzRKbDFPZw?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5247",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India, Canada close to wrapping up trade talks ahead of Modi's Ottawa visit next week: Official | World News - Hindustan Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYVB0MkdLZ0FERkZQd0lwU3JUZGViN3NTOHQ5NDRFM0paSGlMWXFfZUlTckEwYW9Ia1Zkc2piU0s2OTRIMlVRLVE1V2s3ZkctbEFwV1hzZFVXSmUwZmcyMmUtT0tVRlFtYU9NUnhaOWMzX1Jrd1I4VEhONFZNRU9CYVVRNDQzOGwzQnppckdQdEtFVklYUnd4RTI0bXAtQVdqQzlfdUZ6VVVZZ1NheHd5amluOWJ3TDhtZFVtTnYyNVctYUs0aldub1RRR2tFYlNZTDFGOG10cTNpbDFPNmlPbEQ0SUFTOUxoWTVEMENDSEVHNEVyMGNLM9IB_gFBVV95cUxOc21vaXo4amNzZU02WXdZbXdYZlJvaE56SG92dkQyUVNtX0U5WWRrdFJVbHhRX3ZvNXhfd2o3S1JFZlFQNmdCWTdCNVdYekJ2TERtUDJYQ01lZmIxTW42ZGRPc3ZISHdEdjJxWDF4VGd5WWpxUDZRRkdVc1JoNVphU2FVcElqRGhXMUJoa0pKeGZiOU5xamlTdUMyTm4xeS1wZndscEsxdG5wcE9qZWN0MUdoeU9iaHNZdUZMME9wZld4LXBwX3ZSMTczWmdja0FLWkI1bloxZjhzTFFhb0ZRbkV3aktrM282SFZ4LU9UbjNVZkNkbF9vTEJjRi1BQQ?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5248",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "RBI easing bond access may attract Rs 7.25 tn in forex inflows - The New Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmx5aE12eHA1NmFpTXJrNVBGSmZLZFk0TFdBMTlIdGVaRjhwa0RULTdKcGVyQmtBWl9DYVdjdDZaczI3Ni1VOHh0cUUzeGhtUF9NXzdRZnFEaDA2YVlUYXU0X05wbE5VTWRncWdnWlJ2bC1sNng3MzR6T09TUnhHLVRiVGJMbXZPOTNTbzVWVG5waFF2TGtnMXo2akowVmg4Z2VnV1k3OTY5OGJMeVY4UE9zRW1Yd9IBwwFBVV95cUxNVHc0bXFRN0Q3bVVKQVVCeHIwV3otN012OTcxeTdQQU54c19tM1hPbEY1YklhZUtKNmJlX1ZodThhNmwwVE1jZWp6WW84d3N0QmpGM3kzSmI0VWEwUl9lOUNqbHJRUDNpWkw5V01CMXVNV1A4SVRRLXVLcW5RNi1FZWFzYUVQUzZ1bEwwWkJocEdDVzR5RlFCbXRiY1g1SkdPN3R6ejlFelV0U0JXX3pFc1ZpVGtkSHF0Q3oyRVkyYzBacW8?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5249",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Video | India-Canada Trade Deal: Six Rounds Of Talks Complete, But Key Issues Still Remain Unresolved - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTdabnZyWTJtQjYxeXJZekdOUS02N3NxeXlCamhYQmhoenVod1hhTWQ4V2lxVjh4MFNCeXZGWC1CSjM2T3BIeG5aY1dEdURvb3RMbkJLMWZzc2dER2w4bF9QUFNvc3p3WW1SY1l5anZhTmF6NUhPNDNVZnYtVDlnOVVYYW83SmlOQUNtSEhjRlpiTEdBeUViV3lqT1RLVWo0VEVwQ3RPOEFxdHEzN1Y0QkM2ODBLcDlYSjZNbkk4OFJtcEM2?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5250",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India’s Growth Momentum Intact, GST Collections Maintain Upward Trend: FM Sitharaman - A2Z Taxcorp LLP",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbDd6NTJlSVRYSlFNbTd0QWFTRXBHWk51RkhWeG5lVzRZT0xDM1d2eFl2cjVFcEtiV3RzY0FLNEU0WkNDamU2SnhNSHZfQ01XZHkzZE1GU3lEWWxESVRHOWdZaGlJU19ma1NTVE5kTnZKN2NlSmlEcEtuYjRIbXUxeHJWMHlMQXdrdmRpNGJNb2o0RGt0ZmN2MGVuZDBVSE0zNnpQenBPR20?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5251",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Indian economy on a sustained growth path, says finance minister Nirmala Sitharaman | India News - Hindustan Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRW9KdnZIaE9oQk55RUhhSVl3bDkza0hNcG01X0hvWlYtVUo2QkdFLXdrRHJFRnBzeXI2LVl3cVd3bkZLdTA4cEpDTnR1RExYM01SaDM4UEgxbUhSY3ZrTEJ2VHNUdWJ3dTFqWEdKR3RYOGJ6VGtnYTRYV1ZJMENRczhfUE1WU1N5aFVmRmtlLVJmV1pJZmhMVUdOOEVHbUR4OEVlY1BoU2lvck1EV2JPd3B1RkpjMWp6X211ellnOXloaHZhRENHczdYY0FqX3NienZJdGlyUDVzYVpQZmfSAeMBQVVfeXFMTlhITnI5Tjk4N091YWFSZTBpcFNqaEtZandSY3dPN1F1QnhFOWRwVGVxRmNNcjNqamtTUWpJWkE3MXNiYXZSOC1JZ09NeTI5UUJMNW5HSTVvSWNLVnBzZ29LNS1zSjRUWndweTVnTG5pcF82aFZPX1dmWmp3MmlpeWo2cWZJRlVuak1wRTFaU1paREF1RUY3eUZkTjd1TGVnbUd4d1B0aURGRS1LUlN2eW1iRE5sYkhnd1Y5MjdLdmRFNmt4aU45X1VYRGJQTEM3aDRMRks0OWw2dGtXemdTbmNab28?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5252",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "The sari economy: Reinvention adds new value to India's six-yard classic - The Economic Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSnp2OEdtS1BhNXRwZWdBSDJhZWkxQXNOS0ExZi1peVFRMDlpcG5qZmt0QkxZM1g4YWtMR3FoMEdMMzkwQmZyclZDanBGbmlQUlhPc1c5SmFvOWZDa0oyY1A4SEY3enBtOVZhU3B0LVg1a1RVQjZ4NHlYd0wtNTJsZXVJMFBmNGdxMU9hVi16NHhGSC0xTGJ1ZlhKQW1faFV1ZjZMTlpJZlNmSnZyLUNEajFBSlRsOHUwX2xRMDRvUlljX3JvVm1Qc3VQQ19oT1QwYXFsb183UkFZUFNRbWNJTFpTYkRwamRkSm9ZaTVVX3RqMXdsR2xkVEdUemlJeWlwaUxUSnktOHRZdknSAZACQVVfeXFMTVkyRmRJU3BvN3FmM01ZWnRpc040eWRQTVJfSFo1bHpYT1A2bWVUN3ZWTmhQMTRPWHZWZ2FzYTMwR1p2cXZxNHdMalM5cThCR0VIZTBYYVh4WEYzUFI1by1YY2dud1U5ZjlkX1hCb24yNmpGUGNhc2hPc0x4TlVGejRPcl9TUWFtNXNmZlhxM05YMEp3Y0FSNDBzTkRVSXFxMjRZUTgyZjdJLVZKT0c4SE9lcEhsaF9IVmpTUUszbnNDbHlpeFB4amNJSVAwVHlESVFlb09LbkY3Q1NmbV9MemYxTldYQ0RqRldIR3hVajRCbGVoYVBaZ0xPcDMtY3BBaDIxSGNLSG9jbU5UalYxRGE?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5253",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Decathlon India promotes Anupan Saurav to Country Digital Commerce Director - Exchange4Media",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSGV4T1JnQXdLRS1UakRNRUZsTjJ6amRZSXlJMnFoMEZVT29fZDRYNE5iTkNPdlFCQTZuSXd6bE9YV1RYZlV3ZFplMDRsMllTaU1sWU5aV0ZrVnVvZTRIVHZ1bm9sRG5KLUt4TU1IVkRYeEJ3QW1icms5R0JhRUtrNU1ScVhFdkhFVkppeGkwX1BKUTNJX1U1aWNTVnpaZXRVYThPTlpzS3hOdGI2aTB2RE9GazRORkJETGdFdDZEVzlWcFVKbkljLUhjZld2MDMwZTk0aTRn?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5254",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Chhattisgarh flowers used for mental & physical wellness find German buyers: India's first-ever 910-kg org - The Economic Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxONTRZRl9ZdFR5QmtJb3JzWHNVb3U5NEtpa1FmQnN3bUtxTXZjQnNoQVZZdlp2Y0RGekNkUEQ5ZlNia2NNTVFzWHlHX0NmSW0zMk9MNEE3Y0F1M2ZLQ3lleDJuYmpkd0I2dDY1YXlaaHZ6Q3lmRm9pZTYtQmtQMjZrZXUwbXF6UnZuZlJ0TVZhMEZuTWlYSV9hbkotQ193NDF3dVFsRUlDN2tZbmRxdXNKNVJlb2F6Z2hzWHNmaFlvUWY3UUowbHR5dGhIZHVQb1R1Wm5hczNtYWJURlRDU1VlcW5kb1RoVnBRc2RjS2M1NFkxeXJrVlhlZUM3Z2wyU014V01qbVFXZHBYTXFiYnh6ZFN3WEJMNGV2TzN5UVF2MVY1QUVIOFJKUmo2ZHhDLXBVV3d6MXU2WW5UUDZGaXJCSVNiYXRuUFJjYlg5RlBZaEvSAdYCQVVfeXFMTjZJblVGc1AyaU1lcFkzSFJMQ3Q3V1RWRVhwUUFSMWVpRjEtSmhKMW9mV1RkUUVLZVNNaFduUkZtejdiSFUwby0tMllyM0xmV1hTY1VaWEYzcDNwd1dIekgzWUttcnhTaWYyUW1wbzFFSjJZRmJrR1kxR0ZlTXVwMXdWWGV1VDBwQjJYWnJ6MjRCM0ttR05LcUdic0pKNDZIQUI1NG5PZkxqOEtCdThMczdNZXdvcG5DU0pQU1RoYmNYVkIycjY2QlllcU0tRFZxOUFmQTBodFVOcXZSSjNfNHlGdTFYRU9oRU5ENFBvSFR2dkZLbXdqRW8yR2JKNEJBTDRFZzVCRnZIX2lYeUszNXFHSjN5TzdmNlFVX3AtWVhfS2RkTHJXUjVpenlVT1NoZTlxNG1oeVlyZlFjVjRtR2lFb05iY0JJNzgwVXJYQ1NyR3lBN0hn?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5255",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI Monetary Policy Review December 2026 - Drishti IAS",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1lYS3p6bndtOVRrWG1wZmR3eTV2V0UyMlJZcDZfTE5STXhFOVY3UkRPS1JvdWlNdTNpQ3Q0c01fQTFyT3lzUFJiYngxVllldE52LVI0TE5MTGRLdU5Xal9yeFRpZzF5dlVwMlVub3FfbzFrdVY4bDAxdEZNRkhSMTJMOTZpV2hGYUR2UWRaNndEQ0padzFYd0xQZjBHX2FXOGZF?oc=5",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "art_5256",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "‘Expanding Market Access And Investments’: Piyush Goyal On India-Canada Trade Talks - News18",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdlI4b1NSRmRTa3UzSm1XdmdsLWFrcFZlYjZoWVpOWDJPd2p3QktWS1N6dHlNdjZJNC1ZSmdRZXNtN21SMzFFZldsY0syMFlWbW9GeDBuc1lsV3BSajF4WXgtY19WOVZ3T0tIUHNvbGUzb1A4Qk4wZERydWxWREl5a0x1dlRZbkwxQk85VVptcVRuSnJjT3VHdF9OUGdUbVNzckFvMmFSQXUyS25TR0pHS2lUcVZ4ZmhtaFhpOGZ2RGPSAcYBQVVfeXFMTVJPbHc5N1R2bXduSGJhM1JQbzZ2cE9YcDZTUkJPc0x2U3NmdTBSUXBhWTB0aHQ4dE44NVhWbURNM3ctcTBPNFpnbFM5dlZmb0Rua3JnbEg1eXBFdkdFTEplYjJ3clYzZG1EeHBGVHd5TjVZcmV3bEhPTC1CNnNOUnA3MVoyVDJtMnFBS2s5ZGpWUjBHekNnaTJtTE1WNVJrRUxMX1ZlQXJqeFJfSkRXSk0zWVJkODV3aWZkV0h3TkpJU1JyT3dB?oc=5",
       "date": "2026-12-06"
     }
   ]
