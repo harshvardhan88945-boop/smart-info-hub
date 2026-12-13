@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T13:01:22.308329+00:00",
+  "last_updated": "2026-12-13T15:57:05.365042+00:00",
   "jobs": [
     {
       "id": "job_5",
@@ -13504,6 +13504,58 @@
         "Post Graduation"
       ],
       "state": "All India"
+    },
+    {
+      "id": "job_7598",
+      "kind": "internship",
+      "category": "Internship",
+      "title": "Internship Experience @ Thukral Law Associates, New Delhi; Conducted Legal Research and Drafted Legal Notices and Applications",
+      "source": "Lawctopus",
+      "url": "https://www.lawctopus.com/internship-experience-thukral-law-associates-new-delhi-drafted-legal-notices/",
+      "date": "2026-12-13",
+      "qualifications": [
+        "LLB"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_7599",
+      "kind": "internship",
+      "category": "Internship",
+      "title": "Internship Experience @ The Amikus Qriae (Online); Worked on Legal Research, Case Analysis and Drafting; No Stipend",
+      "source": "Lawctopus",
+      "url": "https://www.lawctopus.com/internship-experience-the-amikus-qriae-online/",
+      "date": "2026-12-13",
+      "qualifications": [
+        "LLB"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_7607",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "\"Fight for our rights begins\": Jairam Ramesh says millions witnessed in Mathura that change is inevitable in UP - ANI News",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN1NDWFpVUHFJNklBaVVJUlpnMkNJYnBTSXNBbFplcDNWd2lxcEk4ZVZsTE9Oc0V2REZRZFlwR0lhdG1VcFU5Zm1WaF9nMzNCVjE4cVFlZ05pZkhDNUVVRHhFeThUYVFad3ROdDB2YXpvZFR2cFFsTy10aHJpcUFsQ3JhOU5KZmZ3RFU5YWs2Qi1fT01kTHZ4cFd6VlVnTm9aaTVMWGVwSkVjMkJmeHNnVGNxZFQzS09aUzI4eE1HUWJRQ1RrdWtKaGVBVFZ2SHdBWGczWWZwLWpMeng3UFJEU3o2cXlENHcxNXhsTXdBcklaWHllcVBYdG1GdmNodw?oc=5",
+      "date": "2026-12-13",
+      "qualifications": [
+        "General"
+      ],
+      "state": "Uttar Pradesh"
+    },
+    {
+      "id": "job_7608",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "Jharkhand HC restores FRO, ACF recruitment, orders state to proceed with appointments of successful JPSC - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZm15WTVWWmxWdk96N1lvdFM2UXYtbDM3eVlIRnoxMzJpWm5EWUY1R3IwdThVNVVna2wyOFk1YWJaZFVyWXA1NmtRTTVrUzREZTZ1eTR1dWhUdUJ4WHRGZW9NN3ctNzc4a2dBeEhOU19Qa05qazhtdUp4anFfTDEtZVhmbnFXYUwtcWVOdHFXMDlZX1I5VFpEZEhDQVU1S21ydDJYd1Q5bmVJUF8yV3pLWmNPcVJPWDVlbjV4Tjh4OVBETVhmUVFLRGtQQ3QxRDhOcFVRbU9HOUlwLXd1Qk9TbEU1LUl6bTB1aEZlRnJjQW41VTFYa1RvemZwYWZNNXBqMGJheUwwMXdHVjRTSGRBekhuUFF3VXphMWfSAZ8CQVVfeXFMTzl1YkFsNElGOUZQV3lUWjVjNjVYS3Q5QzBsWWJxNUNTcXVVUjdFLWdzX1c2Y3diM3NPQVhJOTRneXd0NkczZ3pSeWhSVkYwRS16X0wzS3pkbldKMFhTT1ZLMWZadmY2ZmVOUk5tM0NBN204bTRjYlktNkRGVFZ6dmNzbDM1RnNaMUlUYXNxZmpOblNhY0dLcmJ4ZVVLQjlQdEplWU1idHd0bjNIZTlLMG1UeVBZZ0ZaM2lOa185aFQyTjUtQTRpNDI3aGRaOGVpcmpoaThTOGRnVVpJUEpJbG9ZdkpoanJqQ1VmaUNxUzNEVGw3VE5kTk9nYWZPRF9DWU5JQ195ajBoS0tUX1NpQ0hNanRGV2pCeXhNSXc1QTA?oc=5",
+      "date": "2026-12-13",
+      "qualifications": [
+        "General"
+      ],
+      "state": "Other / Unspecified"
     }
   ],
   "articles": [
@@ -72536,6 +72588,465 @@
       "title": "India-Canada Trade Pact Hailed: Boosts Exports, Investments - Rediff MoneyWiz",
       "source": "Google News Search",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTkRoTV9RRV8yVXpGTzBkRERRbTk1eVl2UVFVUTdRQ2FQemRCX2trZXdlN3d5TkVrcFB1VmJ3MElQbGpIV3ZfWnZuemZJVGFrUUdzTnJYR1NLdVZraThaVE9SaG5sWnRyT2dDNExxcXVxTzVUbWw2QnF2eFpaaVdxMWRfdjNtS3JSR0I4Z0pkLUlsUllLZWJIRDRyUDFKS3dMMl83Y1lGTzJNdGhKOWfSAbMBQVVfeXFMTUhDNWh1SFZ3UnFiSDhHMVdvR1dSdFN5MHlKV2JaeGdTc2pYb2RueC1Gd1FvMTZ1SmswMVBxYkw1ZXo5QVFDOW9IVWtuT3BWTldJQ1BleHZDQVJNaEZnT0pRNDFINUJpYW5RUDA5Rzl1eVB4LXpyQjFZYVZRc0ZER2dxOWpHbURsRHdqSWFOQnppUEZ4cUtWUzlQUW82LXM5cnlQNXR3Z3VZZTliRjkwM05wMFE?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7597",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Supreme Court showed rare judicial maturity and statesmanship in Article 370 verdict: SG Tushar Mehta",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/supreme-court-showed-rare-judicial-maturity-and-statesmanship-in-article-370-verdict-sg-tushar-mehta",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7600",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "When Does the Supreme Court Interfere With a High Court Judgement? SLP Grounds Under Article 136 - Legal Service India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkp0TktKOWthZFJlZ3poMDRmazRvNmVRcHdJRFlKZ1R5VXk2ek1aUzVrYy1pczdzRWJsd2xseHQ1aGJfYjRBblhXNDlJam1sUkRvMFAyYlh1ZzVheVlhdXFqdDhaejZEdW9CUnkzdHBRdjZfcGxfYXRFU2NoRnNMbmdZVHZxeTBWWlhEQ0FFYVh1UGg5NWhTOXVaY09xOUplQWhlTkVqMjFhRHM?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7601",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "From bars to creators, alcobev brands rethink the playbook for consumer discovery - Storyboard18",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUkzVlNzQk5DQjI0Qm5ZRi05amZVM3plUE1MOXBnN3pDWWRoVzFVeXhPY0UyMzF1TFNsbXFmYXE2UTBMeGRKUF9GYkpJV3E1MzhuUWNQQmhWSDF4Ry1nNlRjdktKNmVuQ3BvSzhkS0VGLWFRZFRLbnNnQUVTU2ZqYWJPdGxkamt3YVE4RWRray1xcnBkcWxQZkF0VlZoYy1tMjBIQm1SSkdyOVRzU3R2TTB5Y9IBuAFBVV95cUxObTh3eW9qbTcweFBOY0FyUTJ6SFpGeElzSlNvZmpOUHhUTUZtdEtOb2REbTF1ZFJ2cXV5V3lxaVhTd2ZTSjJlNmxVb0ZFaU9TMlhTb3B0UVcwRDhuekVKUURWWFFNMTBQMGpjZ3NlbHdFQXJwV00wYlFmMXZGMVlfalpEemdCdnB4SzJyOEJrU05HNjY1aFFLR2hwWk80Vy1nNm9QZjZmV3dxV3VxbmRqNGI2bUNaQUxZ?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7602",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "NLC India Renewables Wins Solar-BESS Project at Rajasthan’s Pugal Solar Park - Energetica India Magazine",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTY1MFdxUndQbGZjNWFyV242dDdXM0g1NVFrRXp6ZTV4YTR6Z2tVY3Aza2tMOWd6QUM5VzJ4eG5UNFdaemhzQ2JrUDYxR25xcEZILThuZklhWFJzRlZzbnduVk9JSXlJNTRFSWhnN2RyWDgyV0ppdF9SQUsyT0k1NUd0bW9JU2hscUFNVnRobzRlWVcwWW8wRG9rWFNKRzZfUFlWakxOMGIyR3FGRFJESXdHZw?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7603",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "BSE Wins DSCI Excellence Award 2026 for Best Security Practices in Capital Market - The Newsman of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV0dJOE5WRHFuMTY3My1UNExuaTNhcUs1WVlnUTY5elZKT0MtalFLTzNNSkpZYkdBcG5xajJGSzNsWlAtZHE4SDdhaGtjaGVid0FWMW85Q0RjSGlrcU9xNXJyTVY3cXM3Wi1FNjZGcl95V1J0QjJFbHRmWUs0SmN4cVVPQzdPTkFFZ2dsWWg0S3Axb21CdFIySG03VGlOVTl3a19FNW9CdVZIQ2FIaTNYTS1R?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7604",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Haryana bags excellence award in urban transformation at 19th Municipalika 2026 - The Tribune",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ095cldOSFVFd05oOEVzV2Y4M0lPdmd3aDZETmRXS2lrcTN3eTRKVDREdUtFOU5rZ0lBODNRLUlkUENTOElibVlOa0Jfa0h6eThsRm96RjRvWUdpVWlJVGxHNVJYZVlBbWNHNktMNktFTWNCNVhOcjg1aldXaEl4dElzTTBJRFI0Vm9Mb2hlZ2l0dnp3cU9NV0l2cUswRFE3MU5uNjFEREFKdU1jd2xEM1pzU0VUZ1llLXM1dS1vLUpCdmZfR05FUWV3N25uY2gzSXhvRnp3X21taENVYXpj0gHfAUFVX3lxTE9nT3lyV05IVUV3Tmg4RXNXZjgzSU92Z3doNkROZFdLaWtxM3d5NEpUNER1S0U5TmtnSUE4M1EtSWRQQ1M4SWJtWU5rQl9rSHp5OGxGb3pGNG9ZR2lVaUlUbEc1UlhlWUFtY0c2S0w2S0VNY0I1WE5yODVqV1doSXh0SXNNMElEUjRWb0xvaGVnaXR2endxT01XSXZxSzBEUTcxTm42MUREQUp1TWN3bEQzWnNTRVRnWWUtczV1LW8tSkJ2Zl9HTkVRZXc3bm5jaDNJeG9GendfbW1oQ1VhemM?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7605",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Naveen Jindal Receives IIM JRD Tata Award 2026 for Corporate Excellence - ANI News",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHVrM1pDc2U0R0RjYmlfX3FYUkdjRkVrUFA0N0JIak5JT0lwRktwcWhLQTZSandEbmJ0YXVfWUhlRDg0M0VXMTZZM0J5MmRtQjNHS21NQ0JSOU1qYkpjRWZPSnF0c0MzSnlRZzNxZHlRb3laY3psejVuNVZLN3FBeFI1RENqZGpyNU9LMUY5ckpHNGJzSTBVaWhwZzFubUc0VkpzRzVqRS1pZ2NFMHNJVXI0dXhsVy01cDdyRE02QW0?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7606",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Namibia’s Nandi-Ndaitwah wins prestigious 2026 Global Water Award - The Tribune",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcExMQ0RLRm9nd0pqaWVfSW9pSUxndDZNbzNvdE1rOUtpaHBpbDU5MFZiLXpHOG1NUnNMV05BRW1nTDV5UVNHSHNSc0cyYU9aNjgxNEk1OEYySzQ0Yi1rWGdfUV9tODhqWjJib2VPbjBKTjU4Qy1oQzIyTDRMc3AtVlo0S3d2Zk9OeWVnSUhCdzVUbTRhWl9sMnlkOG1JZHltMVlnekVHajbSAawBQVVfeXFMT0R6STZuSXVkSnFnR19WX25sN0tVNk9wazNIdl9zemcyM0h2TVROc01heUZZaXpWMk5EYUJ5LS01TGd5dml0TEJSWndQZi1Cc3JRVzViRGFpVmhXMTZpeHlSazdOYWVQQ2hkTUZIdWNTU0JvYnRlU1h1SmVuOXRYZWxwUmZYWWE2TWx6RUhScW5TV2g5Z29iZDZJc0p2Rk5WbjdIMTZmbTNhR2dSOA?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7609",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Delimitation Bill, Women's Reservation Bill enacted through due constitutional process: Arjun Ram Meghwal - www.indiagazette.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUkhDRWluMEQzV3AtdlQ2VHc3ZG4xdkdGVXBqSVlhSENpUTNoNncxaGRzWEs3a2dlUjV2MVF6aV9TYnZRM29tR2hWczJLVVFic3JlV0t4Uy15UzgzcGFJNU9WVTI3eFZsMVRRRERILWVDY3lCbE5FWWNybzF0MDBTblNtT2g3NEpqZmYxVlBOUGtMalBBdVYtOHhhZml3VTZVODNjM2ltWlNPT3ZfMXFBSVd3Tl96TjE3UjRkQjhMelY1QjhkRXhyRXhIMXA0MnFGbmtGcmtTS2t3Z3ZyT2c?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7610",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India, Canada announce trade deal: How do they each gain? - Al Jazeera",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGxEUkJjT1BkejVycmx2cVV5YXJ0V1k4aW9Vb1FyQnNoM0NOOWZCUUd6RTRTd1NrSW4ySEpQQm9pSUlrOWpBX2JBMm1JcXliZzhaRUlOazI1SGYxQTFsc0hTX1p2dDVfRV8zSnZoVHpQcmRPaTJleENjUjRxckwwZE5xRm1KNllsSU42UDBZZnotcG1RME9DWVpkUUXSAaIBQVVfeXFMT0o0NllmN1JYZFhqeFAyZWtXRnhmUnJ4Q0ZQcFlvaC1EMHZ4WUZwZEFHTC1zS3NKTEViTzJfTlY2U2ltV1l5LTZ4eHY5VEloc3lSZWpnOWJ0bTdEbTRCS2k3a1RlUERyaVB0T1hYRDJPUTQwWDExRnJtQUJOUXBXUzJGdC1wS0kxa0N0MHZVZ3A4VzlfUm5zQmxlSGNaU0wyUmRn?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7611",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Trade deal with Canada: How will India benefit from free trade agreement? Explained - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaEFPekVWdFpQbVZnNHAzU09QLXZrUmtuRjJRQkctaVNRazA4UHN2VWpZbXYzR2NMUmxIcm1zcWF3b2hNZWk3TVFWUV9KNmlrS3NlcDFFN1pRMnhiSXREZTNLenhEdkhkdXdaaXZUM3l1REIyWm5TeXVQU3ExRzc0bTgxMlk0MVZ6N3RuM1pYRk1SdkxsRWw2a3lncXRqNmFmRE9SX0pXaUN6d3VwamdKdV9qdlQ3SFJBMHRwbUhTcGFOVjdDTUpyRWxxQjJoVzVjdnZpeEgwQ3ctWUdvdDhqRGwyS3BkZHZMNUxpQ0dScnVEX0t6V3hBR1BKRdIBgAJBVV95cUxQMW1IMWJsWW1EdEdkdXZ0YzByR2JpTkxBTnY5blNEQXp2Um5TWDhmT3ozbDQ3Z2JEQ3A0d2lBRVZoOFExajQzTDlvbjY4N0dUWjdwYTRMejREN3h1MTY2cTh4WHdhdGpSbk5KUTktNEltUWotNzN3VFMtR25OQnNzdU1XNGFRTWNHdkxBMkp1RjFNaXVwNUx0b0s1bEhXSm82TU1YcjNTYXJjTXJaMXVsMkY1V21GRFBvUDNoN3NDM0xzNUdaLVFPWVdiM3d4UXNPT2Y2ZGd4S29tU200NkFHc01vdzdrdHh4N0pqLXVUVTFwZkptem1PN0FkY0hmUF9X?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7612",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India, Canada conclude negotiations on landmark trade pact; Piyush Goyal describes agreement as win-win deal - News On AIR",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1J5WUt5blhicG81andsTWhWc0xyaHc2cWpUeVNOMGlqQVRDWjE5eWtVMm1lT2h6WThJUFZnTUI5X3NfdWhPelA4d1p3T1lBMkkyYzVMS1o2bkRoMGRoUEd0aFFYem1PZV9wWDhmWS10TUxlN2QtVGx1TE0xTUQxZXh0RmlybWJ2SHEzUVBWcm5qSU41bHhPRGN6NVVrTGc0UGwxNDFVNUpVY2tXd29oX2tuUFNDcWZ3YmUwMTJTY3Y1UVJOQjhTNnZaM1o?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7613",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada trade pact | Almost all goods to get duty-free access; Ottawa to facilitate $100 billion in investments - Deccan Herald",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa3N5N2VfX1VMckZfQkxvdE11d0pJOEZUUzJWT3l4QUZ1TkhfQ3dRVXVrWmlSZksxeW9UVTVkMXdNRklBR3BqUE10YXVDZHZwaFFLUFpOSWMxMDhmNzFJS05YN2dLMWNNVkxwUUxHU284MkZQRlJ6UWlOazNUeTdFTU9VV25rWXEtSThlY0VXUmt2dFVYdkw3M25Jd3oxYVpGRnN3Ny0zWER4dFJRX0QxcFdCSEQ2ZHB2ZTg1TTdDZjVleVc3eW53RzN6Z3J4blB5QlhxRlFVZl8tcWt5TFRicGNiU0FZS205Wjg1SUktdw?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7614",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada trade deal: How duty-free access could boost India's footwear exports - CNBC TV18 - LinkedIn",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaWpvNENJNnZrMUxDRDdrYWdhbXJvMjc3bkszcGdzSVRMR19NMXA2a2xuRjI1cVg3WlVFN2JFQ3JqTHJCZE1ra05fWnQ4N3RjUVQ2dG9zNjN0TGRHWnRvbVJJcTFBWllFV3VXSHd5Vm56YUdsNms3M2xoTFZ5Vm9BRU1udzVwOW9GVk5nQ1hibWI0Rnp0Vjl3enZhVkxtRmhjTXBFRjZGeVhXOV9oaFdzUXpRakxpMHZQMlVN?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7615",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada trade deal will boost exports, generate employment: BJP - The New Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdmFYeDRuXzBRQm1kbjBJb1VQTDAyaWQ5R01MVUQzWHY4M043SmJJUklJV2p5V0c1bUxHVHVQbmJGQlFtRE1vVnVsMDN5TDFRWUtYSUpxb0pZMHVHRTdZdTNucmFnS041TzRpOTJjTjJXUFVUbFJONzY5WTJfUFhxdm12TUNmWkdJQUY2cmxZMjMxM2VzTDJFZ1BmUEE5UkdoSGFZdzROQTZFeDdHRnJzX3hHb0IzdjZUTnI00gHIAUFVX3lxTFBlN2Nybm41SG9UcEJEZnJseWUtQTNsYlV4VEh2UGN3blFXLUZQQUdTWkJLZmxxZWlWall4bUlMd1R6VUxVTUUzcGYxcVJQSXRWUG1HdzlzczExSVFTREtfYkxGVnlMLWxZS3k5RkNDTGkxeTJLSzQ0aXUzVXBrcUQ4cVB3Q3Fpc21TRUNPQk80a3BvbjZENGM5bHFNTGctcjZBM3RpT1ZiWTlER2RKMmllcWx4U1AyWHYwS0ZqbElVdXhNSlhKWEU3?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7616",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Trump plays cupid to India-Canada free trade deal - Telegraph India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmt5dUtIa2RPLUtsazBCY29jdkx2V3VEX0lvWVU5Q0VQZG1XdjdEamFUU3owS1c3RVExM1RCN2JJekFvajF6MjVrckZDZFFfR3pZM1R0OEI3c21PT1NNUU1wZEFCVmFVY2FPNnFPNFJGcTRFeWlzM28wSHhlNmdHTTEycUhSQmxield4bDI0YjNUdk9ONU5hbmk4cS0yT2vSAaQBQVVfeXFMTm5MaWNGdDlTN0w3dkVCREFlX2FrZDRYcTdqdjJNM1FSY251YTZQOXRFSEJRXzNkVXRQWWhkYVM1Y1NxRXJjSENtbG93UWNfWEMxMlBZSWhoTmdSRV90OVV6V3Y1RWRlRUZPM1J2eThPMnNGUVFRMTMtWEI2RDQzSW1fUnUyT3RJa2tleTlwUXNrLUFpYlprZlRaaTBsdkEtdUhGazY?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7617",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India, Canada agree to double bilateral trade to $70 billion by 2030, begin new era of strategic partnership - DD India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNDhUbllNeHRLVFYybU9renFZZldtUUFZQ3ZlQzk3YnYzeTVKbjROX3pUX242RXJudDR5ZWpyZHFDM1BVWVZiZ0diVGJrVEk5UzJCMW9ET3BYSVozTG9vZ0V4OGQ5Q1pfM2dic0ktSjQyejh3LXZfRTh1dVRJbUo3WDc2TDQxb0o0dE1BbWNqZTN4czFEZDJKZ0dzMG9BM1hQWEhCRGo4WnpHcmhBcVZGby1DSVd0T0xWNWZydWNvRmg3b24yNVlITXREaW5KVzd5NlE?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7618",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India, Canada sign pact, aim $50B bilateral trade by 2030 - YourStory.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODZ3UDI2MUs0d0Q1NnpmakFNMXYxUVREbGpJYTlRWDY2V1FsQzdnM1dBTFBWbEdxa3hPWUgtME9Ec3BQTk9xM2NsRkRHVDR5cktvMGJaWmUzZzQwQUl3bzUwT3B3ZUhJN3BCNXRXbWJuazFOZllGQ0JscnJHUWtxeU13ZUVVa2NOVXpyblBpTkE4dzJhWWc?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7619",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ1BaTi1sNDV4SDhjM1RScDJiWnVuZVYwaWxIU2pYa1dwejFqc3ZLaDF1QUx6U1k5cjI3eGtSZ3g0aVctWmRGSzBrS2FZT2dFYktPRGJDb1ZJcGstaS0yaVR1VE9yRmZOWlZZbE9oU3JKeWpTaUw1TUduTjBrSm1XQU5JNTQzSzZjVE1IN25xOTZOMlJtXzFaOC1vNXZua2dpRUp6SE4yYzgzRnRoWHpXaXludEdSNzlWdzZCX0pldmF3VkNNQzE2a29UNmLSAdIBQVVfeXFMTmozd2lVYWg5NG9PUllYOHFXYVlYVTR4RkNqX0taM2Z1U2lJYnFoYjltZnZITnE0d3Q5S1NsNVg4V3E4X3VoQl9jbW13VVRjanJCYVdiQ2FLVVVZMUNPRFU3cVVNczZiYlBvX2FHQmdmemlsdF9nTFBwb19PSWV3Nk5VZVRxYkhhR2xuT1pReHQ0d3ZxNXo3eWxRUTgzcmsxWW92QjVVUUY5Yk1zLU9YNkdqMWxla3EtX2JUc2tEMGsya0cxSkl4a3p0a3A0WUxCNjdB?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7620",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada CEPA: Industry welcomes trade deal, sees opportunities in manufacturing, MSMEs and exports - Fortune India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb21Bd01NZHBkSGxKVWR1S25qZWJhQ2luSDRxQTV5N0xDRy14UXJwUTlubnI2d1ZpbjdseWNOMUlNMnkwdzNHeW9vU0xHM3o1TG9WdTFqX3JLV3UwN2p4YlJNY3BaUnlUdm1vNHI5bmV0Um55VUZqNGROTmF4R3RKWS1fYmdRRjJ5M2l3QWZuZm5VVmhiQ3RkQnI3eWxFQjVaNUh5YlFRY0VyVDlDQTRfcWx5V1o0NWwwRDg1VDJyVzQwWUQzeEpiamY5RjZrSENjWHlCd0VFTUUzaUQ50gHqAUFVX3lxTE1NOWQ0VER0dFFsdjNPWk1JSXczS1NGSVZZQ0ZTZ3h0ZnMtSUhRRDk3SV9mSnVrbjJuenZhVTlNelpYNWJqQlZGeFkxUERRVmVyTTZqcElTQmZvZUNnSm1QdUFJV19oRnNwRGZXM1lzdmV2UW5tM3BIa2czNzc1YVdYTUgxQ2lRMnZTMmNyZXBMNFNWekp1UDNpdmRBaUoxbU04TVc0bXJiUzFyUlRJd1FoZTVhWlQ1RE1seG81bVRuRmh5cXpoWFZJVkFnMldtSEk3VmI1OHpFU3Q3VWpDZm5oMFJsWFpCb0h3QQ?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7621",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-US trade pact: Piyush Goyal says consensus 'on the verge of being reached' ahead of PM Modi's G20 v - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQUno4SDB6Qk5ISU9VcHVndG1TNXpsMXljdFN2OW4tSVVWb1pPQi1pOXgzalU3OTY3NEI5YnBRbDlDcEFUSXh6S0hFajBxX2VGLWo4OU41YVZJdHREaXk0QXhtVURWUDFpdE9YdUVodWJSa3YxRTR6Wl8xNnAwQ21IdndzUngyekdFbmxvNzlYelVpYlFVc3RwdC15RHBFVkJpYktKOTI4OW5QeEZUQVhhTnJmR1ktQ1ktTndnWVplcUF2cFhrVE1FU0ltdUFHUnZMdzFfb1FIQ3plOWZJZUltblcyd2xRaFI3SU84SlRDTU8waGMwZkNoMHM5RWk5X1Q2WUJQSG1vSm9fUlJub2I2SnBHTEhUcVBLMmxn0gGgAkFVX3lxTE9QeENwWTNPTjhpSFpRWmFiV1lGTHNRaV9HVVZCMGo5eDhpNzA0aE5HamRWaHA5NGV1ZXlNNTA4WkFfQktmeExOZ2NEMThPcThLcTgyMUtzYlJITllqX3pFTUYyTEhQXzZKdGVMblZtem1yOWVHUXNQQUhiT3pncUFWc0V4YVhJT1NlVERMdkQ3MV9jTm5tMXQ5SzVjZUpZUlpJN3JobDNnQUlTdDhhYlVTZmd0Sk9QM1VVUmpLVURCaWxtY1lScE9EMWVObG15Uld6SHdSaDh6engwNGlXdDhlLUp5VXFDaWhmaC1XblZoWDVvUlA3RThXNUFSb3FzbzdMWHBqMjNVdjl6cmhkbnFMNmd2bXpVa1VOOHY4elZUaQ?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7622",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Putin On Zoom, Dinner With Xi, India Trade Deal Buzz: What To Expect At Trump's G20 Summit - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXdPZkVTMXFucEY5cE1rbi13ZWlOV2hfVVdDSFVkZm10SmlUVlJidUppOUR0LW8yN194ZGU3eXFxbTlubjl1blpxc3lIbmVhSHg4NFNwTWxISGpCdW1oN3VoYlNsSVRSWVVrWGZCeEhyRTFwUnlPSkhxQnNSbmVkTnJkTjVyT3lPQ0FIMkpvZ2pCRmR3MGRreWhreWViT1B0YVNXTXhaOC0wUVNwSE83TGFkM3RKSlNVbE4yNWpkT2tzTENaeUHSAc4BQVVfeXFMTVBZUEZFQmVWOXNaUjducEp0SDEzS2FNVFFJRFIyTTJUbG9iWE50X0dCOUtIeXBWNXpacmE2LXRuY19WT2xrZ1pRWjRWbkxqc0pENHNoOS1ZNG9IaWFtN2JZeDBYRHIzTXR6TlFxdVg5WGVVaGdnSGJIVWUyQ2NBbEFrQmhyWnR3bFF4TnV2bDcxTS1xempFalh2N0R5b3ZUaUFuT2diQ2VkQnJZQnBrWm1WaDA2bmY3czJuZ2xoc3U5bkNYN0xheGI2RW05UkE?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7623",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada trade deal: Textiles, auto components likely to gain most from tariff cuts, says GTRI - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPN3U5OWxtOHNnU2t3dExBeFpmdmFQVHR0dGVWbUF1eTFac3hnTmx3emlxTmh4SWRneGdMdFVicTE3MWpGM3ZCandCUEpkaUNXbk85R3ZZbmlSSERPUXkxa2NFbXI3MWYtV1gteG96cGdIWS03NjFLdUZnNlBhWWhsaVg3VktxWWZOczhlUGoya2w5Mzk3eWFxakJWeE9qOWVMMFZLT0tyQ0ZzeVIxb2h2M0IwdklJdHVnN0VVbThhcUZDc09sNVhMcVBBSE9CQVBYMmlKRWphYS1rRGJFa2FneE41YVRBem1US25aLWtSYXc2alF2MUZyMkwtZkdBU1BURWM1QUtGRzlHY2JaQVHSAZMCQVVfeXFMT1hzZTNfYkZDcHhBT0hlRk5DMUJmY2VsTF95b2dIRFMxMEJVMDlVMGJpZVIwOTdwSUpGS0tfMlVZeE9XRnp3REpibWxUNWdxcGNZT3hSa3ROeUpKbHo3ZnJVTUFFTDhnb3BPOXV6emJkRUhuUkZVQVU3TUM4ZnJzaHItYWtMMDBCcmdacUF6UFRHLXk0NjVPWm9GaWhoM1BfWi1DR2VlSlNEM2ludEZ3MmVoZEIwZ0R3a2FiRWpoMkFNRmthUVRwNVY5a01nLVMzQlU2SW14b1I2YlByelZ1US02dG9WNFF0eTVkdDB1UjVSczdyenJULUE3bEY5VlNwTzkxbjExNVpxYmxybzF0QWlURmM?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7624",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India, Canada agree on annual summits, sign pacts for CEPA implementation - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaWpSeVhad0RqVC1MMG41RmVNS3JDR1FDdG1yeG54czZyUTZZbjlDZ0ZzR01lVXl0SUltcHRzT3NzYlQ1QWdlaUVHZE1hZTJRNHZpcFIzcHhPS2F6T1BNdUxSNVlnZ2dycHVaN1g0Vk1PbnVDZWZqU2pna0xBYmkxQnRBaFlxUl9wM3dpV0tjY0NpVmpiNC1NZm14a2pLX0Nma2JsZVh2MzAzQWxYdU9RY2JISTV3bE5Tb3JONUJVVlNLR2htNm1FNEdjXzhzWVkzaW5kedIB2gFBVV95cUxQSzFPU1Q5MUxiY3k2U3duaXJOWnctUTRIZXY5WXNBT3ZreVRMMDctajhibHM1ODY1aEUtcVJmRzVTTEQzTzhhaC1QaTlGVl9tbjJEVzIycVVyUFdPYllKV0xPZ3F4ODhHUk10VEVLeEp2MmNxV0FUYVROYzY0cldOZEFPWVB5b1M1WHFSTkNuYW5OLVpkT2NUd2FhZHpHZm91YnNDWjVQamhnX1ktT1YtejQycGRUVUtrV1FMREFNX0lGREEwSHoxM1h2T1VYbE43QUxiVU5VUVYwQQ?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7625",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada trade deal: Medtech, pharma sectors see limited gains - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX204Z3JVOEpkaWo0U3hLVW1DZ0RmLVdWWDB1d3pZbkdFSzRqcWxWcUd6a2lCbklhakktV295aFdFOElSZkFjYmxFNjJjMmxsbnI4Ukl4NG41Z0ctaGVaanNjWlBKT0otQXgzc1lUSXF3Ri1jX1NMb1FwUkZtWFF6c3VfNXE5UklLTGxQbVdfYWtsWkpLQ2xBLW9yd0drRFJiQmJEUkFIcGtvTnpEX2RlZ1VvRk5RTWxPa29yemhfcVZIeUswRGVzRGVmWULSAdIBQVVfeXFMTmlWY1VNOE43WnBiLVdEaFZsa1BJWGFoSVVpSG5kUy1vR01fRDVVVDFWRDZKa2F0dUQwcVpaZGlsblI3NDhzYzdCSHphSFFLQ1k3d1BiVmFoOElQR1hKUWhiYzZ0T0VqeUpwTVlaX2NmZnp0SHd1WEpWQlR1QlBjd3dIOWtIR1c4Qlo5dTJ5V0ZBb0RreFVzUVVHRTZwdnM2TUFvaXh4SGZvUC14MDVUdWFiNWRHR3BtSUZveFBtcEZmWDdXZVphT2JjdWwwb01hS0JB?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7626",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-EU free trade agreement: From market access to shared prosperity - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcUFBRDYxZW43UkdTalhRVWJaekdnRUJCV1ZURjNFZU5ZNUdyc2syY3NpVXpVX3B1WUVaWER6T19sMjVEWmNTOUg3eXZ4azBmWWI3M3lxRXpXWU1VLUptQjVjZHZIUV9TUU1nMndGVS0xdXFsZmwxM0c2TFgtZldGdWlPZTRLT2JRVGVUY3lVNXd1SHRYRTFlT1pkaDBpS3BIQXRtRzRBMmxfUmM0Zy1pSjh2WXZuRFNXOHFYM1prQVFtcmNpb3QtNlR6WUp1TjVLNGxxamp30gHbAUFVX3lxTE42aEFlM1IyRTBfNmhtTmtsak5naEU1N0VIMzJsMWpGTmpMU3FTckU1RlRUM2RLSVpIWktwUVhMYVVIYTVwOWUwdlBBdm13OGNWdEUtTHdEc0o4VmEyLUREeXA2TkN1Y3ZKcnc1VGtZRW9sX1NGOUVTQ3VKekRLSjZjVGJBZklYazA4SEFDMjYzWnZUUmxmUW1fZ2tiR1JuamhKU0VBSFVFOTBVemN6Z2VDQXZyXy1OUW9rTUdPYXBxM2JYWDRxekV6eXNSRm1pelU5enZxSU11WnFUWQ?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7627",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada trade pact can reshape North American supply chains: Report - Tripura Chronicle",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbThBU0hwalBOMmxXREVsSUQ2bS1JM3pNbEcweGJnQjZzQW5RQVZMOXVSUk1KUXhVN3pIaURsbTZ1RmdEQmN3Tk4zc0ZiY2txN0t6M0hNRjY2NlJQRWJBV3pFd3JIN2kyczdJdVBYMWJ2U0tnVW9XN0d3am1VUWRlMDRxb3FaUTRNN3VVcks3bjlBT2VJVEc3c1F4bzlQZ0x5Q1lLZ2pfMGFwQWFuOFJhTA?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7628",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Video | Beyond Trade Deal, AI And High-Tech Core To India-US Ties: Envoy To NDTV - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1RlaEM0OXJWSUtfT1VHTmRNd0VUSDVWWkpYR0VCU0dJOW9zaEdwalhIUm93M1NGa2g5XzV6LTNtRHVjLWNLLV9uZGxGWEJsUHJVMmJNZ0tVaTloQVRtQlZEVTQySjQxb2VkblFkdTFGalRiM2YtNXRrZGJwaktLX0pmOHppcXpWMVJxX3ctaFhIMTM3MHlsMjdvZFZhVkQ5akhiTk9FR0o?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7629",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada CEPA opens avenues for wider cooperation in critical minerals - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaGtFSDZsd0xCVXdDTnBVWnU3RzZTNGRSdlQyOWtEaFpxekhSOTRzRF9tem10eDMwSFFBVENCQnh3RGp1VVRnejFsSFh1UjNVcC1JckRoRlFnMUhUR2pZRmtxZThvYlJmbUJvMGcyR0hyRGd5cFQwZ0FXbFV4Sl8tR2Vac185dTdDOXRwNnd3TmtnLVJZY0lQR296NF81RjdkU0szUXlaOWd2TmZxdG0weG9kR0M2dlVoekhYU05UVHktZHUtaXU0SVF5c3hjX2RES3QxR2pGMETSAd4BQVVfeXFMTVdYVkVxTGJZLTNzMHY2TzFtN1RYNm9aSFRGSGVWLUItQjdwSUFYRFNYSEVlQlV6RjQ0am1vV29LSmYyX1dfYjkzd3NMN19zeTNsT2FrZVZvd2JtZ1laLTRhdXFfejVfNnU3MF9PbjZvQzZmblRueDhJNWdiNGlEQVl3SW1vZDFZNExUYkFGRkhQUWI1eHluSWhuWGFxVWlVVzRYTUNZcEhPWFBIUHJQRVhVR2lVbEhES2QzNlJSTG95cXFmRVlheEkySVhjS1ltQ1RjbW50Vk9YWEhycFJR?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7630",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada pact may rebuild student confidence, open skilled job pathways - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV2pXdnpoSDR0NnZRUy1iZ3RVVHZEZms3VWg2azVBTFoxVHc0SnpYY0wtME9TWl8yb25zaURzRWRHdlpMUXJmdnFZTlo4bFVfSEE5Nk1zcWZRM19kTEd0SlY2bmlCMGJxRU5OWWpGSFdfUTlITEh2bnM5X1hWa016ZVlXRTE4RWM1QnI1Vy10Y1pnbzg1YUVZeUFGXzdjSmJ6WFNDTzd1bXBiU3FCTjhzT3FROTZJc0VLQUlQNUc1OWFVTUVqTUxHaW1DS3J1eVBSa1lrQUR0dkfSAd4BQVVfeXFMTk9jcC16b2lmQldteDN6ZEN2ZURLYUp3LUFtOUFZUXd1MGVGenBMR1g0NkowSjExcmk3X0VRZlFWN0ttaVdmckJ1OXExazhnMU1CSXNsSW1rMWg4b24xNUJFRjRscHBpai00VDVTLXZieTgtN1BXYUt5U0hfVnlyVkdraGNGd0FMNllQNGdqcjNfWmRjOTVpVzJNNkxGRkRudXdrOTB5VFNSQ3hTZHU4eE45MzVTdU5LMHBMNm1IMDJCRjk4SkZRNEFYWm0yU0VLNjZKSEU1QnJ6WFYxWW13?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7631",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Piyush Goyal accompanies PM Modi to US amid trade deal talks - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOams3aThHcXAxVDRXY3Z2d1ZOT1gtRjdoZEMwTXZOamRQMXJOblBXd1pub0lySEtDcDF2SWpTaElZbHQ5UmVoLWg3Q1ZFNGZuNkMyc1dpMUxxVldoRm1kamVqWFhoNjl1OV83cF9ma29lS0lLS0lzNW9md1Zkb2dyNEE0OGVxUUxWZHpRYkNwSDZES2JUSnpYREkxSDdHMEZtRlJiSGJHNEliLUNzcXgxdHJtaWFKSnl6bHZENjVjM2dJcVo1b0F5NURLWUMyVUVrREHSAdcBQVVfeXFMTmJfR0FMNDk3emlIQ3FZWV9yTk1QSklGVkRnWkJxaWU5S3pmSk53aXhhVnp4Z2l3S3FvcUM2VG1YTlhoeUR4c1M1d1hNejM5MkFneERlZDRwaUNUS0pKeWEwNlRJUlRkNldBZk1BVk9PaXl1VlZxMUlCSlhwVTJ2U3RQdHRjcDlNdWxvN2NLR0k0Ni1pd1RTX01SdFBjRG43Z1VCMjlwa3dMU1MzZW91b1FSRUF4WFpBNTFTRzl3ZmxvdWhNR3N4aDBoT2pQekhQU1R4NDR2Y1E?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7632",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada trade deal to help Indian exporters diversify amid US tariff uncertainty: Experts | India News - Hindustan Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNelZqSzhobXhlWkluWTdmcERQN181M3l0SmZQZmg5aHcwNEtMM0JYRks1ZEhyeHplM3R6NkJPUllIaW9zeHFNX1I0OFUxNFhLOVVYZ3VSNzgwZnhYTmtMeXh6YkUxY0drN0JSYUVyZkxmU0RVTzNqdVRZa0Rramh0NUhVbndLYWZyY184cWNmaDhSNy11d051Zm5qNFdOZTVWU0RabGN3R2MtbFRGODVpZTZJU0xPeVZndEFta2tQYnRXc19JZ2Jram5fb2NMY25PRjViWUxwNV9oZFQxV3dxWVJLTG9JZFFkMXQ3UFNCRmTSAfYBQVVfeXFMTUNVTlFFdVBrc1hXYS1XVWhFZ3o5UHppbF9rR1RhY2hnUXZTcFN4SHl6QXFiWGRLNkVvX3I4cjFybGlzLXZfNjNXcHNwRElyS1BTRV83TTFrek13TDV5cEF3Zjl6bkVyX2xJNjZoTFN4Ym1uTzBvYS1NdU1qaXpoeUVzYmhDMHp6WWhjalJHcjhoRkVFbXhFTGF3TzFibldSZDNuRnU4Nm0xX245OEk1UHkwSVZKLWRnRlpYX0o5bUhhMnRGYkVJVHJiWjJ0MllZaGFsZTFvSnpPa3FlZDVTNk9adU9WbFZRdi03YzU2TVdHZmZiLUlR?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7633",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada CEPA: What Does The Trade Deal Mean For Exporters, Farmers, MSMEs & Professionals? - News18",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU28xQVQ3dnNHV1Q5b1VLNlFhREVQaUMweUFteUdYTGhYY2Y2ZWx1Tm5BUlR5US1pN0FvTWs3dWZkN2pNZ3g4ZjR3R0RtQUtTTkRJODRwWlotZ0lnYkVpTnplVmg2MWJEak5qM0tJd2VjakFDMmhXeWtFVnpQb2Z1VnM5YXRkLWRTMDVUeWw1N0hpSmRTNnRJOTVJRmwyTUpCZkZQbnBReHdFV2QyWDhUYkdFT0kxX29OcEp6SjYtcmZZSC04VUJQZkkyZHAzdUFKNi1v0gHYAUFVX3lxTE14eTAyV2E0bUFSSk80YnBXaVBvaWZCdDRKbXdqNHFkME1BX3VNenMyakNxZThsN3FOZjhJdnNHd2tjeUNZRGdFaXNOQUZvcXFHeUc1ZkpYSEFPbzZtbVB2bkhWbWhKal9hOG9Manpqb3Blc1BKTExaVUdleERjWm5KNzZRQnQ1cHJkR1lJQzRPaVExQXloVmZQczRISVhDRU9DRXkzTHpxd0V2UGVxRmlOMjVmajVZeHltd195cml3NjZONGlaenVEUk9kUUp5NDFLT214SUVMWg?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7634",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada FTA May Offer Limited Export Gains; Textiles, Auto Components To Benefit: GTRI - NDTV Profit",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSWxMMXhpTHQzWnhWZVRFem43R2s5b3BUdW13blFQTE5mWnY1NWJFRjN4TU1sVlZVTE9nNHBPbmRBU05pX3hJYVRlTXFwYW9CaVZ5WC1DU21FLVo0c0dRU1l2Nzg0TV8wdlE0V3lSNVFlWE5yRVF6VzFqVnhneUlQZkx0dy04ZDY4TERLN3NfZkxaZmpNUkYyTkZUakZnaWREcWVPUm9lbEdRWTd0NkJiaTVuRU5FX0tsWFgwZWItLXZVNFBXenE3bWlHM2rSAdQBQVVfeXFMUFJPOU96d1F1QmZseDVlclhXMnc2V1RvaWt3Rnpnd0M5Mm00TU9fNXVvMktfZ1lDMS1JMldxN1ZucWQxWGhxancxZGJMZXZmNy1WMEFDT21qRTJWWGRlZklQSHRza2QwOVRtVTRzRFZ5MHZvVWNkWDFKQnhQOXVHYnlrRUJQVzUtak11cFVoRzJpaU0tbWtaeUVvTVhTSjF4NFNzeWRPWDh4RXhVd3FEUmMyUjBic25ERGE0ZWM2aEF1NDBJWHc2cnBIMzNrbVBBMGt3NXE?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7635",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada CEPA: Textiles, gems, leather, pharma exporters to gain as Canada offers duty-free access on... - Moneycontrol.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNmZyUFhyVVVFOXFENjdiNmM4Zl81NTAxRENCOTYtTkR0a3h3eDFjcE1kVl9DUS1odHkzdE1Qc05zOUxKRG5ZZmIzejkxMlp6M0lCb2FnTWlVYno2MWlZUjlVTTVqV08xVmJGbjl4MWZJNkl6Q1czNmRkcWRzUnRuNlJZVnpWUE9vOXZ5QWhkRzg5czBlSHlUZlFlTlNNSkluMURGU29ReDYtNng5YjZPUUI2N0wwT1I3Tl92TGRCdHlzRTFUdTlzQ01VQjZoY0llMjlIRzRTOURnV0E0R1Jrc2trLXpEUGVLR2Z0c1M0MFNId3pVS0JkSkxYOE5lOUx3bmxmYkZBLW5ZUlpVZ3dRUFFZcDPSAZoCQVVfeXFMUGtIMTFZYkJNanZJa0FncVNSbjd1UGJ4SnVzdDFiWHdsRFB4ejl0U3hNa0w1OWt6bEM0S1FGNUwyQWxMRW4wd1I4TEZxRTZmVlJjNkY3YlVvUVNBMGJ2M1czRnkyODliVzRsV2luRFJzVGd4Ny1SOUk4R1VZQmViMmd4OWFEMHRncXRSdEljSnQzZkJka2gwNjFrd0FjS3ViMnZWdlNNTzJ6RS1yLVBVQU4yU21sSTFIOEJlNUJhRFhPcm5fYUd0MzNmVC0zUkxYQnh6UC13TTZ1STNEWWZtc25iUGxCRGRlUEhLeTdsRm13Qjc3UlBBQ0FHdFVwSEJ5YUVBSk81YmZiSm50Tmgya3lPNXliWExjZ2F3?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7636",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India Protects Dairy Farmers in Historic Canada Trade Agreement - The Avenue Mail",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXppaThXOC1sUHlZVmluR0JVSDF4LXdmRmgzdzBaYWgyc0pkajdFR0lkTTdCWXhCTlpsMXM2MnJWdDFMRkFHOHl1SjIwTWt3OEVHaGhMSDlJY1AtZDY2Tng5X2N0Y0pWSmRWWWZCRFJ1LTJFRlVIbl9RbDJHUEVPU3hrY2NpWVBfdzFTbGxn?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7637",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Putin Online, Xi Dinner And India Trade Deal Hope: Inside Trump's G20 Meet - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObDc1ME5Ubmk5eEswQVZFTHFTUzJQU3hBTHpoWloyYlFQNERieDAzNXRrRFdlaThCRTNPQmpadE1nU1hkZmREemJFTklzcTVyNWJ5aDlMUGZ0WHgwTk0zR2FwMWJwUUZYbEtRX19udFkzU19xSHZLMzYyemZPQ3ZtVTRtbDZuLVdhcjVnalpRakdNMXBUTE9EbXVPM1FRenN4YUxoVHY4bzF2YVd0XzlmS3Z4MmNIUXktWFZneDZHb3Q5VFJCcWlBMW94WFhsMUZ4SmdNaUFGU1lUMVFzSXJkR2RaNUzSAewBQVVfeXFMTlZhRUtDUmM5QV8xU2tXa1QxV2poaDVrSnFLR0tqZF9RcGFzOWF2Z0FjS2RCNjVrQmU1NEk4dVZ1eUFtUzduX3Q2RVRyaXEzRmZVMjJaWlRGNTFDb0ZBR0NFYXE5Wm5wUVkxdWFYUENlcW1zLXlnbk9sdWdFSWR6aF9kaV82QlZBR0txVGpaSmpLeDB5OXllMVg2RzFhTGYtdDcxMGJSSURtd3ItLXRhMW8zdWZTWlBmQWI1TzVWckJzRTZOSkRER2s2bDNoMTliVmZaeno1ZEpFZEFpbHpvZUJhaGxnNTlFNnpwblU?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7638",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada Joint Statement - PM India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFI2UXM2T19DS0NWa21sNkhIVFdoTldpZ3hLbUlqOG9KLUNuVnRCdDRhcTczVFVJWXFkcmVsc2QzMFd5NXQxZ0xNX0JMc1BaTE5aVGVicnVUcE9FZWRWd2VzdzlEMU9WdXR1VWQzZG1lblV5SnpiQk00Z21WNkdMZEI2WU5IdE9EOURpRHM0U3JLQQ?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7639",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada trade deal will be a test of strategic diversion - The Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFVYLWlmM1BLSl9MWm1QeTFYcUJ0Vlk0Q1BiRURUTWdhSXJxZUd2S0xld0E3Q3RzWmQ0dnNVMmN5UEdCdmw3V3FXUjI2NjBNRWpZRzU1emdzY1FYLUplaUE2WU5WWnFDWThQa3VBVldoSV8wUUZnRHlYaGxFdUxaTjBDeWstY21oSXRObnlrMi1jcHlWcDBING1LX1d1cVdTN1gza1pUVTVkdWg1TjdWb2xLWWl3d9IBvAFBVV95cUxPZXlSc054cXhEWnpRWkNucXdvQ1dUMGZJTnVvZjlmU0d5RkNQV2hvdGxLajVFZVFNbmVPbHViM0RYWm44Mi1fSFlMVE1hNm9WOHhnT09MS1BMWV9ZTWZUUVVHLXZCTzl1blFYcjJIZmIwdTBkUGd6cmZUdVJjUWUzc2ZlR1N5TEt0X25Mb3FJeTJxQW1CSGp6ZzdkM3lHOGhqSFVRbFhfX2dQU2lBM3VWbW45VFlWRjN6V2JaVA?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7640",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada Partnership To Boost Delhi's Services Sector, MSMEs: Delhi CM - NDTV Profit",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcGhVRmdiVW5DdW5PSEg2cFpuRXUydGxKU0EwLVdKenlsalZHdlZLZmxRa2JHXzJpSkVCZXNzXzMxZVNuRkVJaTZ5MmJsdTRaWDMtcXNuYmQ1NzJHdE82WDVYOHNpa0FpclhlSFM5MDRySmE2blJNdE9TMndEUDVMQWJhM1pILUM3TFpHeHhEa0pPX3R3OU4xRnROV1oyZFV4WGxjNzYzV2kxQzNjUU9TYUF1V210Z9IBvgFBVV95cUxQWnU0SmpqaEpha05Rd3hQNDg3eHNpdkE2cnF3RzVQaTFhVVRpMzFNeVQwQWJkdGlVckV5WjZLVmtHSE11NjdRNkUzWThEbDY3b2dEZW5pVGxVSXFMX2VwcVczNWxGSDdUMjJDVTBFSHg3cDN3Smh2UlI0bTU4N1dqN1hZM2M3anctTmFJS1U2Ukt3Vk9IaEVFVlhlSFFMUS15NnJBUmhsMFAyWnV4ZmtGcmxCVkFSQU1FN0EtUDFB?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7641",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada Free Trade Pact to Roll Out Within Five Months - The Avenue Mail",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbHRhWFRFYTJuY3JwUFNrelR0VG5DYWhWS0lPbWROa1dIeVZ3d1Rhc0RtZ3R2YUxqalFPU2J0TV9UdkIwWVY4Y3pBcm9QVFhxSDY4UXVmTFZJS2thMFdfekhzQmJqaHlVSTh6QlZGSkxaaHVGdjNKaHZXSy1MaUNNVUFrQ0plZmktbkE?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7642",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-US Trade Deal Progress: Goyal Joins Modi at G20 - Rediff MoneyWiz",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmpfTjAwc1U3elFFeDVJUmR0ampTWmViQmRxeEtiVVBTYWdkNUNCTFZ6LWVzRjNSMi0wUGlzc3dIX2ppX19kMkdid09GT3lDM1BJVXpxeS1jVVZjekNSdmhMNTVuM1FLMDNvY0JIcFFfdHNOUGhBZzV0NGwxTnhwVnY5RUx6SGVuTS1mQUpkcHVLbk5XeXZzbC1WbXNZU1ZqVlhKX25vRdIBrAFBVV95cUxORXI1eGpsSEFCM1pvTjRsSGplSmw0anFjUDRxZzBuN2RpZDhXcjZ0TmpYVEhOSl8zdXlOdGQ3am5ISEtUREdDNDhqMVNHLUZEV0xMWTA2Mml1YmxSSDdHandSeU94c0JrWWV4TnJqZWhMa05hOXFvMGotZW1FNW1kQ0o1dUNKMGt3NlpjUC1xcWhaVVY0VjFqdTAybFBBaU9mUm1EcEtnYlA5RWhT?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7643",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada Trade Deal: What's in It for Both Nations - Rediff.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEZYcXRkQWFES1o2czAwaUg5LVpDMGlxMHR2V2lGaldja0p0YnRDMXlDeEZkUnlXLV9LWk5yZThSOGg4dW9PamlXWm1Wa2haOHdPRmZLVXpNb1h6M3ZpVnJWSjAxTDF5Q3hGYzkxb1d3d2ZwZlhxeWZhMWQ2OGZKOVkyWElSMHVFYTlKNU1IbEw0TjhCWWRJYmhuRGptNUZlWXfSAaQBQVVfeXFMTUV1UUwtRUg0b2ZCT19LQ1FTZWZVd0FRdVIyUEVZOGRFZFpCa29aTDBTbnVVNjExY0JjY1JlOExmeXphSVZLbDRqQXFTQmpTalVwRm1tX2JYTHRscE1DcnVEZkhtVXYzNW8xMTh0bHdFQ2NwOTlKakpsSHlxZFdDcklrRGdiQnBsemJ3MEVaYWE4dV9EWlUzR0FxdlozaEtQZjFyc1M?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7644",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada CEPA may ease yellow pea, lentil imports through duty cuts - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR2IwdkV4c0tocTByM0FBaVlnUFk0UDZhbzk3Q1prNlN1WkJqSktFR012ekZvbmkzaGxjai16TEQ5MzJYNVBKdEZIOFFtMGhkaldaMFZoc2NleHFybFNtTmwwekphOFJqWWJzcEFFTUxvSUFOTWhDSDctajVoTTlHV2RQb1ZzR2U5WEI1bmRLc21peExWOGZiUHI5ZnpUMzFWYjRRMVRXa1Rlb2cyc3NqeHZMb0pBVkFrUTA4cUlEY09TSGF0UDY3aHBMejlPemdyek930gHYAUFVX3lxTE9zT0trd3pfM3FqcTRhaUZtRzZFSTFmOXI0akRlVTBnS2RyOFhKV1RYVjU4ZFlmU2V4SWtfRXVuRGxWaE1uX2pmWGh5andEY0RYdVczN3VIY3pjUkxQeFpSNEpYLUk4VzdJSTBmUzEydXRNYUotcEpvY1R5cHZWbEFpczhaRkRxLTFQR2R0U1NwWVN1UDQyT3NwTUJBeF9CRlJDNkRmdDN1Ul9aX2xuMUg3YXRqMnJEV0RlaEF4OWpxV0c3aEpZNUtmX0h2c25LYUZ5ZHFWMFdZSw?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7645",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Mahindra Welcomes India-Canada Trade Pact: Deeper Biz Ties - Rediff MoneyWiz",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ04zQ1RpLTNOLVJvLWJaQnBFUzdVYUIwNUNOeHMwWnN4MHB3TGowcDBuY3ZqTEVsb0U3a2dhV200c3N5T3F3NUhOQ2xQam5RTUpBVjhldHBldDJDUTZvVm5qeEJjdVVUcEI2ZlZQUzloQ01teDU3OVFrYUJhQU1mLVJUMng5X2xpSHM0NWI0TUhrXzYwWnhraDYwWVRhWWZQQi1HeVJ2UFlYOUUxeXfSAbMBQVVfeXFMUC1TYVd1RVRfN2l3VVowRnY1Z0s2TG9zcVlPdDNRMy05RGRWcU54N1NWU0t3Tm9UMjNwbHItd2FMcm1zcmg4OHhCZVdJbFlZaWdFQ0I2Tk9NOWZHLVB1dllRM2pyd2ZGdDZtTVlUd1JkU3hvVWJuREh6aFR0UGZ1NkhXQWR6ejRKNkdTbVFWUE5IYkZrM0RNUFpVbXlaSllmVXhsZXFib2lldE1GMVltTjhEYjQ?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7646",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Piyush Goyal accompanies PM Modi to US as hopes rise for trade deal announcement at G20 summit - Telegraph India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNkFTcXJFVG5FRDZPSzEybUQ1S29zMU9PcVJqdTY5QVg1MDdpMjdZQWtJUV9yandvMVUxa1Y0Q3VVWUFwLUpWS2VDQlQzSG1vNUotMEphTVY0Q3ljQnk5MFZqMTZRQzhNOWhtMUE0UDRYaW5NMlFJUU1ENnlXcE55WDVvU0FwS2V0dlEwR3oyZzB3V09qZkxoc3V2cGdQQ21Ca2V0a21ObHRHQkRnZVJabFJJV0pPVGFyZERfdXRldmluN3ozN29xQjRUcGpod1d6VGNGcnlJZ1Q2QmPSAeABQVVfeXFMT2t2R0NRN1pDX1ZoalBudms1X0JOY1BhSms1M1FxMGFvalU2b0hVN0x4Ti1wRVJ2NjZZeDR0RFRwVVNwWWNib0twaFlHZW16S2VTMGZ6NnhBbGNMelViUDZ5T3BYYVRuQzdjUG9GNFZiNExhNWNsNEdPLWtHLWU2RUMwYXF4ZjZYZVRJUmFxR0d2ZVZiZmlqdXJWeHV5RTBXcEw5YldxbUhCa3hUY1o5Skh4UFp6b2JQNk5xa0FqcFpwckhaY0s5d01WV0pSTG1QNTl1eTdjUHdpTFN4d0Jydkg?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7647",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India to get better access to Canadian potash as India-Canada trade pact, says Goyal - Moneycontrol.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY1B2Qjd0WklpQjNPY3RDZnJBUjdOcjBYMHMtbTY2SU5ja1YxTXE0SUM1cTBsdmV5UHJadTBzdXAzc29iRHU2LWg2cFNmVm5KWXNnM3FGem03b0R6ajhUS3FBQ2xTa3B1TEYxaE9zTHdwVi1aTFNtZ291NWFtODVDLVdPT180QzBMbXRORkRtSVFFOE1KdUdaY0ZGZ3dDV3VTNjVSQUNzMEZITjJGU2Z5d0R6ZmxfaFhLS214QzM2ZnI0Q0FNZm5WQ3JjNkxDVXpJeXFF0gHYAUFVX3lxTFBidTRhTy1zZ2JqZkdONnFIV0FOcE55YVNrS0RuTjVjSWw5X0luSFBrMGViMmRjaTBLMmRrUGlTS2hHNzhHdE90Zl90Mk1RejNNNnF2UXB0VTV5SWFtTGUtQnhVeWZSRlFoVmkyUDVhX1RFTURnQ1FYTUVOdG9NT2tVS0VTWmFDeUxreHZIM09FNC1KZjBrRWVQODR3QVJvTDUzY0JraVZRSHFoYkVvaGVfWU9mNXRGMXVrMWRzX2Z1NVAycGdzODQ4dlkxMFIwYUV6UkNVWE1NLQ?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7648",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Missed EMIs after a job loss? Why RBI’s proposed ₹50 lakh wilful defaulter rule could change everything for borrowers - Livemint",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSFhjOU1ibURDQl9xMHFlYjJzd3kwZVVxOXUzS05mbWRRY3k4NURYRGRMYmFDSFNnMDRUY1oxY2F3S0pVSF9vbzBWdl8wSHA2U0plVEFnNzE4WmdzSTJpVXlpcm9DamVRMjhMclJxU2x4RkhWUGREV3FoeGo5Y2sweDhHNkZ2MTFzSHJOUWtoUHNQU1dCeHlCcHBwbm9MYk5zWkt5LXNBSEk1QWhOMlU3dENlc0gzQ29FWDY3QzlVTm9lalFPdGtNUEtBZmYwdTFnWGlPclFxRThIcW0xcjhWTDRUSjNpTERqTHRmNUxMR2ZESExLQ0lmcm00RW1UZ3lfMnhYc2RtYUU2MmJTcnlMVNIBlgJBVV95cUxOcUhCMFhxbGswOUh0cmlkUnRYWFJMU3BrTlVMbXlyQ3BUakpiOXh5cWhsMFl3Y3R4Q1JKTk1tWU5XUlZHekptWU54TWhHV2RQSjEwR1RQbG8wbWcwUGxPQ2tsWjl4VGFNaG5OOW5LZlViQjVqenhuXzAySVZELXpKcmhTMWV1OEJ1cG5rVXprWXFTVGoxcktYcnpxVXZocDl5Ny1hTU03VXZ2Q3dqdmxaNHpibi0xRVhjVU9jN09tOEFJbHdpVms3eXFqbGtFYVExVlVBNzdpeWdQaVFONW9jdGRiaU1KLWgxU3Y2emlBN1J6ZmYzVnBlRFo2ZkZzMjdWZ1lTZktKLXVkaFFpVkNEbjJQZDM3UQ?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7649",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "BIG India-Canada Reset: Zero Tariffs, $50-Bn Trade Target, Uranium Supplies, Joint Security Pact - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPd0pORTVNVkJiSXpFOEliT1pmU2FQVktEb05YMjgwQy16Z2lfUjdYMjRucHczTFNEXzdVUVdmRkN2TTBUdTR1NU5JSVItZzl1SWwydUlONXVuUFVkdk44XzViNEp4M282d0xnLTJucWZZNW9wbkNqdzNiX054UGhmX2lQc0N6VmtTRV81bGJBX0paSHNzTDRSZ1k1M1RDc2NsOHBNczIyRmxpMlBaWXhVRnAxN0s0RG9mZjRjU1BsTW91VnV0aUE3T1k0enhuVFhtWEZWTDNxdjRTTWFSejlhd25vZVZMd0JRMy02WnFfNU5Td2g0SjdyODh3Y0h4UdIBgwJBVV95cUxObHRjcVpWeWpKSE1pcWlOZXZqZ3p3TmgyUUVoXzdkdHplMExsNUIwQXdyNkc0bk94SFdXa2VhV0VXOGE5Wnk5MUw5TkkwRmNKcUk4bm1tQVVkak5hRHRobk43QklRWGxYWXg4T0lVRVpFaGUyX3ZoaVJveUFmNVJPNUJfTXpHYW5yLWU0NWNjN1M4SURUSDZCMEc1Mjg5YUJpaXJsLV8zX29VOTYxQkhiMnd3ZjJ1ZEFLTUlVakxBcm5QSzFyZVNrVzUzNXJBMTU3TXB1MkhhYmFncURyN0ltY2ktXzRQZWRlU0psZTNmQWttQ21sSlBPY2Q3WnA1VzBCcWRF?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7650",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada CEPA may offer limited export gains; textiles to benefit: GTRI - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVkhfTVFiMmJKS3dTa3IwOFpIWWtUQXRhV2ZVaU10VzVxaXdVYUNFN0JYVEowaTlmSHFOdndHVlBMaGpsUC1lWjd2cUNmeVY1eEliTjV5Yk5LazRjaXl2WTM3bG4zTjhWY0tqNklueVVVS0tUcG9Ja2p4Mk0yZU8wa1FheW9rY2VtNkhiR1F6SS1abGV6UWx1YzQ3NndTakJ4RHMxMkl5MTFWYWFwejZtUVhmTTVUQi0tRGFvS3c3eDdZNldRNE9PNlZZdG5BWXF3WVhyS3Q2b9IB3AFBVV95cUxOLXhlcm9nNUN4V0RfblItSF8tSGdnZE13Z2paZVRfUTRIZTBzRjd6QjNxLVAyMzYzbTkxVl9UaVBFZFlTQjhQNzNCd0hNa01tLTItTWZraG9maUZYUDAxZW9kYmwyZkRKY1NwYmI1SXJaY1ZYV0F4SG5aV2x6YmxMdW96RTF2Vnd0SWRzRDhWSlhPWmJGem41VDFXaWVpS2NwM1gwYTlIeW5oWWpKVlVXdXhRYm9MTkpaRXk1S1pSbG9TbWc3NEtMRHQzSVJWdGVDQVNFRXNWTzdmTUNF?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "art_7651",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "UPSC Key: India-Canada ties reset, AK-203, and SIM binding - The Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2g4V3hxQW5XX2xBa3FrSmNxcng0YzAycjNQeEx0ajBqWWZuRTJadm5vNHRMM2xJTDg4OXlJdFFvTzBvUC1LQjljSVpkcFJrWUJBTlNuQW1NYllnenhQWUVpVXBtekpZWERKdmRfQi01QUJuUzZKRnJHZ21LVDFqMUt6NVFlTGVieTFqUHNLSE41bXpwVEIxVE9iY0FJRkxPOVNpTGFDQ3h4M1FlOGY40gG2AUFVX3lxTFBjRElFbTFndDFOQzVhdFNvcGJqWEZQMk9scUkxTWlFbUJuRmYxR1pzMnpCYllkTlJrRExtaXBQXzI1eU5abnpjOW4yNE9GX195NG5vX0JsWWtUcUctWjJXMHdGRDdjY0QwQXBDbmpfQ25QM0k1QVVSU25tSEZOaHF0WXhYVUNIVE5hMDlSZ1JWZlI3UU5zOVU4ZWdCNEduRUlxZXJTYmkyaERHYTY4bWhsQ1M5RG13?oc=5",
       "date": "2026-12-13"
     }
   ]
