@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T01:16:04.257415+00:00",
+  "last_updated": "2026-12-14T04:42:57.828054+00:00",
   "jobs": [
     {
       "id": "job_5",
@@ -13619,6 +13619,32 @@
       "date": "2026-12-14",
       "qualifications": [
         "General"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_7742",
+      "kind": "internship",
+      "category": "Internship",
+      "title": "Internship Experience @ Gaggar & Partners, New Delhi; Hands-on Litigation Experience, Client Meetings and Court Visits; No Stipend",
+      "source": "Lawctopus",
+      "url": "https://www.lawctopus.com/internship-experience-gaggar-partners-new-delhi/",
+      "date": "2026-12-14",
+      "qualifications": [
+        "LLB"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_7798",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "Gujarat apologises over demolition of Gurdwara in Visnagar - Goa Chronicle",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOU8xb2VKdG9Fd2ZTTlJVSkJXb0RTYnprZU9hcU94NjlGNGlHSzZValVndVJNVWh1R3hQMTFkMmpSZjlyWGs4RUFBODdZZXNWMUtVOXFidGR2YTVfbDYtRmVaaE9JY3J5OGNuZnRjLXZ5UUxuNVhGOWJsYWtzQjVVSGJlMGFXd0xXOUJZYQ?oc=5",
+      "date": "2026-12-14",
+      "qualifications": [
+        "LLB"
       ],
       "state": "Other / Unspecified"
     }
@@ -73823,6 +73849,591 @@
       "title": "India, Canada Conclude CEPA Talks Covering Over 95% of Trade - GK Today",
       "source": "Google News Search",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONEYyMkU1eVNxdmd6bjMwLVJkM0NIdHFWMHN5SUZuSVRXWV91RjJtd1c1VlNpUTlvZXRhNXR5enVaSHR4YThtMEV3RmlYc3ZlWjlzUkRLMk5hcVhVNFM4Z2pHcVJ1Rk5SdE5uaUtoTnhKZkNfd1JycDNtRmxmd3hEcDNGR1Q2dzJTN3c?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7736",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "End oral mentioning of cases by lawyers; use AI to scrutinise and list cases: Sikkim High Court Chief Justice",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/end-oral-mentioning-of-cases-by-lawyers-use-ai-to-scrutinise-and-list-cases-sikkim-high-court-chief-justice",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7737",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Karnataka High Court stays suspension of engineer who warned of school roof collapse",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/litigation/karnataka-high-court-stays-suspension-of-engineer-who-warned-of-school-roof-collapse",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7738",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "SNG & Partners elevates Avni Gupta to Associate Partner",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/law-firms/corporate/sng-partners-elevates-avni-gupta-to-associate-partner",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7739",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Rajani Associates advises Automobile Corporation of India on buyback of shares",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/rajani-associates-advises-automobile-corporation-of-india-on-buyback-of-shares",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7740",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Lakshmi Venu Vs Venu Srinivasan: 13 Senior Advocates appear in TVS family dispute in Madras High Court",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/litigation/lakshmi-venu-vs-venu-srinivasan-13-senior-advocates-appear-in-tvs-family-dispute-in-madras-high-court",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7741",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Businesses can't use songs from social media audio libraries for promotion without licence: Bombay High Court",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/litigation/businesses-cant-use-songs-from-social-media-audio-libraries-for-promotion-without-licence-bombay-high-court",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7743",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Karnataka High Court quashes defamation case against Google India - Indian Television Dot Com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamg1eElzRTBZdmMxZVVUQWtSM29IT2cyWUtWSVFhWlMxeVhSZERudV9TcERqdUtEN05MLWZWTmJxQmhYMWs3T2ZBN2U5WXF6bXQyM1NpYXNoLU0yY3dwODZId2I4XzBjSEIweldQaHktSEdTd3pfQjlYaVRRLUhYT0JtRXJNZldmOUdKNEl0cDNFVUFFdW9RT3dNeWZFT0YtMXN1eQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7744",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Sunil Deodhar, My Home India Win Pratidin Achiever Award 2026 - Sarkaritel.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUHhnVXl0SlF2dDB3WkdyVEl0WWRoWk1zb0xIOVFfUFctRG02UV8xNkNXclBpSi00VjVzMzd6Tjg0d3ktdlhISGFoTEFFaEZ2Q3pvSjdaeVU2RmtFWEZTcHdET083RGhteFhUbWNLRXVuZjRBM0dqN3BSbGdhS2o2UU1DMVdvYkhGZGplVQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7745",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "The Invernizzi Award is Back: 1 Million Euros for Research into Microbiomes for Agriculture - AgroSpectrum India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONlpKbl8yQTY5ZTdlZXBSMHI4SENjcVN4dVdRRHcyaGZSSTBGbWVCemhKRExTUmpUbWxKdjVleF9kZWVldWJCUk5IYjZ2Q2RfOUZQbUtRRG1ZVVFsOFJ1NkpuYzViWE5wWTY3TXRheTNKSGZtWVJsbXotQnRkMUtYUDVyaE5fT0lETDlTUFZCd05TdnpYYnBjLWNuX1lldzczZi1UMXhBeEtIUDViLTVPUWZMdU1BcWxVWlRUUTBlc2Nnd2pjWEZfZmdCVVh1RldzQlUzRA?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7746",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "An Australian man died without a will, leaving his sister entitled to his A$315,000 estate; a woman he ha - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWGNJamhLZmhWdVpNdXFBT3YyS09JbUF4SHRJMDgxelBGYXVkZS1pV2FtUTBtcFBFUzV3dHNIMExzcElCcklqQWhnU2kyOVdSTzJkRjZEVGVjczB2dTd0WUJ0WU02MjVWcDV1bzMzM0VDMTBLU0N1S2dBREduMmRSY0tka2RNdGtyanRCODNfSU1wMjlHRVFTTmpxNXBQNUZhNVhmZl92NkRFZXZmdkxkM3dnWjlqeWhWcjNCbV9oRWY3LVhNWFVRVXdOVGgwVmJnNGtiQlBpeVM5VDgxUjlzaTVVd2RJVUM5UFdhT3FWUnQtMFRFd1dOWFh2aHpmMVRiX3pTZ2Fhdk5WeF9ackJ1U2NNRFJkWkNiU0lacXNjTUxGM2x5TDJTZWRranhJdGc4OFdDX0VFZXp1czR1VGNJVlBsdUJQYkVQTlNjX3duOUpnSTktQzduWV9yR3YtWlFDbjAzSUoyMHZIdGVBWGpQQVU1Y3J4TG5MVFRqVlpPSHZsVm1N0gGKA0FVX3lxTFB6OXI3NTlKdFZKQjBLM1RSeHp4TWhSbVYySDFxUHQyTFhGalpSUVN1ZXViMGR0T3A3YnhDQ3Z5aG15ekp1U1o0cGtSOEt2YWtNZnhXVXZndGttUlNHYkNvekpLVk1oRGVPMWc1MXBMX3Nja1FtUWIyN2QxOWI1U0Y4SGJlUHhGZDlnXzBGdGJyaHpDREtfQ3BzY1VYa05weFJQNnd1c01BNXloaVl6RWdvNE42Wk9CY016U2pIWVp6RXNkUVFsNkRMV2ZIOV9haENHOU1tcjd4VUFVTzRNcUhHZG83TER3V1BwMWVpaHMta0xxa2NTNGg2NWdabVRQcUdqbnlFRUlDd1l3cTFTdnhVNHh0RE9QQ1FPa2FNNEpKM2EyOVhua3ZsRkt2QTI1N0NDQTR1bktRSkQwS3pDeFp3UEMzUVdJTkNreXFINDJFbTFaT0RtOVpUOU1FU0NlVGtEaEdoczJEdC1xZ0VqQ0l2aE1FdW16SnBVZ2cwRUhVdUNnZVdhck9RRHc?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7747",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Getting very close with India: Donald Trump on trade deal - The Hindu",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7748",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20 - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeU1naW1uRGxXbUY2VDZMMXk1Ny1Vdml0dUw4OGxCcHJELWtrN2U0RFFhMi1LdmdGRXpQckpTZ3VPRVBRY1dDOFJabjRBWElkcjhfaTZfQWlGdlFuaE0yUXRxQW9tU2IwOXZfVzU4SzR6UTFsTEJTMlNKMm1OX19XSXF3bTlkcndUYW9USTFEZWpUSEhVbUlfWXdsbWEwc3F1N0lNTWxiLXJfRDhhN2NuTlBGNkJyUdIBvgFBVV95cUxQQkE1R2VOa3UwMTIzUk81U0tHa2RDbllCR2x6TTFMQ3FNdzFLWUxNZGgxNEFKUjd0b2c4M3NPV20xSjlPNFg2X3hqZ3ZzTTctc19mdjRsMHN0RzhmNzM1OGRrUDloTkpieFh6QlA0NzFaZzNTZ19MOUQwa0lCSHlpeUZHbVg4bXNpN0UzeHJ4MHZDVGo2RW4wanJWQnRJS1J4aUJhZ0xNOGRMbW5meW1EblBwTFg4X2F2UG9ZMWtB?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7749",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Trump says India-US bilateral trade deal negotiations getting ‘very close’ - DD News",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDhpMXlDdEhMdENsUE9uNzd6MW16aTZld2xqSHBMWURmeld3LXlxZFhpMlNkS1o0SndTQkJoV1lXZEtjWnZzcnJMWnNsc1lMMXVTOUtoS2NRcjhtOTYzNEJaSDROc0stQmIzQnpFZ3hMaU5sVDFoWGNWdlJCbS1QbGhKQzNHSjFwQkJJRk1iTmFPOTU0eUQxNTNfZkxWZjg?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7750",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Trade Optimism Returns for Indian Stocks as Canada, US Talks Advance - Bloomberg.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0x6T19mRjVyNm1hcENScUhHNkp3dmVqc28wekUxemxmYThOTVJBTFNPTTRfcm00VVlZZ29iZWRZeTV3V3k3UVBBbkpnU0tNRG5iVFhJbGpBMUxvT05KZGtrTVZ3ZHllcld3VktLSG8xVk5zUlU5YkVFYkNZNFVrYTczSUZDLW5YTDRCbnVfZ21PUU1OUTlhTTNmLVpPMW1KS2Q3aXdSZ18tVW9GWWN5WmRjdDRYRFFhX2lN?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7751",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India - US Trade Deal: We Are Getting Very Close, Says Trump - NDTV Profit",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTc3cTE3c19qT25xaG85bFVfYnEwZV9nSmRCb1pac2xyQUpOOWFYMldueThwMVFwOElaTjFHbl9jOW1abjFGMzkwaHVpRmhkTXpsTWVGY1Nabm1SNzZHSG5CNFBGSWdBbUVSSmIxYjgxWGFLQnZjakhZbktjSUo3STRfNjFMbVYyMlpOemlnRl9vTWYtSE5CU0dDZUZfTWc?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7752",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India’s rate swaps signal traders see end to RBI’s hiking cycle - BusinessLine",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNajJCR0UyN1dJWXl4eU1oSnhHU2I0c2dzdjZFS053VGtYVXpqTWRPcUtlallGd3hCbDFibXVUdlRWR1pkaFVpS2t6M0pmNnI1aVJVaGtDczdFNnVBaHQxekhSMFFGeWU4YXYyY25ibTdEYm4zZUZhTE5SV1lfM19aRm9JeHZjZTlfVXFpYzlrSnhleDdXU3VFbUlTaHZGckZLcUl3eFRaTHFsRDJWX08weXhBemVON1ZXYy1WYXFUM0VMeVFDUHV5cU13Rk9BOUIzWGfSAdgBQVVfeXFMT3dIRnllR3k4TV9IMGw0VnhaX01XZEpseXZkTlRmWGlpTkw0eW5TeG9BLVkyY0ZhSGlDREZGYy1qRDNjTzViUUtmeV9oZWZNOTVWYXh2SnJ0a24wVURoc1pxQzFGSWpNSUJzd3ZnQWphZDVhVGEzSzZNSGpOcllQTUNubFJhYzAzWHptd0tqNTNqOE43ZDFZOGVQYVRiRV9XZUtDVlkxWXM0TVQ0bWpwS1Q1OW1PamlqREtlVDZ4cnpFc3o2WjZwODRMWDJmUkJ5bzVoOXF3Zi1Y?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7753",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "US President says India-US trade deal negotiations are nearing completion - News On AIR",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjl1WVhmQUNwbkU1c1dIQy1tUmpKYmt6UldqNXhHVVJZYnk0MmRZX3F3cTZyQVU2S0RyNDdCbU9sMi1GT2JhUzhHeEtIUE9lZW85UFZZMTFjR0czUUR6Q3VRblNPbnIzNU1FaDhsWnBPcHYwOEZJMWlvdFQzaXpaamsxVUJVcUtfQ1RFYlVGdEROWEVCY1MwaERzNWZwVkxY?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7754",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India’s rate swaps signal traders see end to RBI’s hiking cycle - TradingView",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFRva01ORDNySGNTX21Pa2V1RFM5X2RiaV85cXMwaG1MQldMdHpCSjdmZ3JzUWd2a01vNlJ5WXY5VXloWF9lWlpVcWtSeUZhYWNxQmJPSWtpZWVUQkpYUHRRNklIbkpBMk1yRUJWNjBiMlBya2htSTFRQzlOdDE4NDhkT1d5MmhRRHZyMWtwbWFOUFdqYUg2ZDdoREJFUWtkekZGaEhTMnE5ekN4NWEyWkVGc2U5ekJPQ0lkNw?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7755",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India’s Trade Gains and Image Loss Under Modi Regime - IndiaTomorrow",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1h1YWJlOFE1OEdSSWxuNUZDdk5KWS1keHY2NHF6LXJobUZScjRueVJSYU9hNmthWHdDWHRLdEVIRTlNTW93SGZmSXp5OVFXVkpQSjdGSDB1NXprNjdObTdRNVJ6ZHppZV9tSzU3QkQ0NW1lN3pVOVZDbDRzT3RKZjBsMWR4Tzk3Uk9vU0c3Z21FRkk?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7756",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "US, India 'getting very close' to trade deal, Trump says ahead of bilateral with PM Modi - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYkd6c2JUUmNrQ3pWbnNuLU45TFpKMURFZU1GSWNBcHRWWDF0ZEVZNzl1YnR0c0ZMWnRYbVlyeldjNEVTVW84Q2xTWl81NVpVRXQxM3Y0MGVWRDFQNWI5a0doYkNCa09mRnJGOE9XWU9rcEJQVk10OTNOWHlVS2NVWGdiLVEwbjZoSWpibDA0aFRQckx3QjlpYWFMTTlsVEVvLV82aURrN2dYWENzRUExYV85dEkzNWI0OVZxRmJ3aHZQQ2NpLWhsNFV1S08wVGp1eTY3eXYtS21NSnVOLU1lakFNa1RWdzRkRFdIblZOczFGTkdDczhRX3pBVExwYmF1Qk5fYmxVVTFwUzTSAZACQVVfeXFMT0d1WlRfQi1GeXJSUEV2ZW9nUURNcERhNmRubGNmYUNDSUdpU0d2LW9qY1ZPUkpxRndCVEkyVjdLU044QU9VajgzUlVSZ0JOMDRBdUZIU1doZnN0WmptdTdKZ08zLXdVTWNWakZOWjgwQ1ZlRlhSdVk1VEdYbnhKVVJ1Wkt5T3RKUWdrLXdHRDhFUm1pemgwZWh6b3QzQ0JpWU1GRU00dUlXQmY2a1NpQnJLeDNheXBTWFM5cWJmX3B2LUExclp6NXFPZnAxUnRBWUdUS0wtdWw5aFBvWjI0Z1ZlcFRZVnlWeUpzdERuSzc1QmxqaFl6b2l1Mi1LNjdPRlJPbW1xQml5TGRpemNld3o?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7757",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Weekly policy watch: Inflation data, India-EU trade deal, PMI in focus - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUTQ2bDd3a0w4NTlyRUJYdXZXMDFnOEJDdDFmVlBQc0N6Q0wyckFOSm15SWRDM0l3UHNndGtRR0Jvb1NwQ3htLUdkek5VMUhfZ1luODZYV200YlBKME5LMG5KTk1PV3FvVDJscDYxSmZZWFYwN3JERnh4MnZYVDZVanBHNFlTdHlyekJ0dlhxdzN6R3psbEw3S3JMcDhYQjJDek9tZmhJYVdfd3A1WkNWSEJJSkFrM1BzNnMtbUFVQURQX1RnaUYzOU5xR0pNV2tVSzh5enBB0gHbAUFVX3lxTE1FR1NoM0FyQ0p3V3JySmhIY0ZGeTB0aldmVmI5b0lFdGlDczAzSjJ5cElYdWIybmtBOGhaMnM2NXZVS3VwbnZkUzN1MkduNm1zWDJBOUozSUdHX05CTHUyOGN5a0RXdGFUVDF6QzFndEVqTlVOcktmel9IanF6T0ZwTWJQVU5uNWFzak1HNWIwTmpjOFlzMUZqalhfaXBjM2YzLXZNaTBpQnZOZ3hicU9FYzFac3hiUXQ0aDlxNTc3RWY2M1dvVGtDSXhWa204YzhxY2prMThVYm0wRQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7758",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "#2026InReview: Who is actually making money in India’s creator economy? - Exchange4Media",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMW9uTVQ0OURFZzJ3SzZmV3lYNmptQ0FIWXRpbjBuZDd5OXdnYWRaZ1hDNXBCSnkxSGk0d2tkbmpzZllXVTdRcmh4cFN6NVdGSll0eTFRbzN5VXRuTUJ1YnlZMWZSQnFCWGFrckExUFAwSE1CdWthaC03OEoyY3RfLUxsbHp6dFplUlFnbWJpb1RlZmE3WklzYmwwMTZXWUQ5NFhJN1JIdFRQOV9JX2gwUk9TekMtQkctRUdfSU1WelB5eHVlb1U3c2h3?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7759",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "'Very close' to India trade deal, says Trump as Modi arrives in Miami for G20 Summit - The New Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR1cxYnJGNGc2MWYtLWVQZmMxQ1BtT0xjdGo0QTBmZ0Q5dS0zaG1rck9oOGsyaktCMldUTUhNdkw5RnI0bkJXY0VLTWphUl9vOWoxcF9yVTRXR1BING4tT0plaWk5OHBpY0tJUC10R21oVkFZRVFhU2hFdlFyS3NJbzhxNndzYmRuenlWSVZfLVdJNkRNUXdDdW1CSTMyYWhjaTlzc1BsS29UcnhDSFQzOWdsbkI2SVNXZTNuMHdGYllnODd4UGNCdS05TkfSAdoBQVVfeXFMUGVXQkNFcklqN1pKWFEwZm9JTVZvQjdUUTQzTXc5NllVQW5iRzIyNk1MaURKOVE4MnpIQ1lwamw3M2tuUk9GN0J2Y0RhTF8yX1JoNkxRNnNBNlItZkZwVXk1bEZHdElfRUhXTEFMN3dwZXljdjd5eFVMR29ucHRsbjdkS21kLUs2Ukhac1VlLXFBcGt2WFhvTXNxSjFDTVVreDFyY1M1a3NUUWhNTUNSanNuRFR5NmZzWS1ldU5HOWNjbWtLellMOVVfRko5eHRXOE1NcWM0WnV5MlE?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7760",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "New era in India-Canada ties as Modi, Carney clinch trade deal | World News - Hindustan Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUEhvam5HUUxRaVZMOGtvLVVFOTVmMVM0ZnllYTA4SFFGWGJCcUVoWllHaXRGcmNGYktkcE9xQlpGQWw0Sm9Tc3JQX1U3YmpKWm5LLWJiMGhUS3NUSWhLVWhHQ09Qb0hfc3RsT1pIbHBZaTRSWnItb0hrZDl2YUQ5UG5KcTdfU0FrSV9RcUdFdDh4cUtYbi16cEY4MFdsU3ZjNTUyUFBaUVI2NjNVdEZqNUR5LTdRY2ljV3J5UUdWN3JvQdIBxwFBVV95cUxNS1lVWjFhU2NJQVhuTW94RlBMYmNwejQ1SUdBMlhIeFRFWDk5bVp1bmI3TmFzS3pNazJpeGcxcldNM0dGcDl3bmd1ZUdhc0xPcWhVX2xiT1BPWTdBUnZpZXk4TUlTYmw2SzZjcHB0ZmNPby1wdW5mOHZNSnJIZWxrZ3lzSzVRVG9KRmdzdG5oZDhPc0lkQVNrd3RQNXR0Tk02LTY5SlRrWHpvWjlWVS1wOWNQR3lyZVNiTGM5c1dLRkVtNUdqTm5R?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7761",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India, Canada Conclude Trade Agreement Talks; Aim To Sign Deal In 2027 - BW Auto World",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUTBUcHJLdktXUGJtN0kwUHVDN19mSTRUaGRWTmNEMW9DY2IySDNaekFhejVQMm5QMVpsWTNSaHl5cjhySWFKWW9DM0YzUXdIMi1qOEpDZjFKNUp3QlVTMGRlQlpWcThZTkljT2lyRUZkUEFzRmxvWHFNTEhUZ0tyU0FjYVFKeFBVbmJLVmF5OFJfZjRKa1FTeXdRZE9VRnkzVjAzbW9UdUdqRzQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7762",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India and Canada conclude trade talks, target C$70 billion in bilateral trade by 2030 - Maritime Gateway",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWpUeVEzRU5ubVY5U1k1RmFGN2tFTlBiRUJxdWRYd2xJM3VQS3lZamJLdzlna3hHX01QM1VCaTJ5Zm9QVGIyZjd4c2d0MTd4MndlX2hVVXFFcTFYZmUzUk5PYVFSelVrRGpsNDBtQ2hqc2ZOQk9iWVBHLWN0RjcyNjI3Z2NERXJ3Sm1QTXNtZWVaa2xNWXBjTnBobVN6Sm1TVzVYeklYVHJKRWlrdzRZVVVkcll4aXc?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7763",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India and Canada announce trade deal and new security partnership | World News - Hindustan Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSzJXVU9hWWZFVGZjd1FPaEczc3BYdTc2NGc1ckVuODlKcnNiT2dvLUVKeUpqYTFZdmxhX0ptNERxSzFmS1RtbUxfLXhTSHlqN1FvZ01aT3lGVGFXZTZJUXhITk45d0xPMzNpQ29iV0IxS2lqUGthOTVmSExvZ3JuSkVwLWp3R3l4VEY5WUpLOEJVOUVHUEVuOTZwdndLcHVzcTdoZDlOUEJOZnc1SjBFQ0Q2aGNJb2FFcVVzS1kxTjJGdUtBZlRZ0gHMAUFVX3lxTFBTZ19vNmlqaWtqMVpQRjhQNmRqSkxralpiVGczWDJHSUtXTTdFYzdLNDNYRndoaDdJNXVvbTllelYzYmlkUGVtcUdDbVBGYlp4YjNUck5JMTFpTzBxRmh6OUZLZi1NUndvSHlQbjdhOS14QVllbElnZVlvbWRfZWxPVFlFTnNkTFc1b0J4YWhiUGsyRU15d0FYYm1OaHNMUnBpUzBWSEVaRkFGQmVCVzF3aEhuWnZCdDU2ODNib0NfcW9hY1lKWlZJUHpJdQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7764",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "'Getting very close with India': Trump signals trade deal as Modi meets Tim Cook, Sundar Pichai - Telegraph India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVHdPa1RvYlVXbGYyZUpmbjBDWTFvUF83LXFFdEtFekN3RlVNMHUtWmtublhwc0YxRDRfblFQWC1lcFVwc3Flc0M2UElHSElNTTdwVW5KWVlLTXlsdWU2Skd5ZGt2anJGM0d0dG16OXhqb1pDZmtZMnlmRWhxdVlMb1c1MHBuQ3AzR1QtVjFZaEMtSkpadXltazVmRlI1Q1FoNHdjZE5XQnFNTXhMSUN1OV9WcVBPNnFyZ0hBOFdBQmVpMjQ4Y3M2cXdMekdTODhybThHSGtwclh5LWkyZ3k2eGdSVzMwTWhKSzJRQVI0VUl0b2xCeFkxczRQZkY2cUZz0gGGAkFVX3lxTFBHTEQyY0dDUnZTU2xMdGVBd2RRU1Ayc2xEMkRHVk9YVm15TVRuQnNIYnJDdG1tTm5zVVZzY3NoT0kwMXBqdEJNTWRBN2dXX1I4QVJnclk0andIYXhLNFdLb0FkUUhHRXh6aVlkaDlVWlpZZmpabFJEa3VCU2NsLXlaaVVKcFNUc09lbFYtRS1CVFJ4UURRSVF4MjFKNmhheHZhaDRrUnZaUGtwREplYUEybllCRF8zc0p1b0RVMEpLUXNhamFaRzdyVDQ5QjVwSTNXd2lhVnppdllVRWJ0bndHODV3eXhMQU1TaTJ2RVJzVFFKMlhybEtQeXZ4R1BvbkRGaldNWlE?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7765",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-US trade deal ‘very close’, says Trump ahead of meeting with PM Modi at Miami G20 Summit - Open Magazine",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcmtHN05fU002aFVLN3RXMFhMS3dZM1BJNmpzN1NTNGpWNVpWdFBIelh5WkswRmpSODB3eDRpM1ljNUlfTEhjYmxVRmotc0ZTSWdaOUV4VVdnbWVTMHlMSU42VHdWT0lZa3lmd0gzQXAydjltTV9jeFNrZ3VuQ3Rwa1NUWUNhRU8wZWdDNkx6MXJsTFNCZ1pHb1JJRk8ydnJJcThhNFlCZ29IRzRuaW40bF9DX20xdDY3bW5aRUJtRm1rSkk?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7766",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada trade pact may boost exports from Visakhapatnam chemical, pharma sectors - The New Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOFNJQnE3TjVPUW10RzhJYjBfVEJXTUp6TWhkdlFUdm5Oc2NQWUFfTlZWM0QtdFF6MTVtYkZVbDVRaVU5VUxudzBhQjY0S1pvYzAyTHZHMGkweTkyd1lfUy1oWlVOSVA4dGJlZUJMN09Xc2hEUlVrY2QycFRwZzVvUEhYR3hnSzl1QlRzVFlFRzViSnROZndfNGQtN1h5UERVN1dlNU1WZXowV3hicjMxMnROai0yeUtOU29FSHo5ZkVoaWhZdE12MDItbXdjTnl2dWFaWDU2Ui1XWjBpdXN5ZlZvN0ZZd9IB8wFBVV95cUxNVGtVWER4SVc1X2U3MXV3V2V3NnJlV1dSYmdNaVJ5Zm10SFdNR1Y4N2pjdHVkd3pQR2E4MC1YN0RIbnJJRFBKb2NZLXhVMVBRVHAyeWZBdmh5TU04bG9DbF9FYTZPcTlqV0ZiYW9rN2Nsa1IxSHk5cHNvLThNRDAzWnMtdlQ0amRxQWRoV2d1UVZvZkJ6MTd4ODNzZFBXVmpzeERVQWpvMncyeTFNY253U2VmYkJZODBBbU9LNFBCYWdHd09iNjlGcWVlUDI1alk1OUxac25IYUlwWURpekFpR0lfVlJyZmt4QllUVHdBbTB3M0E?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7767",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Gokaldas, Indo Count, Arvind zoom up to 8% on India-Canada trade deal - Business Standard",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWGNFUmV6WXh4R1dLWkR0Z085clZzRHVlVktFaFNHdW5qNlVRcko5ZlVmeTRxbU13X2dtbnViNS1lSmpvaFE2VVE5WklpOWk0WE14eHdlMTZneS1TNjR2Y1B4aG5yTmttdWFQWGNJTkFMUU9MZk1QYlM3VTdEWXR0cEUzaVZUeEdvY3VNSVVST084Qk9PWVpOQUw0dUEyTzBndDVSc2pjTTFHd01Wc0pUbnFrUHpOZHplR3BVY3dQWDNJOXFPZ3g3dzFMTkhOZVY0OTdPdnM3S0FjaDU0RE83cEZR0gHnAUFVX3lxTE1fdTI3UFBIak90T1dLbXIycGgyYXJvQ3Y1Y1JWMXJFV0xnS1liZ1BsT2ZFU3g2ZENOLWxRejFBdXk5UnQzWTZhaGZ1WXBUemFEUTc2MU15Q3FHR0JMcm1wVGVVTGFNM0NJNzBtbWRVMjVyZk1LMjkydzBDWlFJWldHc1lFY29tRUdCS3hUbFpldlRGVEpOUHFkaVFSamlRVVZyNVhWRDlNWmdJTGJmZExldkJfMHQxM2hOSExfU3V5UEZRMU5ZclBxMkpSc29rdXB3clhkMHprSlctSUtnYTZLWHJlN3c3UQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7768",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Trump says US ‘very close’ to India trade deal - Telangana Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBycTRYdTBTTVZ0Q3VtR0V2U0VIeVFraFpUaVVaRk1DeVpPYmNpNE81aWRpWTJvcFRxXzBsbWNLZU5ZSVhCcG50TWZvamplVTdLck5TZmFRVlUwVmg0SkJUYUthb3lHXzA2M2ZKUmUwVHlUM2NqZ1BYbXlwQQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7769",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada Trade Pact To Boost Potash Imports, Ensure Reliable Supply For Agri: Goyal - NDTV Profit",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ2FwaTkycDY0Nk5XWEZsenZDWi1ORDREeHNpdlk5ZW04Ylh1MnZqMkRkZ3ZKYWRMRWcyTXFYRF9ReXBwN0wtYjVHOGxSaUR1THMxUlhrcXdldHZuNkhHVUEyek52RHlGUjhJQlQtMFAwZFFaeU9FLVJUVjBxaXJiTjFFUGR6Q1l5c0ZUT0hGaW14UEQzOFNESm5hbXFtT21xMmVjUFlRaDFDaVRhTVRJdV94VFc0aWdMQmdkTjB2LUpUUWljMzFaNNIB0AFBVV95cUxPN0lNTUFwbmVuTVZwbl9qbW1XVFplY0NkY0tqMVZKQXlZeHF1QVR0Zkx3cUo0SzZueloxUWNkUUtKVUhmNGNWQUd6eHZqNERub2swMmFnVnBLUkhtQlJGX1M4Z0ZFSnRmMkgwc0F1aWZ3X0dsbTZVNm1DZTF5VjU3MnphdXJDNks0aEEwQ3FSUzZ3azdHcVhjZXBYcmFmblRYMUtBdUNEckNYZkpzZXNSU0x0YV9jQUUtR2d3Q013UXZtdzhYams4QVhOcUIwWExP?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7770",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "'Getting very close with India': Trump on trade deal - Deccan Herald",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSkJjNkFUa1dMbV9SOFlCaW03YmlOSHl5WFBrRHZocEtEVzlzMU9vS1YxNDRXaXFJRmctVkJ1OTJ1QWVYQXpZNlpWQlh0VHJSMXZBY01JeDVKRDNzd3BBMVJHMnE0NkNKWm5vemtSVFd5OEM3U0pvNWpfRUZzQmhSSUg3dklhWnlJUmp4S2RIdEpvQmdCSlhN?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7771",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "PM Modi meets UK PM Andy Burnham: India-UK trade, AI and clean energy ties in focus - Open Magazine",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ1RFTFN5WGJ5VlJTNVRpdGIzVHJHNURVRmhhYnRtZ1J4S2o1V0dLQXltcng1RkRTV3dwTWppd1VrcHhYMUF1QTJrZWw1WGNPbkFzMjR3Z3JvOXBLeHF3azJKYVhXaHJVQmFwbG5PQ1MzUVhlazEycmxhd281ZmNxY0RwZlBNSGtndGYyUlVNYm1ac1o3Z0F5WVZwRjNwdThYQjhJTVJUbHhjUjlKY2hqcXdDMnRJQQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7772",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "From textiles to pharma: India set for gains under Canada trade pact - The Shillong Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNG1YU1B5Zmtuc21OVk42eEVDMWdqcW1PcVl5MjltU1FScWhOeDR3VWxsMURhWTY4WEFlcjhfLXNNYzVlZFRxel9IT0Z1VzJleFhDNkJlYW1xaVd5QkxxR3pPYmYxVk4wclBRbnJGX3ltN0NNV1NsWHZ2dENFQVo4X2FYTzNETG9iclUtWmdPN1Z4dVU3cDBCbmNoc1g1SVdoWEoxbE5LUzMtYi1n?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7773",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Canada–India Reset: A New Diplomatic Chapter and India’s Global Trade Ambition - Rising Kashmir",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOTdGUWdtS0xZRGpxUTIwUksyUEVCamFXclpEV05mQmhPMWxRODItdGRVcmFPNmhfZl9FUUszQnpiRThydm01MmFwb1BVX1BVTVMyRUVDd3lrc1FJZmJKSE1uMms0OThSQjNYYWdaaFB1ZnNtd1d3eFpobk1IZTAzZjl3bXJhdU12QU84bkRqRDk4Mk02NTdoS0RUUEEwd2FHM2E2a1dmMG53cnp2c2k2RXVpN3ZOa1Z2NzhQUg?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7774",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Video | PM Modi In US | Will India And US Sign A Trade Deal During The G20 Summit? Experts Analysis - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUxBZWpTTTRoem1CUjlnRGNvbm5zS1puRzBVX01ObktoQ1BQaWNuVVpkUVl6RGV4ZlF1UlQ4M2kzUjUwTmVmZF9wN2prTmVsRy10UV9tVFRaWURJdVFsQTZDLS1pQXB4cVNYSGdCZVBlM3hDT0JYM0NJR0xaWEVidUZ1RWRSNFRrb1pGS0FyNDd4Zlpac3FxLVVZNnlJYUt1aTBKdHhtUlBWcWlmaXdxRFBzdHcyMkJjYzlFU2dndDU?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7775",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Modi, UK PM Burnham discuss doubling bilateral trade ahead of 2030 in first meeting - The New Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDYwYXp3bDBlWHZDQkJlRUZ5SGN3cU55UF9fLXB6dEVCRW0zY2s4Yjl5X1lLeWNSNkVKc1c4eEV3SUFmNUdTVDQ2ZzZ2QWZ2T2w4X2ZTWnBWeEhMRVh4eDlSTm1hcGVaOGpoTENldTZ6c1JxcDZ1X0pmLUdaa0ItQU54RWMzX1hVdVd6eWtiU1NLdnlSWG4zazB4MFA1eGNkX21tUjhyZmM0c2hySjhVWExaM1oyYWNiazdpX2FiMlJpYmlKeXgtVm5QYWYxZ9IB2wFBVV95cUxOemtVNlFDZXNFQkdHVFlpQk1rYm9DenBkMzRDY0F6MWNwSGVuWWNabGRNN21KWW80NGNyNHZ4MmRiZXUzeENVN05iUC0wVmZackgtSVozQ1ltVVp1aDkwRDNEdmVFX2w0dEJ0dDJKT0RwT0x2SEFZWXE3VnhhRG5mQ3RLLXozRTdBci1GeFFDdmV4NUN3bTE1X2daaVZfRnV4eS1GLU56bDdiaTFTT2xhX2JIUDNzbTM1ZGw5RUFHb21kYVc3OXNEbzRrTFZIWW9KTTljc2xBNUFIMzQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7776",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada Trade Deal Promises New Opportunities For MSMEs, Labour-Intensive Exports - BW Businessworld",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcVZxMng5YXZSZlhfWF9NX3ZYLVlTWExGajdFREtaUW5UTDZWUmx5bzBUSUtIMXk0VzRWcG5YbnU3Y2tiVHJjTkJoeEJIbGdIeF84WjNBVGczT2ZETGR3d1h6M1JtMlNJNlRMZVNZNFk4bVZ0NVVzb0Nkc1FLMDc4TUZmVEYxQ0p3RE5lcTFUVGZndXRXaHpuVENTVVNFRzdVWmZ1enVoSFFWeDJtdUlSbEhIRlJvWE1DQnl0UmIzaHlGanB3VVdnVg?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7777",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-Canada trade deal lifts textile stocks; Arvind, Gokaldas Exports among top gainers - all you need to know - Upstox",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORmlQUWNsNElsN3hHMzdxeXBYYUszNTVTTjVVRTgtVTJqN0owdnYwRHd0d1ppY1Y0bWVYd1VnTXZwQ05qUFJlZ0dfNnFxTmNxWkRBM09wSmN2ZVdnVjVvMWFZNEQtekZaUzN1dHdvQkZVOWtnZ1lWZXRJU2tFZVZxb1BOX3pQdVJCOGxGS3RwS2luRERSN1kyeGp2ZUhuRWlGeEMxUGFhb0RoVjFna2pQRUhSRkVUYk1WdFR5OENkaVZSRGwzMVN2Z1I4aG5vTEdOYXk1a0dlRTYxcWF4N0VlY1ZRZFVHRWV4WC1qUkViOWFRY2V4SU9tUDRn?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7778",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India and Canada conclude trade talks and agree on 21 areas of cooperation - Goa Chronicle",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWF9OY2ZUQk9wMjZKYTdseERXSDNzUzFmOWtxb2hOQnpCMEZXVGJETDQ3SWNpUjNmbjZERElqd3hjWEg3enBGNERROFMxVWpCRFFrdE43dHhXXzhieUE3Tk5iRWJBVmQ2aTc2ZGYwejlIZ1V3ZXZCeGk1MHp2WEZFQnZUTHNtc2lOM09Vb3V6QVBscGcycWxzNXVfWjkzYk5UdHc?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7779",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "'Getting Very Close': Trump Says US, India Near Trade Deal Ahead Of Meeting With PM Modi - News18",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQalBIbmJmU3VTa0RiQkhIZm5mcUJKY3VkandCNGF2U1lua0hfRnk4X0txeC03S2gySVR0VXRJb2N2cHdsTXEtZ20xQmpXSVljSV9hTWtJbHRfOWhDaFhBZkFoRGRhX2dDcy1iWTRXWWpyODFMQ2dPcVB1ZTJhZzlYR01aTFJTYXNtSW9tazM4cWN6SXFvYml0RUhrbE9qb1ZBY3lDS1lJSTlJZFZ5bXJkbGtfak5ZWEdqd0J2U0pFemFvNzNaUm9UeFIxY1rSAdIBQVVfeXFMTjI3U2pwS0VMbWhzVV9UMW5wcDZDYjJncm4wYXpyZGlpNlg2UGFadVFjSjdoY1FaS3c5dzg2b3FVZ0h1SlhuM0V2bzlIVzV4TkduR3JSOVBDdlRfaHhrOFo5QWRweUZRSnVIS0xackdsNXZ4cFlqSk9CQTlZUEVIeVlKTmZZbHgtcFJmQWtjaEg4S1ZkalV5eXMxOWVsb19MNnJuLS1aUkpnSUdPNjd2V0QxekZfb3pyUTRXNmxjNTdyT0xkN09zdkVkMFZRM2pIbzJR?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7780",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "PM Modi pushes trade, technology ties in Miami ahead of G20 Summit - DD India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHRneVhXZTVINW04eURZc1M3XzNPTnhpeW9zWTN0dGRzWE8wQWVrNWxJTzJHY0ZzS1FDdVVqX0pDN2ttb05BYWhrcVF5S2pKM0VjdzBmaVBsVktYeGhKRlZvRUtDNnBlYzNxYXBjV3N4T1Z1emFLRkpoS0ZnZF9mZ3NMcjMteTQwcHpDQUlLMmpoZWJLeHFVVEg4dUg?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7781",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RBI wants banks to take customer complaints seriously. Here's what it plans to change - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWkJqTXJxamRjTlJTNlRNQS1oQ3NxbjV5SjJ6d2x1QnhmQ0pEemphR3N0YnVXcXhlZ2dEVTF1dVhIekwzdzdPbl82S0tSRG85V2RSWkVLUUE5U1pqa1gtTk9sQndFQTM1dC11SC15dGtnSXBwbERyOFpwVGtTYVVXdGlvYy1nLVAyUEIta011X05hbTZIOHJ3WjlXejdzWEhrLUtSSTl2MEk2M0FzQTdweEVITjVoNHgtZjh6LXhvNGlrRWRhRTVqbGVfLUkxZFpUY3fSAdcBQVVfeXFMTU1DSXIxZUFIY21zd0JHRE5wMHNfME94a3NDb3hrNU1RM1Y4MEQ5VDk4Yzg5cGs2bUd2VWYtdkg4blE4Z0JDdFlXY3N0M2lkdUYtb1ViWjhXLWNXeHhNNS14enJGNnNTZ2ZNcTM5NXZhMEZaOEk2aG80MGdLeV9sV0dPb3k5MTgxWnlqU01YT2RHZU12TmtEeTU3SnNtRnEzRWM4aGJaUGFDdnMwWUpqdjVpOXA5RnZZWlBCZWRaVkpYcEpzZkhpTVBpbC1BWlpkekpONllKcVk?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7782",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-US trade deal: Trump drops fresh hint, says agreement is 'getting very close' - The Economic Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbWRsaDdnZnhqcVFJOU9GTVFRdnRELXJJZ080OXplVWczMElTWVpfRlN5TkdLdkliSUpuZmRSY3FIRmNDZ3Zxa0NXTVh3U1NvMjNoSlJlYnJ1WkRpMm1KUmhnc3VxT0p4OE82a0IxNTV1Z05yR3BQWlZHdTRyN3hfMTFOQTExOWc4VEdkanFWc2NjRTJPc3JEaWVOT2YxU0FFYmJsLVBzbG9tNnlGWkRPblV3bmw0QVd3T1hfeWNlcVplVmxGTFdnMFg2T2szVE8yaWNJeTY0N0llTHNGOEhCR3gxMGJfR28?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7783",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "‘Resounding success’: Corporate Canada hails PM Modi's visit, trade deal | India News - Hindustan Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM0RmU29TWldWRDVtS2pJY1dUUE03NlFoeG5jMU9qRm10akk4d0tyUlhOdXVOMU1Hd05QUXhPcHNoMG1xYVViM244SEhkUTcyQnBZU0RuME80alo3OHdTMmZ0eTRUS19saGpQX2Y2WTdiaEdtdzNFbVdaejdBWDYxRjBoUjIzZkdFTHcwaGtKX3doRmw1Y3lMejB6T1FmZUdDYVNDMWJ0dkwtMEZwYkNJMUNCQ2E3RmY3cWJtamFUNENnUUcwaVdFRmRDRzFBWUgxRzhvaNIB2gFBVV95cUxNYlJERnNKX1pqcTZtVHZ4aHJWYm0tYTdRRktRcUZJQjBsbnFrVGxhRnlXalMwOGJHdjZxazA3d1V1NXJmb0NvWVpGNkpIdFZ3MkRSVHQtMU9hR1IxVDA1c3QyS1lfclFOUXBxM0dGMm8xazlRNmsyeFRhZlZiamswZEZpTy1oWG5QSHU2WHh5bVpZLVNmc0VFZWpMQkUxNzBBanVOLWhlWkR2cXhuMlFpYnJfOTJiNVdISERzdThueUt2TlI4TU9FaWFIRWZCM1FOSHJ1cGkxM0x3QQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7784",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Video | Modi US Visit | 'We Are Getting Very Close With India': Trump Signals Optimism Over Trade Deal - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQm9RdW5Vd1VRR21YNjlwdGFEOUpHUzROOVJVZWVEcnFTWDE4LXkxSDNab3p3dG5lMWFwMlNPdUhVM2JVZWU1VFJJUmE2YThiS3FTeldqYU1KdDU5STRrejBqcHNZRjlRWmxfaGQwaVVFdlNuTkk1T1UtMlEtUXZnajhMM2NJTWl2WjUtaGNDX3YtMHZpaUJnaU1aaXZ5VktlTlVwemRWZU5GT09jTjhDMGtNR3gyZE5lUm83V2lDR2R3QQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7785",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Trump: US \"Very Close\" to Trade Deal with India at G20 - Rediff MoneyWiz",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2ZzbFQtaWZXanNPVFJRYkRBQk5JUS1xeGJBclNHVk4zeFRBUHpyWVl5WXhjVHhmQzBFV01IbFFwWTA2QnFHWE5rTUUzdFFWV2pSOWhDbTFsR2RtanBucmRSTjQwemFDcklpM3hMdVU5a3ZhcExOTlFBcUZodk41SzZndS05NW1qeXRkanZHV3MyMTU5c2FQWDNQVFlVY2hyV1ZjZ2x3?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7786",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India–Canada strategic reset: Beyond the CEPA, a new architecture for trade, defence and security - ET Government",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONGpnMUtkSy03OUtXN0xmbS00WGd2bVlxQTVaY2JRWEg3dzRxNlhzQUJLT1p5Qmg5aGtreXlDNkxLSllpY0lKX3JNMllERjdkTGZsSmNHS1pLQTNTNWNkTzMxYVRIVGFYTlJ5NERwZDZfTkdYN2gyMzRzUnJJLW5Qb3NRZ2RfTWRjZXE4MzdQV040Z09NTW1Sdk91aXZfeE1KNWJ4Zlp1QS1pWElHWVpXRVo2cll4MERlY2Y4NzdnVHdVbW1pb2xhdlBOcHNHWmR6ZjN6NDR4WFNlQ29QcTBVT3lSVVBraXE5aFVWem9aTlRVVWw1Y210cE95Z9IBgAJBVV95cUxOc20tVGF3eEJCWXluWWRVZjdrMUVoMGV0bV9VSkJkRGpzMHJTY2NKYTVIcUk3Tnl4al8wOW1pcmZYdVo0MHBCNktrN3NjRWhONkJPRTZCeFNqR056SExhTi1MX1o5aXU5QmdUR1JmNnZwNklILUx0UDJhb3ZoQnJZR19fc0NLdUNIeS01TXZRVG5TbmpqU1RmeURzbFhYVU1FMUdoMFlZbV9GblF3b2E3LU5fRjl3Q1ZiLVdRWUZYVkhfNVlBOHdLWThXWTU2YlljaGwzN21lRnRwWGtpT0FtSmE1anpTYW1ZRC1VY3JESzFpanlOVEJjemFtZUd4RTdJ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7787",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "‘Very Close’: Trump Teases India Trade Deal Ahead Of Meet With PM Modi At G20 - شبكة تواصل الإخبارية",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9femRnOXBEVEhLNGZzbWdOaG9hSndwZ19rZmo2R3FSdmVaYzZKOHBXR0FkU25KeGp5dlNvdmJRLTNKM19mQzBxVlpDekhoUWJ4RWRV?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7788",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-US Trade Deal Nears Breakthrough as Trump Says Both Sides Are “Getting Very Close” - Hindusthan Samachar English",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOekx0VWlSQ0dkZUpRRXZjYW8xMXNEeWV2ZTY3NVhYODNwZGJXZUQtNmdxaWlWOUQ3TmRNSDNiaEVYVThac0JKR1lXYWN3WDd5THhhMGhPZDVwS0xkdWxzd0JZNWQyazdtN3ozRExqNnlDOTQ0YlluWFFrUFU5dTc1XzJvbkZKdmQ1NUJDaQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7789",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Modi in Ottawa: India, Canada Finalise Trade Deal, Set Up Joint Security Task Force - TheWire.in",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU3ExUm1VcVVTeHBoSlN3N2lNN0w2dnh3NndtbjJGVng3TkEyU1R5dUNEYlN6ZHpkZTdlbWhnZGpQRkkwUjBEZGlEc0lsWXZncE9JT0k1dmJyZVYwMWRPbnRZU0JvNXZKQXhmSG9wbmlGaHEtU2ZGS19XeHBXLXBxajVMc29ZRU5iOTZZX3ZBbEExalBsVGNobTlERDNxN2lIVDFZZ3I5SnBaX0YzM1ZrbkZNY2RUR3pyejlR0gHAAUFVX3lxTE96b3dZeE85Z2pqd1B1WGZKOHBNY2oyR0dvbV9TZk8tdjlxaFNFZnNZcGdTdVJ0RHlycVJ2cVBlQl9wOFRieWQ5ZHZ5RndDUGRmWmtDWm1zVWx3UWk1QTdQcnRuUEhzeVBUUTkybmt4amRBZVZHc1ZULXp0OURnbjNXcmxNc2FvNHo1S3RyQmIxOThvTVBha0hFY1B1bFQwRmdjRlUtbHhHVHc1dk11aklPdHNGWF9qbzRHdXF5QXJRVA?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7790",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "EU-India trade deal: European cars, machines and medicines to get cheaper in India - شبكة تواصل الإخبارية",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZajNFa1BMdzQyQTVFU2M0WFZyYkV0c2p1MXdaWTdhQVI2SlNmYzh1amNqNGJET3BpQy1hem5xQ3dkUWd1cFRuM2h2cVVZZHNJNmU0?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7791",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India Canada Agreements Cover Trade, Defence and Energy - https://www.newsage.in/",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWVBOEdraS1PclgwLXAyZThzRHI5N1ZCa2xmS1RZMDZLUTFFU3ZpU3JzVzh4QlpzSmFDcHMzeVFhYnJsV3dlUk5XMjNoUjJiSjFNTDlPdHFnM0tHUzdrbFVvM3hUSmVxaVhCRTRKcXdWczZxbWFtZDBLNV9YNEFRbEhwNUlfaEhLUmdPTA?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7792",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India and Canada finalize trade deal - Semafor",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNGFWZ19BdEVKOWxVcnBRMjBxMlFWa1JTX0dUWk5vaENmMHBHVmk2ZU9FM0Fvam5wcTlub0FzYkZTOFVkTTJNNFAyRlhIY2RxQWxaRDhQTnJVVjJDcUR1ZWNWSkxnNkRtdncwZGFSaXpSVDN0c1FMX2VFOGg0REZ0dUliYU5FZw?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7793",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "GST relief wears thin as car prices increase again - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYVN3TzI1aGFJMVYzRGlobGxKYWhjUmVqeWYyYms4TGxtS0Vac09pN3d2d0VscVlxbUhkUDNGbUFpbzR2M2VoT0ZnZHJJVUlVZXRSOUtNdWZ4QXFDSklzMWVUajBpM0JSV0xsakZRV3NtcWRtYlo2YV9pMHMtWEFwTUJMT0hmWHJIM1FEOUhueU13aThWZEhoWlc5STVjLWxFWWNZNWNaalFnQl9sTHlJQXR5RFRUNk93b2diRmNlYzdJa3l6bzY3SDRZbzFoQjJWc0HSAdcBQVVfeXFMTjFZbVA0SE9SNDJsZGx4UGFYTlhoTE5BMl95TkRnWDg1bm8wQ2dIQ3ZPTFE1WDUyQ1hKQUtkSlZwakNFel94RVB5QkFzUmdkR0hUNGJDNG0tYmhUS1V0MnBJTlpPNHJkWkg5eENrbTRVanhiZUIzZ25faWduWnUtMUJfRS1JSHo4bG81czQ4ak43bTB1S0IyY2w1bzNIUzBNbFBwbEU5VUlTT042X2F4d0JhMzlhaXI3VWU5YVhYcGk3UGMwNjI5R0hQWVhkaVBLcjE5MXlCeU0?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7794",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Scotch whisky gets cheaper by 8%-12% as India-UK deal kicks in, further cuts expected - Telegraph India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVWptc0lIX01CWHJMUjhRUWlUcnZUU2NlbDRVSlNVNHdnQVJHNzVORlNRdndDNzlwRE5VX3pRM0x4UnpyN05aM3daTmdGZDBPdVNWQlU5b1B5YTBpWDBmX0NhTm1XN1pDZXNpQU1yWG5sWWI5V1pMVE9rZm8wVElhUVpjOTlpX2RMTkFqTlNDQ1pLRnpNaUMwU2t3Snh3Y3NZQWpHWmtUZWhzVDNoWkFfQ2hjajk1QzNCNnp6LTZPZTIzMXFlb2tnSFBZSDdTd0Z5cHoyd1FfcjJmbWU3SWxmdnROc3Q4LTdE0gHuAUFVX3lxTFBVU19Vd1h3NF9BZklfUVN2dFZzSEN1anRxbkEzYVJWYnhUNmUzQWQ2dV9kMGpXOUdMc25FdENDU0xfMU1iUnJZUjN4LUZRaS1qR1luYm14R3FxaGlOb2Z3a1BwU3dLOWlzR25yQ0Vac00ta1ZsZ3pHSmIwUU5DWkVyRUNuQmtWWnVFYUlqX3lSYmMwMU05MnZxLWotdHhnU2ozYlRQTzhFUUhSMkg2REd2RDY5VnZuRlpGd0tycWJRS055WXRScWs4SFRqOVZTQVlvck84RDRBQVc4OVJBcm9kV1Zja2lWNEJyZWJxYkE?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7795",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "Dissanayake to Attend India’s 2027 Republic Day as Chief Guest - GK Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGpEQUlSdHZaN05kOS11c0h2eHRvemZfWlVUbFhNbjV5eGhaUlFROGZZNjhTY2M2d0k5YU1xRHZ5bzJSUDNTa3JqZmcxaGFhLVJSTEF5TjNLbG5zVGNFMXVuOF9zZmFzXzh2MjNqVHQzYWttYm9VbC1XZlN4Tk1SYUNjSkp2TmhaMlNQWWlR?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7796",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "India invites Sri Lankan president to be Republic Day chief guest - Goa Chronicle",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZFlUTVk3aXJuREFqbFVMNl9yN09hb2dZM0h1MEJ6cHFUeGYyQU1jU2VTbC05Mm9ycDhLUU95WnkyRDYzNFBtc1BOSldfT0U2M29SRU9qeF9xaHBBZ2RCaHE3d1lWN0p0N0I4d25KeE5xU2JRMmwwTUd2dExsYU1CWl80MmNPdk5lSHlDbVBxQks1QjE4X0E?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7797",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "Delhi records moderate air quality as minimum temperature reaches 11.7°C - Goa Chronicle",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUhfSWRpcDdKT1RYV0lQT2FlUTRuQnZiMy1Vd19IbmF5b3BXWTRvcnE0dGI5aWdObk4yQlh4WmI1QTNrMXdtcjFBUGJGUGpqNmgyaGRKXzdfVXRvcUN0MDBhdnZXV0l3TGh5UWlzUWlGYk1JVEdPSnlJVE44OC1ORlIxRHhCejVJdjgyUGwxQ2M2ZDJNaU83WktmR0k1UQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7799",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "Two suspects returned from Thailand in Goa narcotics case - Goa Chronicle",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcTNmb0piemMzX3dzTE1JeGFQVE0tQzlVeUM4c25vZGNMQkpLOGg2M1JfYS1VVW1HaC1yX0VmUUdYOXNhU2dVWmx3d0pzeEVtMVI4UlQxell4WUlzcTVaTTZ0OGJlU3VyZTkwaHVvOTgzWWQ2dWNjYUdGcFZodjk3VWlsZVZmVjZtVjFV?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7800",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "ISRO opens institutional registration for Moon-themed training programme - Goa Chronicle",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNci03QnI2VGpMYXMtc3pQb3Nmblg2LTV1R0dPQi1aWWxkRHVoNmw5UTA1NlZVOVRmckxhOUtTTmtOeHhCZFdwLVBaTGV0ck9EZXBzRlV0VzBySmlXdE04NGdSR0JjNW81NDRVOElESnk5bmJubTBVSFpiZk9pcE96TE1pT2dZbkExMnAzUjZWXzVOUXNaSkthYXlmcHV1cTQ?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7801",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "Dhaka seeks clarity as 30-year Ganges water treaty expires - Goa Chronicle",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0tub2FZVWxWUjh1UGlWNjQxbFAzX19lT1NEeXZoSmlPSC1kYVR6QUZ0VHRmTnI2V1pPclJCVHRzYy0tYkZxaWxPeVdFeTNlX3ZxMnh4WFUybzRqaE9uUi1HbXRubjJjRzViUzBvRUZWclhEaWstV05uMWVIWlM2XzFkYUFUWkxXdVZoOA?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "art_7802",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "Delhi declares public holiday for Guru Tegh Bahadur’s martyrdom day - Goa Chronicle",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWY1SlFaQ0x1dUl6S2J3WnJoeWoxOU1mMlFOTW4wTk1HVENFTDJYSnRMUk42eGx5TEtKY0kya3RhQzNhdFN4X2p5TG9OTUsxVkYwSGVaMHlPQlNPRlE1QWZjYlpocS1iUTdxQl8tMV9wSWNUN3FLd0xHRXFJcjg2cFdXOVR2Z0MzakhHMHNMRU5kUUFXYkNr?oc=5",
       "date": "2026-12-14"
     }
   ]
