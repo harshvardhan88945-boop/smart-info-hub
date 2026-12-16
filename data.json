@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T12:41:18.906034+00:00",
+  "last_updated": "2026-12-16T15:33:30.560991+00:00",
   "jobs": [
     {
       "id": "job_5",
@@ -15271,6 +15271,110 @@
       "date": "2026-12-16",
       "qualifications": [
         "LLB"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_9153",
+      "kind": "internship",
+      "category": "Internship",
+      "title": "Internship Experiences @ Advocates and Law Chambers, Delhi; Court Visits, Legal Drafting, and Client Counselling; Stipend up to Rs. 6k {S}",
+      "source": "Lawctopus",
+      "url": "https://www.lawctopus.com/internship-experiences-with-advocates-and-law-chambers-delhi/",
+      "date": "2026-12-16",
+      "qualifications": [
+        "LLB"
+      ],
+      "state": "Uttar Pradesh"
+    },
+    {
+      "id": "job_9154",
+      "kind": "internship",
+      "category": "Internship",
+      "title": "1st Crimen & Culpa Moot Court Competition 2027 by WritOnline, Advocate Gauri Kaushik & CLSSBE [Online; Feb 13-14; Cash Prizes of Rs. 5k, Internships & Certificates]: Register by Feb 1",
+      "source": "Lawctopus",
+      "url": "https://www.lawctopus.com/1st-crimen-culpa-moot-court-competition-2027-by-writonline/",
+      "date": "2026-12-16",
+      "qualifications": [
+        "LLB"
+      ],
+      "state": "Uttar Pradesh"
+    },
+    {
+      "id": "job_9155",
+      "kind": "internship",
+      "category": "Internship",
+      "title": "This Diwali, Give the Gift of Learning with Lawctopus Law School",
+      "source": "Lawctopus",
+      "url": "https://www.lawctopus.com/this-diwali-give-the-gift-of-learning-with-lawctopus-law-school/",
+      "date": "2026-12-16",
+      "qualifications": [
+        "LLB"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_9167",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "Jharkhand Students To Launch Indefinite Protest From Tomorrow Over Recruitment Exams - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRndRRlhvV1ZhQ0lzdUdkWFZPVWtZVWZ2QmZzdWRaV0l3Rk9jM3JYT19KaVo2a0tEUWJDN2toNktWd3F6cnp2cm9Bb3FJVHc5czhvT2FSRXJ2MkxjZzZldDZZVHc3Tmc3V1E1cGZqU25nMEtESzdYRE1jY1JyNXptaHRBZHg5LXZoRFoweFhYX0FHS0pkeHgxODgtclRmRS14V0F1WU9OblVpa3pMLTBBbEFhYk9iMEwyQWVKU1k4QURDbGPSAcsBQVVfeXFMTkZZcWpNZzd2YlNZck5GM2xTcU1yT0hRZkhFYVdFc1diZGpnLUF6aVlnY3VYbF9hSlBiVEtlRGNUSVJST2t6N3dUcERsaHl0a3g2S1E1T0Zqd1QzcXN3N1VNdW1VMFZIR2F0T3E5ekVxVXU1WnVIcllQVEQzajNZMjdEaWdjVGlzZHRzMTJpeUNnLXo2bmRHb1hXcmpKLWxDMlNiX3VodTM2Rk9XT1ZVS0tmWkQ4NFAwVFh6Qzl0NWhZbzNhSWNQTUJHZjQ?oc=5",
+      "date": "2026-12-16",
+      "qualifications": [
+        "General"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_9168",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "All India SBI Employees Federation Calls for Permanent Recruitment and Opposes Outsourcing - Thekanal",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSU82bnRETmZKcVdYdE5HUDNkM0M4cUx5em1wM0FsQThmVk1ZQ1kyYUM1M0xKbm5RWm1DVXhSNkZUUkJJckxNMUMzeUtiSGl3NE5zY05lWTltcTE0bGtXUUVlRmZJVmFIcTdaSEs4MGQ2bWx3b1M2MmYyY0RqYTFlSW9GRFpMek5SSVprOGF0R0ZidWdqUFhHMmZpc1Q3UkVIWnhHMFJMeHhPaHZJckxuTUhHTGZ6QS1rXzVVMHFra05LbG81cm9uOUtn?oc=5",
+      "date": "2026-12-16",
+      "qualifications": [
+        "General"
+      ],
+      "state": "All India"
+    },
+    {
+      "id": "job_9169",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "AI hiring in India rises 29% in 2026 despite flat IT sector recruitment: Report - The Tribune",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWWRlcURvLWxkRlAzQ3hraVdHMzFNVTdVd3RUSk41cktTU3ZzdzZGS3NqeGRpWTFpa1h0QXljQlVHUGN1UXBlb0tMYmtWRFJNRkxCV2NGcVBSQmlPZDVENXRZbHV5YnlUcFNQNDVVRXRoSGh6UFhEb2hNdGZHSGZSd2M5ejktTzVNSzVwZ25ybFRZQ0QtUmRlMnN0aHNnU1lZZG14c04xQnhadXBIX1FXRWw1VEFXUEZjSlVPZFRn0gHCAUFVX3lxTFBhRnVOYWxUdTRPay1yWnprY2FLVHllUzhXVkRueHNkbm5VZmlDQW54SHp5WUxsT2tZRjJkUTBJQklpdzhzQnhCb0JVZl9VM1Y3aUVjUUVhdmc2QUJEVUFmekdOWTdBUVFjV01GcW9PaEV3R283dFgybFFtOC1YaGdlTmQ5OC1FbmU5ckFBbDhSMlVRa3ZoUjYtbnZsckhIeUQzbTFRMDFObVFjbXRiWnJwRXIwTndhY1VrTVlVM1dRb2tR?oc=5",
+      "date": "2026-12-16",
+      "qualifications": [
+        "General"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_9170",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "Yogi tells Akhilesh, ‘Ginti aati hai toh gin lijiye’: Claims Saifai syndicate is finished; tells SP to list... - Bhaskar English",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSW1vOTg5ODFqdVZFVVdRUktpMEhfWmpGek9Ga2NGRlVmQVdhaXZfWm5JV1I5d3Rya0dFS2VCTWoyRmFudTdGUUg2U2E2di1ycDc0ZVFtaXNLYmZ0Nk9QOVFlM2RaYW52ejBtZUdSc1FmUGdFVi1jNVU1SXcxTW9tdlhROUg4R3NtX0oybHdiRU1wUk9uTGRPTW5xd2NVenhsdUxwaWk0NFBKSzkwTGEtWlVJWmQ0Slk0MV92NkQyUGNoY3c0d0RDbUtEdnprUEFUU1U2NVJPcXZ5Z2tFQnfSAeMBQVVfeXFMTXlPcUpfb3N1UEFHZ3hWMFp4TDUtOHR4YlV4Z2IxaXJaOGxYTUpSVHY0MUM4Y1VQYTA0U2NaYWRzQ1V0NXJtTlRTX0l2RzRBQ29ZcEhBeVl2VGhvOUZsRGxpOXZDZk8yV2FURFBPMHM2Yk1uVU9UNVo2dmZzMVk0VFlrZTVPMzJWblU5UF9EUlBLTzlMU3FiOWxXTlBOOFRNUEU2LXY3cUY0OTE2NU1lc0pqb0EzQUpoQ3RGSVFnYU01ekhBbmpQM09ma1g1b2NjeDY1aU9FWnFzSWZVYlJqYXR0V2M?oc=5",
+      "date": "2026-12-16",
+      "qualifications": [
+        "General"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_9172",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "Railway Recruitment Board Graduate city intimation slip 2026 out for CEN 06/2026; steps to download here - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc1VJcEVCRmlXTkJMbXg0a1d2N21OLTd1RnlqR21BZkw4T3RqeXpFSmVTYXNIbFlMTG9DTm9wNHRzSTRqSFBIS2I3YWtoMHJrekJpcHZsQVZ2YTlrX2hOeXpKaWlFN0dDZHI5Snlmdm5FOVJPTUY4SWtlc08xTUNKMTVpekVBbDBxMVBpSjhrbHFJUmxkUjVDRHgwT2J3NlppbTY0ejhLdlNvb2pvRTh5VGlyYWl5aTNNWlJtekZjYnhmZy12cGRzWFFMenhXUDh5WndONG5oeGpOVXMzNGJQR2VFRjFJT1A3ZVo4?oc=5",
+      "date": "2026-12-16",
+      "qualifications": [
+        "Graduation"
       ],
       "state": "Other / Unspecified"
     }
@@ -87040,6 +87144,627 @@
       "title": "India emerging as architect, no longer just participant in global knowledge economy: MoE official - ThePrint",
       "source": "Google News Search",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3FwcWV1X2lEWDhWeElPVzZMR2tia3kyZTNfaG5KUFEwSkFQck5WaHZqVUVPLU9UVUZOeTZzSmtMWGFNc3ozbTV0bnp3cWhkM3dTY3Q0ZXEydFFBOF90RDNTcHQ2THVpOXlhVjVpN1JtMUhkQ2JDVVpsU3VTYVhtSmdEYjlScVlwZGUwUDdHOHpBTnFuU3k2U0xpQy14Wm9QaHdpRGl4VmtWZGFlcXNNTHNMczN4eEdDazVsLTV5bEFmUTlXY1dxZTZn0gHPAUFVX3lxTE5Jd3lkTGZzdEN2aUUtM1FrSDZ2d2tUWVc0OUpoNVJHcjBoZU5NRzNsejJUUnVfVFF5WUhGUkxvWkh3RzdJaHVnLUZaeHo1MDVqNlVFY2h1bE9XaDQyeU12NmJYSUlubDdKQmtveEtmY2ZMYk85WkdoQjFnSnp6cHNUX1VUeDhnYkFYVU12bkpLendvNnZCcW85ajZDVlBzRDd1S0NhMTlVMFdIOWlmODlodGY5SUV3NnpTUGhiaTczLVR6LVhfc3o2NkVDdUFwRQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9148",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "ASG cannot appear in Excise policy case in Delhi High Court unless he is notified as public prosecutor: AAP leaders argue",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/asg-cannot-appear-in-excise-policy-case-in-delhi-high-court-unless-he-is-notified-as-public-prosecutor-aap-leaders-argue",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9149",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Three years to buy, twelve years to recover: The curious case of an advance under an agreement of sale",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/columns/three-years-to-buy-twelve-years-to-recover-the-curious-case-of-an-advance-under-an-agreement-of-sale",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9150",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Collegium recommends elevation of Justice Ashwani Kumar Mishra to Supreme Court",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/collegium-recommends-elevation-of-justice-ashwani-kumar-mishra-to-supreme-court",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9151",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Can't take advantage of roster change: Madhya Pradesh High Court refuses urgent hearing in murder convicts' bail plea",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/cant-take-advantage-of-roster-change-madhya-pradesh-high-court-refuses-urgent-hearing-in-murder-convicts-bail-plea",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9152",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Bombay High Court says Mumbai must be ‘completely nala-free’; seeks ward wise drain report",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/bombay-high-court-says-mumbai-must-be-completely-nala-free-seeks-ward-wise-drain-report",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9156",
+      "kind": "article",
+      "category": "History Articles",
+      "title": "BJP and JD(S) sums do not match",
+      "source": "Frontline",
+      "url": "https://frontline.thehindu.com/news/bjp-jds-karnataka-alliance-2028-elections/article71823340.ece",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9157",
+      "kind": "article",
+      "category": "History Articles",
+      "title": "What the Deepak Patil outrage misses",
+      "source": "Frontline",
+      "url": "https://frontline.thehindu.com/the-nation/deepak-patil-murder-rti-activists-political-impunity/article71822936.ece",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9158",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "The year they would not yield",
+      "source": "Frontline",
+      "url": "https://frontline.thehindu.com/packages/rural-distress-india-farmers-adivasis-labourers/article71776364.ece",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9159",
+      "kind": "article",
+      "category": "History Articles",
+      "title": "Walls of defiance in downtown Srinagar",
+      "source": "Frontline",
+      "url": "https://frontline.thehindu.com/the-nation/photo-essay-walls-of-defiance-graffiti-in-downtown-srinagar/article66274485.ece",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9160",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "TET Not Mandatory For Special Educators With RCI Qualifications : Supreme Court - Live Law",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1NwLVBSNmdKS2hFWlZzMW90ZUxiOVRSa0gtNG0wQXRpeTBIVHl4c3JfbUlnZmtyNWZhOGd1Z1h2MGZpTWNmRzc1QWVyR0hMMU02YWZMdkFCWEE3TTdtUVc5em9KZ1JSZi1lZTNfVHdwOTc1S3REejI1YU5iRlEtWGZKN082R3c0d0o2dm80VzYwQ1ZHRWpSLWNsMXNmZ3p5MlJydUcwbTRQVUhRNWFNTWhOaGlyNTB2U3kw0gHAAUFVX3lxTFBOSEd0SC0zd1RKQW5hSDhoN0QwUHZDZ3U2R1huOElidVBUUDhWLTVlRjJ5NEE0MFpiUXZYRU1qMFBYSFNCUkhya2ZrNURSclBrYWI5SVdvdG1wWG8wek84XzRSd2JXM0hYM2s0UnN4UmtQQjRHYko2Xy1xWWdVMHdsZmJYQ1BHR1ZwQWFGS1hBdlo5aU9fRkl0Z2tsZ3RMTEQxaUlZSVBRV2lEZF9sYXlhaUdzajUyUEdBTFU4emNQdQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9161",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "A Montana woman won $92,396 over a home renovation after her contractor missed the trial; the state’s hig - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQdWw2a1FmcDJfQU1QbEQwVlZ2X0drNTNuUWJ0V3praS1KTm9ZVTdFc1JQMElHOWRiYUgtbl9acVFpSTlBMFIwRERqb0VfaF9qOW0wcUVtYURLbUJseENiRGhzMHQ5NFFZRDZHRFJHWDdDcVBXUGhzX1JIRlpTNUF2WGkyay00aU1ZSzVDend2djBqTmd1RGZMNVp3R1JYb1ZEVHRQTkxEWEJ4bnhqb1B2RjF5YnlGeEFCTjBYYUJoUXpFYTZHLWlJNmt2RjVCRzJUemVDRllfb3FYczhxQTE0VGs3eEJWejVDOE5Od1ZwdkxqRnRsWnAzcjhtZ2JyNnE2MjYtZDVveXFLc2VHM2MwZy1Bb29mcGdGMmhucThjck9MZDhOTXV5U1VRTHZscEc0YnJFRGFRM3FDYXNLZ2JDNzNEdEE4cUo5TlN3anl6ZzE1b0N1cUVXcW8zRklremRBdUpBblhQa1BoNXFBTl9faDlyWFR5OWNmZjBDYlBIU2FHcU45Yzk3QzlnN2RDQdIBkwNBVV95cUxQeEZmWVFmREFCMnZJSVBoSWlScmpoMkZLaHdMQk16bk1oT3hYckRLcktaMm43MVZEV0kxODZQUHBRWFBDZW05MDJHWjNzMDhZTkx3UkkxclVkQlAtZXk2UjJuYS0zZUhtZjV5cFRSbllya1YtZDAyWHN2Z0k5SHNjTHkwank5TnhNbmllekJpTzBZVmJyR0RPbDRyZzg2b1U0V1VQaGtIMjBsdmlwVTVwZUFwRTl3b1EzNjUwMFd1ZDUxellrRmI0VTFYSFJqa2ZyTkpJY2pFVFFDaUpiNGV2MEZtbVM1S1RsODFKNWF1ajc5aW5FaXRuSVN1aFRiYnBXQUpjZ2xZR0w5RklSZUhJeDM1QmNZS1ZxTjZRNllyLTZUc0FOYm5wTGhiZ2F2UDhTWmVuZVBuOHlXeUlCSHp1WDU5dFVoZW5Sb19HeTlrSTNHR1owdEY4TW5JcU1lS3NfNkdzaTRfM3VMTkJtVXczSUhjYjJHSlgyVjNGYlo5UkVoSVRHcjh1SEJEbzlMelloNjFv?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9162",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "SDM Mangalore CBSE School Receives ‘School of Excellence – Holistic Education’ Award at India School Merit Awards 2026–27 - TheWire.in",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTXliWWFYa2kwUkMwZlZsVlpqZWIzRGlTeU1JejdrLVlkYXk3Ujk5SDFUUGVZVXB1b3Iwb2pjMXlRNEx6Z2ZsWkFpLUF5MVJGOTVyZllZdDA4TXcySzRRVXlnNU9EX2VZQUEwcGJlNXRUNlc0ck1vMXN4aXRzV1lLRXIwSXp0WWhYRHFVOVFHWGtlNEQwNURVWGdnWjAzSWNsV3RwWDFrQ09LM2pOOGc2ZHUxcmlOUzc5dkNlanZlX09xOTNqV2xXMmJPN1ZfbnhGNUZfcE45M3E0RV9nVzdYWC1aNlJ0b2RXQkIxSdIB8gFBVV95cUxPMzlrZXNLZmRlN3htb0JjMlFNel9UQ0hMbnZrTmxTdkVZZDNaeFYxMVlZcFppT1oxRHZxdTUzZU1TSDAzVG1UbDlqREFsRlNWNkhpMDdNOTBnMlBJODV5SEk5cDIzRU9nc2U2RWUzNWd0NW1FQjRjdEhReUdFZnczRV9sUFdwakxyc19meWcwb1NWVjdiX2JRSWNvZTlwMUZvOTZEd0hWc0MzQjkxUS1ES3M1dXNGN0U4Vk04U2F5RFhZOXFwdklsY3ZVZEJDZHV0bEpQM0JhV0dTN0ZfMWpCaUU2Y19aVGVfYTVhR1dzQWl5QQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9163",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Delhi Metro Wins First-Ever ‘Transforming India’ Award for Transforming Urban Mobility - Indian Masterminds",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzIza1hzOGxROEFLZ3JIbXNqc0twd3hKUk9fdGVJTXBQbWN0RnBsajBCVE9tejhpdUxLd1o0Y09nbTNlS2FpeTdXa0tQaW9oeFJBeVFUYkJkVnJUOERXZjV3d3BiNkg3MDZXZDZjVVhuYWI4RWI3M2EzM1d4R1hjVmhZVWNtbVd1bFVIcGhBSDJOSmQ5ZGRDa0g1Q3ZXazFIamhFRWdfeXU?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9164",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "A gold ring dating from between 1500 and 1700 was discovered in a garden in Nunthorpe, England; the heart - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOZEJ3alRPUjlHY2hVcnp1cTZhQV81NUd0X0JrQ2tVbTNoZmhTeDNNdGVKbjJVMmVROEh0RlM0TzNldExXNktzOG1OaWYtWEFpcFZ2eHJodVdmTTQ3Z2pwZTNCRVQwMmh4am1vU1Y5M25yZlQ1eHQwNjhfUkp4YU9VdmhIcXVERGxTZXZIUDI0WDVTZE1pcVVVN1pleDZnRFFQSHlHcTZHbmZYY3hZZWhNdy1CbmlrNlFSOGNGVk9odkdXWVNVRGQxb25DckgtMVZmcGYySWZuTnZfT2RuaVNpa0lvY2d6U09EbEZLei10Snk2bktBVnpDS3hFWlFxTG9oM3p4NFVyUVlKUWEtLU9fZVRnM2NmdWpYZFRJV0d5Q0RXM3JtWE5KOHUxYWRVZWVudkZEMHVpcGFIOXZJZmJlNGowSGVrMXdTVmY0MmtFWXBIZ0NubnNYeXVubTR5MU1WNkN3UW81TDhGNkxzcHVaSldGY20ybVh4ZUp5bl82VdIBhANBVV95cUxQMXFVQ2lqdkhoTEpkWTJfMzRxWEdmMFVJTkZDZUs0QUpwWlN6MnZCQ01Ud1ZGTTFaVjdfQVpuTjN5UXQwU0NEdEQ4cmpuUEZZbFFYTVZ3Uk85UWx6TllkZmM5TDVsWXRKREMtZjNCSGhPYWxyLWJxTVpXX1pTc3VOVlJrbE9RVGtkTlpoaXZCUTdMUkZQQVUtelNmS1FzblJiZ2E1cXpLR2RYMkNWTGJ3ZjI5akVPN2YxMDNtNlE3TE1zSV9uZTBjcG5yN0FEUzVMTWVJTW1qWk8waEpXUVZNZ0Qzak1fQXlEVU9yUkM4WUczVW9wLTdkU29kck9mR1oyelZmTVZGVVhJYTBvSkNVQ0NuOE1GWmtSblpPaVV3YVQ0amQ0YXFVa3B6aDZncV9ZZFlwWFF2R0J1TGtjTlRXdXNGNXdYLXhZTWhPaEVHNm1tN0VSS1FVVHU3dUkzUng5aWxhTERWbzVkN1EzdTZnd21WRU1wbGNxeVVkS0hQVUJNTHN4?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9165",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Power and Instrumentation wins Rs 3.53-cr arbitration award in case against Airport Authority of India - The Week",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMmxHbXg0dlI3U1VfVmJNa0d0Sk5wMkNzQThQNUlvaVVOSVNzbU1yeTgzSkZsVU1GRjRUSDZlZVB5VTdzR3FSZ0ZQTmdWNzVGYkV2YXo1YkVCdk5CRWhkbG5DazFrdWpHTm1HRHhseHR5eVBoSXlFMjM5NnJiWnh5QktEZlFLYnBHNXFMTmk4VTBlb1I2N09PRXJkX2I2UHlpSzMtV25JMXVjMzFrTVRuUnc0UDJxV1o3bXlhVW1OVXZRaXQzTlZ2SjVxdmdqWkZRN0JkcFJFUnNPdWM5bVRHN2I0M1FEQ3J4Ny10emE1ZWVONHdjeGfSAfsBQVVfeXFMUDZsY0dvNHdfUjNDMzViM0V2UW9uZXExMlBmT3hhQjZhOXFidFJIT2VLZDJMa0E4SEFVcU9RS1JJaXpEQXFHNmVhbmd2dE9SZWthVFlveE1nbHdVOHI4NGk5SExpclR4WF9SY0U1Z3IzNTVwRU9HMVJNekJCTDNDaWI0UURoVHNpN2xFbXZZMDhMcnYwalM0V0tZaDV0QjEybXhqZlhLcFQtTkV2RjI0Y1VQTUJZYjlFUWR3cVNMQVhjc3ZJY0YycW90YThFU3JVSVZHMmpILVlFclJjNVB0akNndXhaOVg0VENHcEphdzFfRTY2b3VmSmlGdWM?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9166",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Indian American volunteer Dancy D’Souza receives seventh community service award - New India Abroad",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMG1ONHBnRGZ3V1hKam9RWm9xMHV0dlhNMjRYRDdZRElYNG5jbExmaWdyZzJPdEMwMTFPaTdhTWVqdDdoNGNxWU9Jd3Y1T1Y1N29NemFURWRZMG5ueVoyZzZRTHBnbGNoeTVrakVhV0o2T2dsTDExUUpoQng5UHV3YTM3ck5haWh1VWVLZ1doZGNOaWMzOFFwd2V4TWNvS2xqSVQ1S1JaLVJuX1FaZWtVaWpiSDhtWkdqVnF5QlpwU3hiNVE?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9171",
+      "kind": "article",
+      "category": "New Case Law and Recent Judgement",
+      "title": "Supreme Court Verdict on Special Educator Recruitment: RCI-Qualified Teachers Exempt From General TET Nationwide - Jagran Josh",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNN2kwX0xFV0tWdEJtVnJQYklNWDdwUzJwc3dtVVg3ZXdjRmNsYWNsVDZFRGpGbElNSHN3QkFyTldMQ0pldFJMMmplaWxJLXpEcTAxV2NKamRzN1c4NVNDdEdEa1FDSV9HcGxYT2RwdGxucnk1Vl9qOFhMdklHWXdORGhUWVJLZGhYT001U2RaVWMtalAzMThoQ3pfVjgwNFVCQk8zYkdPdFpaN1BRWXJFekVhT2ZxREp6d3VzTk9sejJaZUhKZFhZS3lCUGs4MEpGYkZNcERLc2kzeVkzR0g2cXpOQdIB6gFBVV95cUxQWHVvUUN2UjQyRklxaXZsZVF1YWxoTHU3ZEtVQ2NraXllS3hoVmQ2N1gxZl81NkRJNWhKYndCVkZneGpwTUxfRkpVc2tnSl9WTWdoeXM1aTQwZDFuV29YUFRLUUYxMzdkMUdPSlJmOXJfX3lEbHNSV3hjSUJuTkRfVnZMOEx2eVJTY21wRjlyeC00amQwRzQ0RUFsVmljMFlzbWxPQWItT2c2aUJQcTBhanNrTXJDNEVpQThUVWlzMFVvbXFTLTF3UzNwa0w2Sm1icEZGSmctQWZybDhFTkV1YjZzbnlzN3pfVlE?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9173",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Parliament needs a fixed calendar. Enough with the ad hoc treatment - The Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ2s5dFIwaElCU2hVRXNselByQ3hwMjA1b0N5QVR5Y01qb3RvaGgyU0hqa1NfX05idnhmTXgzMWpDQWc2UTI3dFowSVFPTGdVQnBNYnRzUTJQZ29wc2JDeHBsOGtJYVpieklxbHRndUY2dlg1MWhnYW1RSXhMR3RTN0x1RlFBZ2Z4LVdPSnB2U3E5ZGl0eTVGd0JyUTYxdUthX1I4U2hndDlyQld0dWFVV0lKcmdqU0Npck9RWmRIUGJZTE0t0gHLAUFVX3lxTE0zdEEzM2dfM2swamFPdlNkVEsxb3E1ZUdOUW9jcEktSTd2UW5ZZ2pDM09PenRzZ3o0VTlSMG5McHoyaE9vVTlHZWlwRmtPcHpvQkxnd3I3Qi1fSG9DMzBzeEt0clYwVWpPZEI0Z2E4QzlDM280NHVKNjQyRlhER0l5aDdSVlNOZkJWeThOeGtyMHdmOFFQVU5fR0gyQVowVlhBYUV6a256aXM1RmUwcmN5b21tQmRVQ0ZYd3BiMEQwaFB6bDVqVUhpZ2FJ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9174",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "India's Growing Parliament, Shrinking Democratic Space - Frontline Magazine",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlVnWm1QVzNkV3g0ejJQTUhoalFleTlpMHJnU3J0OHVneFh3dkMyOFRmcGNyMkYza3NYZlpBdUlQTURacXVpSEI3ZWltV25XOEJHNEtFbkY2X3B5RWkyRWQ5bGFqN3ZoRGpqZ2N2QzJSa1FHcXI4V2wyTkU1VVRJdHBlbFdaTW54UklCWXRXekJTQkVncmlQbDMxT2lRcjV0UkFhRGgyOGJNWTlGakVR0gG2AUFVX3lxTE81VlZOYWVPSUo5YzVZZFNFYTdfLVlGcnhDOHUzeUYyVDBpajN3NFRudE5XVDY0UWZoVHdDRFpzaUljMXc2emNjclhwUTJaMUI2V1R4YUc1MnVfZ1hxZWJXZlo4RjZDcGVDRmlFM05OWlNMZDdPTXNHMlBaMmE1YWtSNHRfZW05cEZBR2xHUnVzMGloMGt4MDltNU1XUjdpZmUyb3R6RkpqNU5ZeDFVUEItdzRpWktn?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9175",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "PM Modi hails passage of three key Bills in Lok Sabha, says aspirations pending for 30-40 years fulfilled - DD News",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLWdnM1lOQjktMFBmQTQ2ZXVnWE9zX1F2NUVETXQxajN5aWlnWk1fSm1lMUFweVUwdXI4TGN2Tnc2aHZfa0JaaXE3bE9zQXhNcWdYal9lQkQyd3VEWTVjQWVJYjlJcUs2bUw3eHBJM0NpUlFLR2VyV0lYaTZKamhqcGx3T2ZGRHpJV3g3OEY0Qmsxd0U5YjBXOGFlS3JIV0lPY1NrbjNrZHU0WkNSMFdiN0tIS1pLSk84RlNWck1RRFdrODFpeVNZLUtn?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9176",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Lok Sabha adjourned at 1 am after fierce debate over Delimitation Bill - ANI News",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT0FpY0ZQRG16RFVDbXhXRG80YTdKTDRwT1FvUDMwTXRzc3dES3A2cUdfZjA5d0x5bGQ3Wms1ZndjY0VpRlhLbW5SQ2sxRWowQThJeGN6VUFYZWRFbVY2ZkwyZlFudjNPT2lTVUU3Z0FvM1JySGFROGdQVUlVRnhtZHRJajdweF9MSHoyZHo5OElaeXVPVTZuWDlOMXdPWjdIRmg5Zm0wRHVFalFvdDkwWUJYclFQcm51cUpsc2Y0RVA4RjBLNVpSZ0Jqbw?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9177",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "EU and India sign free trade agreement - Reuters",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9178",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Agreed, Not Settled: Decoding the India-US Interim Bilateral Trade Agreement - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOHNMODdsSUZMSUlld0htY0tuTUxFMlJhZG56ejVHYVFQemdMaEdPbzQ0czNHeW1VYVVBNHY3RkJOUFJ5dnpzVER1cFNBZmhXZzNtbTljTVZCUExPcENkS0xmelhvaHZxRGxSTzlBUUtpaDhRa212YTRSdEJpN2Z5MUlyaUR6UHNxLTEyT0Utem0wSHd1Q1haVF95aGFtZnZpaW1aM0pmQzdMNTQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9179",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India and European Union sign landmark Free Trade Agreement in Brussels - News On AIR",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTG1BcUNEQ2M1YjlMcjczU19wejNQTGRLeEhDSHR0N2F6YWNEOF8zdWo0QzczWDZoR2puanA4enlMaElzdkt3TF9jbFFrcDBWaEItX01lTkVXdTYwOEpJbmZXLXM1NWdPMHl1SU9WdGVQc1pvR2xZRTYyWEdVREZVU2Nxb25IM2dlWHBBdWlkMHV6R3o5ZnBRdFJrNEVZdw?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9180",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "US-India Trade Deal: Is India Giving Away Too Much for Too Little? - Deccan Chronicle",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3Q4c2ZmbzhFX3dEUF8wd1JVZXFVMzRlTzVMWXdSZkdyTFNaQTFzbUlJcTI4VzQ1WmtsXzc0Vlk4bzh0Q0VrNWdfT2I1VmxVUEZqOFNhaEtlQ3FQREI3ajBPeDVuMEN1UEY4d2Q0NmVrV2t1MTFmWVdFaFZQVk53RV8wNUxjY3pLcHJaUG5tRzZzR3JSSG40SnIxRmt1aWdVSHFrdnhEbEdzamtwWlFSX2JWZ9IBuAFBVV95cUxPT1A5X3VuRDZLeFhlNUtPd09wQlY4eGIwVHBsMV91eE5KNXJ2YTE2M3dMUlF1VGpRUXprbmxjaDhaZGI0R0d4bWd3MlRROVdQc1lPaG9fd3ZXX0NhRGhEWmpJT1J4RHVZeE9oaTBVeFpIcVdtMzVfcG9wSklJd1lxUVBUM0EzV1d0MTEwMmljZEZ5eFdfVzRmOXI0Q280cWMtOVMybU9XbDBRdjA5U1VoZEN5UlVDRmxC?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9181",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Modi Caps Four-Nation Trip With Brussels Visit - Bloomberg.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYjFBV3l6LWc4ei1PREdEc21jN19LbURmNzNVUkxrdERhcXJFdFl5VE5XQ1FYTm1FVWlndmd3TWRhTWlCeWpkTE14ME9UOEJMZVIwaThUd0JUWU1maHVXbnJqWnJXX0tRMFBOSzA1RXVhWllNa2FrV1RYbUJSNnU3Z1FPOXB4c3RBNjFUb0x2S0VsR25qc25zTG04QjZmMXpWaWxxcTQtNjJjbEk?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9182",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "EU clears ferrous scrap exports to India ahead of trade deal - Reuters",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1VZTlNxenZFSlRLT29aREFZY0lfU3duc3VVd3ZGWmstQVBTM3lWaVVXQzg5MmtmUzVQSmVSSnJmYW9BOWp4RU1LcjZIX1JndENkVzVwMDdjNWlYampQNjA4Qy1pem15WjFpYklYLTVEWlNwTHdiNDItaFNqbEJYYWRaN0xSZHJ3WVdJZ3VWMW4wSzB1MXBhaTM2TjR3eXFUY0d6aQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9183",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India secures EU carbon-rule safeguards and funding alongside landmark trade pact - Reuters",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlZkWGs4c0V3NklvUlZ4M0Radlhna1E3SXpTeEJRU3ZJNkM2SkRFOElqUGotMGRpcDJ1MWxKbzZBeVdjYTdKbDBxejdGd01BUV9DZnVPaC1RdnUyRmp5XzRXMlZHTERLMWhvelRWNUR0bG9XWENFUVQ5MkZSQXhiNE5iemRHdnhqRWsxeU1kUlp2M2xkYVdXeV9LMlNMS0VXVnl2azZXMzZwR1BpMXJDc3l5YzgxRHI2cjE0dEdtVkNPdzg?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9184",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "When foreign sanctions disrupt trade: A blind spot in modern FTAs? - ET Government",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzE5RGtaMkJXbGJBRUJCUU9TNWszUzVLM0VjZ2czQURhQ0N6X0RMQTh4ZjZ3ay15a2VqdkFMQTVJcHo2dG9qcU41YnZ4WWJZZWQwWnNOZjJLXzgzMnIwM2VaZFh6ZVpUMVBkUGdEcFZzbUJJelh1cXZPbEhfdlIyMFRKOU1McTRCZE9GdVFhbWNqQ015OWNHZ2w0MTFoMktjbEVZeEVwSVBZNE5ybnB2SDd0R0YwanZLMjAwNm5oa1RPMnoyekHSAcsBQVVfeXFMT2hOaWxNTmhNWGM2NmxjLXo1alI5eThlYWlGVWVHWHJldGlraHF4dXFmY2dIX3BpZFFsN3pHZzdWbEw0alBMNlJXLTlzd2VDZXFET05QUW1ma0VDM2tMYnI2RXRHREI0bjhJRVRsQThtLURUdW8weTMyRjNDZlkzT0lOczZaV0J6bDNZaUhnb2k1RDVRMHFHU29VNVFlTjJQSVk1SEhUcmRpVnU3ekp3UW96eS1fVlBtSklRV3ZHTHlHS1hSRW5OYk9iQnM?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9185",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-US Interim Bilateral Trade Agreement - orfonline.org",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LdTFfbUxaLXd3cGNCaDRQWXpnakphRmdHYURuUk16ZzRqdDM5MEptQ01IZlpWemdKUm5UdG41ZFBVazlZVUgyWTB1YzlTdV9PdVVtcC1vTFZZRmhybU9LYmFtN1REVWZBWkd5MkFKR1Q1ajJlU2RVdkI5Z0xuUQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9186",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-EU FTA Introduces Fast-Track Mechanism To Address Trade Disruptions - NDTV Profit",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGJCZVQtenJVc09TYWl1dXJLcFBlUTlNNUpBcktBd2NRdXllQW5aRG9zOGswNmtKYTVkR3g5YmZWLUdWZDVORVVCTTlPa19kUzExUjdJNXZPUWotdmJVOWxiUHRoaVpDODV3NzBlcW5aeDl4eWltZ3ZmMkpXSHBweVlMOWo5NEIwTUg2N3VlYXI4OXpSRnZLQTExZU9ESEJtOFlhOFh1SGJqZHZlMGlOVFljNzNXamo20gHAAUFVX3lxTE40WU1HOFNkRW4xbzRQZkpJZXlBbDl6MnFYazVyUXVkbEdxd2o1cUo4aU53SWpSTWplRWwyOEhBNWUxanNvOXlULTV3eGdBM2pqaEFVc0Z1X1NzeW8wYS03Zm1HWi0xQ19BSGI4YXNIVkhUMTFqQTh5NXVxdzZDZHVzUVFBdXBwWkZtMXBBVnBfdkd6bnZRRFZmcG0tOUU2UjhtWVk5ektvTGVVZkhMN21URWJEN215cGdVSURVLWczUw?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9187",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "EU and India Sign Landmark Free Trade Agreement | Finance News - Global Banking & Finance Review",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPME1SYktfSUZnZkxicjc3a0Jra1Z0T1NXMWNrTlJHMHJnWV9EbzFYYTJUSmlKQXliODZMT0MzSERSVFluenJyaHF4UHNjcEM5alQ5X0lta1ZSTWI5Y2h5YVRZU3FmMkFMT1EyZjFYOXY2Qmdiam9HV2ItVWh6RV93YQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9188",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India Secures Key Safeguards Against EU's Carbon Border Tax Under Trade Deal - NDTV Profit",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVJvWVhobEt2V1FHZ0t3dU9JenRETjJZeEU5UnJWRnpRQWpTalpza3NiRTJkZFQzNTBuOUloaEtWb2llM0RySnNTOTNNeUVMV0lsV1dRQkY5UzdLeUhOb1pGWUhBWThndzd6emk5MGs1MUJjX2VueHZvMFJfWjl1ZnNINmtfYUpRRmxWOVZBVVZITnE5WmhiQVZJZ2x6MEdqOEg5YTRPQ0NReTZCaGQtMmFMQWlzM05PSDQ00gHDAUFVX3lxTE4yOWUwaHlkOWtobU9XNkhCRUU1dEVlZWtuTUhYbVVHa3lkdXpDV3RjTnlfUnVzbUE5UURnS2liN0g1RnRrN2J3V0hVUHlGTjFnWUlVaHIycmpiRWJuUThvRkR5NldmenJMaFgtN3UtUDNweVdZZVdVZUJVb2hJMlVVNkVKb28yTHRCbFI4emZaV1ZjVEdDMGtwb0JYRVc0ZHZzaXVtN2hZVlhfOEhqUlE1TnBYSUpiNFV1THlEZ2gza2RHTQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9189",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-US Trade Deal Opens New Export Opportunities for India's Chemical Industry - ChemAnalyst",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQektwRk5zWXYwQnFnclhWSVFGeW9RT19qamtlR3d4cm1BNTdBdEIxNnpwN3oySXZKb0dUMlpUV2g5QXM5ZWpheE9DRHhIR1lYTS1vMWFNRDJUMGJwXy1KbjF0LTY3Q3BXM1RpNlJramxvaGU2RjJsVmFnUEluWV85LTdiZHdIQ21MczJ3UERkZjJuTDJqRGh1STZqbEl6VW0tQ2cwdWNCMlBnVDFHWW93dXlUSGZob05maXg4?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9190",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-U.S. trade deal explained: Who benefits, what India offers and why tariffs remain uncertain - The Hindu",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSFlaUXAwem5vQjVOcjFyTUhrcjZZQmU2R2E0QXVtRVVoTmRFOWFBSkplTmx6T1c0eGdBNGdtMkgtdHRubXZaZ1NUd1A5bzdyd0RjX09YMVBzeXhZaEZKOE9LQlp1WVhIZllwWTZPZ0JoZVBackRManFEaTB6UHItVzJpcHM2czk1VWNpbG5pcm9qcVVYSzNkNmZYUm5uMzNPQW9pdU1ZRGxWT0x0Ui1PNnQ5a1pLOWdMc3YxUG9HcV9tT3JyT2w5bHZ0elF1NGtaOHhqcmNxc3lwdGw1TlHSAeQBQVVfeXFMUFQzTjFGa205bWIxeUVERXhlZURESGE5ZjFIYjhTNlUySHVpeGk2U3ZSbHE4V0owQnVFQ213YVZjTC1tUDdZQzN3V2QwczZQS19MeUtUYzdJZUwxTnprdVBXUEtKZmt0T0NwYlZrN3VUdDBIZjdqa2dpTWZmRHVJTm50SUdxWnBsQ0syd3poLUlyTGRQWUdMLWU0a0g4cUY5VWNoZ0pCQTZ5NjlJMGlqeHBWaFVYSXQ1YXFVeFQ3dDNRTk80V0VCTTVwS3ZCV3JZQnBraHpBT2pvVXJWcTlQUkhKYXFZ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9191",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India stocks lower at close of trade; Nifty 50 down 0.97% - Investing.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2MzcGk2eDg5VHVlR1NkUmRWSUlNcGpEVGtKVDlTQUxWRDJyOS1xOGVlUWszd3NpWXpBU0FiaHhnWUdzdFJKZUUyTGlRYURxcmVqZDJITi0ycUk1b20ydm1EMXNhRUlUQ1pfZXRYSzFqYVpYaW5jZTVSVzU1ZjB4Y09ZZF9DdFlhZmJCVGR5STQ4S1Utd1otQ2FCS29BVkpLSUozcGdQNnFRcFpWRnZVZA?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9192",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India Signs Free-Trade Agreement With European Union - NDTV",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeEc0SGVsOTFNaXd6dUJFRnR4U0EwLVZSQS1zQlBrNFE4SWZGUmZCMVJBVmZHUEtuQWNLMmdEdVd3eEV3dkRQSS1SYTZ5VGtibmRTZndkejlwWkdTQlN3Ukd3QUZqMjJZa05UckhkQVo4bU5KdVVPVGJNbXdEcGQzVVNwc2E0YVFNek1fNHYyUF9FbmZLLVRlZtIBoAFBVV95cUxNakNVU1h3bzJUVW9ERkh2cjZiOWluZUYzTG5zLW9GWDdWWTJpSTE3QnlSRm16c0NGNUM5Uk5lcW9jazFzeFdPdWN2b3lUTTVfbU9Pd3ppN1Etb3dqMlJkRWUzczVhNm9XV2RPbnp3OWZqa1Q4cUJGM3FkRjF1THhqSjU0aF9lVVdGUXNiblNUY0hFQldYUVNWT21Md0hYSjB0?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9193",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "PM Modi Holds Packed Schedule in Brussels, India-EU FTA Signing Among Key Engagements - DD News",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOGJ5czJENURmVU44SzZIcEd0ZlB2WEFUSW1hYnRlUExFQ1k5MFFNYl94MVFPZVM1cHcteEt5eTVRYnlMRGs4bnFlTFZ0Wk9CakthSHVJS1V2QUlGZ0ZvX0drZGxLNDhZaUFzNTNURVd4QkJRWFpnRnlWZ0V0S3B6NTRXRTdmRTdHWmM5VVN2dEtBbXA1bFQ4YkU5Y3d4M01jSm1OYWQ4bHNmT2pNNEFZ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9194",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Govt must make text of India-US interim trade pact public, reconsider pact timing: CSO Forum - BusinessLine",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYUVlWmFERlBkcm4tUnZTR3Nhb1ByeWdWbmlNU0lnS3pnWlA5TExQSWNLZnVQQnhqS3hEOHNCMDRhN0sxWkRNLVI3RUY4b0s3ZGhZa0tBd3FIaEM4M01GNUFMdXBPYXpiRlRTQm1mSVd5NWxCdzVjRUlsUmp6RU1ubGVvOV9RM3ZUclFRUVl3WGlhWTBEdEhQbWxKRGR3RHRsZWtBZnVrdGQ4WkNnaEduX2NMZnFLc0E2NTdGbVpqdzhINl9WSkJaUGNxMlZSYXpkUGpFYWtDRWJwRGJHQi1YVWk2eElhRXR5U3BF0gHyAUFVX3lxTFBneHdmVWpTRTQ5Qk4xbVE2S1FNdnBELS0wb09FTXhPRDZ0c3hZRDRaQTBJQXM1UVVBSms5SzhGZnR0UF9aNTRYUGZsaUtDVHhUeFF3STJ5RENabjMwSjFJZnZQcmc2cDgzcEktbzhLcUdkbkFkMzZOQjY4eGZnc2pPUXYzNi05dzRXMUFsOTB3T0ZKQm1Ld0Rxa01icjVjODRKTUkzYTlDSUNRVENKVW9CM044YVZieC1GWlkxckpCZG4ya3lNUVQzSi03VmZ2RjI5SnJISHE3b29CLUE4SjA2VHVDbjBSODlsblplbmRTbjRR?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9195",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Modi in Brussels for trade pact that gives Indian exporters duty-free access to EU - PRESS Insider",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByYlNGYnJfZzRTSUE0di1DbXVWVVY4Umc4RDVSc2Vpc2RuZE1XenJSQ0I5RER2MFY2ektMTElWVlJESklsX0hzQ3lfOTRBbzMweVZ0S0k5ZDhWLWoxZE1mUVc3WXE0cjQ0cTdRN0d1ZWVtRnFTdlllRUFjVlR1QUU?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9196",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "What Changed Between February And December 2026 In India-US Trade Deal? - NDTV Profit",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnEtMGhINGNJRUxOaWJOaVdhMy1lUldGc3ZmZlE5a1N5S3FKTEg1Ujh3aXY3THFmamI0YnNzZ012OWttVlZ1S1ZzUnlDUnpNVE1ZTzNkQVoyNTU5OE9pRC1mTUV6NXR1UDV6dHZOSkpEUnlnaC0tRGlMMUdpbk1EQkFVUEFWYVRzV3I2SkhPREcwYldWd0JhYmdhSTZnZ0UzWmthYm1ad19DemU1NlFMbVZCZnJVc25QSVE4SWNpMNIBxwFBVV95cUxNSjVPaTgzNllYQkpXdkkyaTNlR3lGbDVJd0FiWlY5VkJ4dlNVd2hhYmlpU21yVlRydzRUSFVOZVJ0V21iRmRzcmZvdDdYLTRvSTdMbThxenBRblJteHRaVy1UcTlFc3VGRHhFMHcwTW5IRm51VmlJd2dsbU5Va2sxcmFUOFB5YU8xWmJMNXRDZVMySTIweVd6OWQycHRzTFJ0Z1NkZ1pzOUpDYzB6SGNfdG4xT2VZaHpWSzBCOXozc1FkR3BBNU8w?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9197",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-US trade deal: Is Bangladesh's place in American closets at risk? - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObmNDc2huM2tKWVAwTmgxWTRhOHYwekZlYVVqbEVuWHYyUkkyaHg5UU1Gd3Q2T2xuazc1di1nRjVaNkMyaFFRcjdhYU40WWZIUm5HX2pOYUNDb0ZRREYxQnoxT1ZUSEhjM0FLUUlsdFlEQW5YUHdScDRjbUdscDM0aGNGdTFKS3h3NnlrMGVpeV9QSGZJbGpaTHlFUFBxck5BLTBoMTVnTEE4YVZzbG8wTmIxUDBQaUhuV2EtRkF30gHDAUFVX3lxTE80WEdoT1NoUEZLMERHTjNpWWIwX3JjRmMyZU1BRk5zSFVpejFWdDZWTDJxdFZmQVVFRW4xUkxFYWk5bnMtN2s2V3pxQTRiSXhyUmwyRnNHT3JBVkJCN0l4b1VpQUhxNmlzQ1BOYlV1Vk9PWll4ZnhleDNKemxhUDJybXd4ZENNMXFGSmlaNTIyeFRFN18wM25Wc1NFNVQ4Q3E5M2lSMUxYenhFM2FMOWZOcTdUemZXb1FTZXVDajZjQ3Q1Yw?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9198",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Tamizhaga Vivasayigal Sangam welcomes India’s interim trade deal with the U.S. and Canada - The Hindu",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT3R5eXE2WF9PaXk1OXlqRGlvTjN1MUQ0N3hDXzJCSjAyenNlajZMWlhrMy1jSVBRMThFeWYwLVlWejFGVGtLblZSdUlKOWwxTHYtSDV2RF9MaGtBNi1XdFNQNXRzMHBEZkM5SlBzRDAzUy1zWEtiQ3NkQUtUVHhiSm5NbURDdU1ZbGd6dngtNElYNFZEZ2V6RVpDcUZZMVc1c1Q1UUx4OGc4Ymd3RGgtY09QRGJKOUZnWG9DbXlkM3h4NVc5MnRRYXNNbnM5Q05FclVfZ3F1eTFMZUZHdDRYZW9zSzNBWm5kUmfSAfABQVVfeXFMUGdwQW1JendxNzRyTDZwX2EwcUJfeEJ5QUxsNVRXSldqcXI5d0QteUVNcXY1aTZPeGZ1RTBEbXpWMnFfbmNVbkR4N3JQUkxHaDVmcVFaS21hZ0ZEM0EwVVY4NC1sdWFfY2YtN2ZBQmxVa3d0NWV3UkFSdUJjLUhIQnYyaHVPaXZUS0QyMTV2X2xQRk1PTDlJRmpGYVNUb0FhQjgwUXpJUTV2YWdlX1FXbjFDak9reG9QM01Vc1o1eTVaM293YmZ4Q2poOVc2Z0JaNmNvaTltc0VaSTVFOXR2TGw5WWFtT0tQczl2SXZ4eXU4?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9199",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India, EU sign free trade pact, opening up a market of 2 billion people - Moneycontrol.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTFmZ1BRX3lSUld6ZTFmNHhISllSZGQ4bUh0QWN1T0NPV1Atb1lacmRkWngwTjB6M2ZOeFdOZURCZ3ZiZXFETTBiYWRGMzZZY1FLT0hWTWtTS1YzMTlUU0w1U1U2cTZEVmN3b2RsMGlRbDdzelNxRzFudU1nWHROdWdSZ2w3NnRHVlRMZFdGTE1XdU1qZDl1aFJ4ajBtOThHakU2YUstTDQ1NFQydDdxMFZ6blcxU3JGc3FVc01CTzNldW9fWk1JaTNMb3PSAdIBQVVfeXFMTWxzRXNqeGl3Y0wycS1ZeVlBWUZMeDluSFd5WjN6M0gtY2h5Q0p2VHRXT0o5YkIzR0hGT0daeHd3WllPRmpHLWxfZnBfcWROUF9sbVl0cmhKQ0FzdlZTd3dCanRSWTNiU2NHcW1jWXNNMG5uc0kzanAtT2VfWUJsVFJRbTVuUDYzSE53MkF5ZWpDcWdoc3A5NVlkeGsxcFlwYmZFYVRlM1J6REs4N3lyanZLNXJrWm50a29rMTNFcTE2UWt1cUhXNWdoYWhmNWtFeXpB?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9200",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-United States Interim Bilateral Trade Agreement; Driving Employment, Investment, Exports - A2Z Taxcorp LLP",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSXZBNzdQQXJtN01PUWNwWldZTWtpX2hxckllVTA2dUw4Q2lZNmlPdmRjOS1GN0gtUm4zRFZIMHJtWGE4NVpZalJTUW9XVllHdHhnYVNJYmwtN09qcFEwOG5TWXFjQjZyT2xvSXg4d2dqa1U0X095WW40SmtXNXhRQWlXWkhuRHlUT3NTTnF5UVUybU12NGVGaXpsNVhYdG1ZUXpxcmJMQXhXRG1fQmdCRnVBYjg5UQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9201",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Indian Prime Minister Modi arrives in Brussels to sign trade deal - The National",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVU5uSWlEUzlVYmFpNGdCVEZobldHd1ZVLTRwYW9jUUpyZGdLN2lKd1AwMk5ZYUY3dU1HQzVlZEdwYlpKbGZmdmtFME5CUmkyV1dXaldVR0ZEN2FHRGdSSkszQWpOTTVqeEJ1cVloUmd5d2ZWZ2Y1aUdiX21TMEdNVlFIdXp3UE9Tekk1Y1luX3c2M0lUMS1pX2hGMkVtVVJfSkJUcldkOHlSSHV1WF9mRmlUUzViajZCc3VBTUF3?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9202",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-EU trade deal: T-shirts, shrimps, engineering components among biggest potential beneficiaries - Moneycontrol.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQTJlUEpKdjhFbG1CYlM0VUhqNzVla0Npb3RHZTluZ2FLOGNCRHpsSG9FdEpZc1MzLUJhbUx6QW44am03RmFPYktXUnpCLVNwQ3JKODBnZ2pxRTNLRFludEk4dlRJc05WT0RJclJPaGxmYmRJeWZsQW9Bd1JkRnBOYm42MlFlbVlUR0Flc2ZGY1VPREkyOWtPT1BQS3V2Y0VWazM4MzVTcTJBSDJ3bDZfU1lzdGpVc0JSQUxDVXVQdHB6c0Z5M0JrUnBreG05TWJXdXBIR1FyQUNmTmxUVnhMUzN3T3hCQ1NfRjZmZmllblc0d9IB9wFBVV95cUxQdEFKa09CcE1hejkwcS05bkZUcWZWT29FVmg2QTZhNEFramNHNzYwQXVNOFYzM3VjYWFtVldnTFY2Y04xVnBqQVptWXVSRlZhLTlTRXE4aXFzZEhiM2p1em4zLTh1RFlqTnNVTTI1MGNXMzEweDUtc3REdUtVNjRVRGpRYzJBSHV4a1pLQ2xGekJ5YUh5UjBCTUYyblZJa3p2alMzeFMwcHQzcGpOYVpRZFN6YlU4UHp3bHVDWXRuOHcyeDJublBIRTBlR2pFV0RlVkxiUERpYjhKcmp6N1ZLZDU1YVUxMGpuS2pOcnBaTUhmVlJfSkQ4?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9203",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "'Mother Of All Deals': India, EU Sign Landmark Free Trade Agreement - NDTV Profit",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPek5naWtfMFJFNVJrZ2xaMG5fR2FLdXZVZTB0a281bWIxSHk3azMtcFFsS2w4VUZuWlU4bDhvaGk2ZGNMbU03cnMzeU9Kdm1ObmNIVUFvVTZXZmc5MUlNbC1wNkM3eWZoekRmeU5lZmEzellEbk5VM1NQcHhrVENpRU5uQ25vSWluRzdnUE5wZDBBb3FKdG9oNTlkeU9hZHlTZmRaTHktMzRWVGdj0gG0AUFVX3lxTE1XQzZjUF8xNkk3VE1XNVpITFl6M2VnZGZUOElkRUE2X1lhM282SzdlUk9TVmRFdnJZcGpvVTRjdml0UHFSQ09xRlU0dzlJSTRRaktLS2EyRURuMnNScjV2QTEwUEM4WjFIa1hCdWtTWVZkZUgyZ1otcWs5YnBuODNOdExxYWNjajUzenVvcDdLTUNuSDVrblFaeDJQNlBlbTByeldoc1pUZ0hMYUlhV0VrREVWVQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9204",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-US trade agreement to open global markets for Jharkhand MSMEs: CII chairman Diloo Parikh - The Avenue Mail",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUhLdlUyNkJycndSZEpRMzVqN19fa0ZaZktBSUpLRzN5OFp6T2JqU0t4YXUtMjlHSHJsVGNPZWFaamNOVkJBenl5THA1dllxUFVaT3E5N2Y0dHZ6cVoyTlNIc3dtSkVBTlprT2Z1T1RBLW5hbDZzbXVyd3N2eGlDcUV5ZDdNd1J2RlU2Z3d6UVItM3gtMmJjRjZXNGhpdW1RX282My10RUcwUUtSVlZFbllKbTJIbWs?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9205",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "No talks, no trade, no Indus Waters Treaty: How India maintained pressure on Pakistan in 2026 - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVkFGdjIxbDlYVDBzTFItSnFFV3FhTFdwSnpvRmVaaTNfcTBiemtadlIxMDdEMkthUms2N0UxRzNLYjBPLXVmTHh1ajZGR3pXeDdlTTBrV2NKT0VVU2ZUeXNlQ3dnYnZHcmJ5ZGN1ZVk3WnVjRDJnZWUxNWw5OEhxNFBrYk9FaGgwaUpySGxuT1JJWUE2ZGEwd0Z2YmlVemlxMnBEMWV2Q0E5Zm1HdnlzNnQzUmpDczJIQkVoWjlzNjA4MGNRUmY3RUdKUHhSaGJ3Wmg2U3llNl9YNV9KNXNhR3E3N0RTRzJBalRqZ1ZMZ9IB9AFBVV95cUxQaG9EQnpQV3hBX2MzUndCNHFzX3F1UElmSnV5cUo0cTFVRlotYTI3NFBEc3A0cUdDcG1DMEozbWRmVDE5dkNMa1pkZmdacmNVVzRvdU1PdU5YbklDR0pUbEUzbGtWMHE3aXd1d0RPcm81bExMVTEyNTdmcDBseUVBZ3FUWFAwcUtiM3IxeHl4UmwydTIwcGNMdnI0MS1ZUm9VQkJkYnB1ai1rUy1Jck55UjNtd2J5bVZZa3UzUjZKTmZURDFuenNFNWZkeGpQVEw5UGN4SDRRX0tJLXMtV3VyODNGVEpqSUhCQTFjaDhkMWIxc0o5?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9206",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-EU trade deal: Vietnam, Thailand face biggest competition from Indian exporters - Moneycontrol.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdUtyaFRzTUFGT1NGMG1xLWVXeHdlUjMwU1ZhRlA4YjdrM2VuSFJYZUlvMUxQVHBjbG5HZ1lrMFpjLXNqR3VkUFNZdFhVUnEydFU2TGd1Q0hKYzV4eWVhUnBLM0NaRXFvS044VHQ4ZlpkVTZ5UG82LWlhdUU4bHRhUlF1bHVUTzJaNjRwbXUtMzA2RmIyVDVYQ1JiYUxWOTZXbzJWME91Rm9OTnVhMWRmSUxhMlJHbFNOUkhVMVdxTV9MQXhNekJ6YmZYSEROTV8yN3NISk1RTTFZc2hFX0JUeEhaYmVoc0XSAecBQVVfeXFMTnVLcmhUc01BRk9TRjBtcS1lV3h3ZVIzMFNWYUZQOGI3azNlbkhSWGVJbzFMUFRwY2xuR2dZazBaYy1zakd1ZFBTWXRYVVJxMnRVNkxndUNISmM1eHllYVJwSzNDWkVxb0tOOFR0OGZaZFU2eVBvNi1pYXVFOGx0YVJRdWx1VE8yWjY0cG11LTMwNkZiMlQ1WENSYmFMVjk2V28yVjBPdUZvTk51YTFkZklMYTJSR2xTTlJIVTFXcU1fTEF4TXpCemJmWEhETk1fMjdzSEpNUU0xWXNoRV9CVHhIWmJlaHNF?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9207",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Come Clean on Indo-US trade deal, place the details before Parliament for discussion & scrutiny: INC, CPI (M) - SabrangIndia",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbjh2alkza1JVUVNpY3JlME9xSjZzdURoTmdjR2QtU3JUVUpSS3laZXZjaExXVE5iUENOZzN6elFLaGFoS2l6dFhBS1RJUkNaN0l4Q1ZBeWh0X2lwU3Z0NVZja0djdlRRdUI0VjFOSTk5QXFhSXVqVlFXTnhPbDlaZ0drb3FTWVk2WW1YTUFOekl2ZVJlcU9PQW1VYzdReVd1UHN2OTVqblFXd3VGc0Jnc3JaYWFwUDlELU1RQmFPQzFuRmJvOUE?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9208",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-EU trade deal: What could become cheaper for Indian consumers? - The Federal",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZl8yTVEzZjRlVWttMUozcEIwOWJPT2stcHA3M0FMbTVBTGlyaXBxQkZrMnc5alQ1aXRFZzd2Q1NoZlJTTmp2V2lMSGdnN2s2N3BoTzZ0LUUzYjJHcXZwdS1rWUV6NU9QOEZwV0l6TjkzNnp0dVdpVXpTajdLMWpJd1R4TGpZc3FVUWx6Uk5QVEEyRExxZF93V01hMk8xWUx2QlZNcE1DV1A0UmVXc0lJS1VaQkg?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9209",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "RIBC prioritises trade, technology and investment cooperation - Manufacturing Today India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CZjc4U1piYUk1LU1XOU5oeUZsaWlMNGFQcGdqNTFXSnFjWEVVZmNDbGEzYjQ0S1RTWncxMUtEc0FJVnFPVEo0bDM5YUdabV9meXhmcFlEUHJxVXhmeVFaallLVWpZcVFSeWpVZTB2LTdsOF83UHRac3dPeUFQQQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9210",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-EU trade deal opens up $156 billion market opportunity for Indian exporters - Moneycontrol.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdlcwa0RKODI5WVF0MlU4UlFJVWgtQUtna25qSFlic0VZSXdGclJOa0h5TFBwR0hxWnRFb2pfc3cyS2Z2VGc4eDBmbXZXVUg1cjBRcThsM3ZKOVgxc242Z2l1N2h5ZmFyYU9lM3FjUDZ1OUVfdmdTMDVvLTdFOG9EcUpPZU5YdHpiYnZZVnd5eW5fam03dDlxakJpQkJWeFRjOU1UQ2N3SDFrMjV2ZlprQ1lxbk1heU44RHBiM1BpbTd3N3g3ZTZnWVJldDB5a1prQm5YZHAzaVQ2OHdKdnc?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9211",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-EU Investment Pact And GI Agreement To Remain Outside FTA Signing - NDTV Profit",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN25wczM4WjlaRFlZdXUyNEkzbFJLRHJFVFdBRjVfU0taSGcwSWQ3TVpIODQyT2pvNVhrRVBtZnVpNHREdGlsWnlEY1c0ZjNoaTNXdkVseDE3TGwwQTFocW96Z3l2VHRiQUFUOVRIUEpWN0JXM3J2Rm9CSzliTER1NnlVVHp3UjY3M3JTUmhGTGo2T29JeGpyQWl4WDVzMklrLWd6ZkJnTDF5eE5DbmJmbE5yQVNyQdIBvgFBVV95cUxPTXlvM04zckkxUUJZTnZ2VTZ3YUdEZ2ZFWm5uSmdqanRIRTk4OVlaVW9uRUo2UTZLejVQcXRDc0hKQ2FiQmhfeHljZ3R6ejdOZ01IcTZLNDVxZ2Q5cTg0bWVubERIVzlkNzhTdC1FZWhjWjZzMnVpOUhIN1NReEIxNk95S0NHUUFaYnFManhHNFZRc0pELUY0MGtSYkRCc3JfOTlpXzFyR3I4bk8zY2FFU3Bxcnd6RnZ0bGx5ODJ3?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9212",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-US Trade Deal Boosts Andhra's Farm, Aqua, Pharma Sectors - Rediff MoneyWiz",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYURRMUF4dFVGY3BKZ3BkRGZXaDgxTHRPamp0dWNCdmk1ME11QW5yV3MwSVNMT01VY29FNFJkMGUyZFNLODZnY19CQ05hdnJlY2pVTUZkOTJZRGVRUzl3dFJmUnY5MElORXZIZHR5ejJmaG9QVkZHOHRGWnA5WXhuZ04zeVUwcE45Z1ZYNlkteFFxZDRtVkpFaktSZDZNa0UyMFZ1SGs5OE11aTZWTE5JSDR30gG3AUFVX3lxTFBBVW1CZ2NQdWNQdnY3WUNzVVNrcDJMcmhuV0J6Y3R4TnVfTjgzcy00QUpjZS1JaUtCWlNRd2NCR0FtUGJqVElOX0xQbTFCc3dnVnlNenN4OVpGSEhwcW95OGxMckEtMFVlMjN6ZDQtcEJPYVc0TDlhVXN1Z3I1bTNtOUdidEJMMDZ0djRNaDdIQ3NwOWFZcm1va3ZFbE1CLW8xd2R4am5lRkcyWEF4YThTTmdtMkJaYw?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9213",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "PM Modi in Brussels, India, EU sign 'mother of all trade deals' - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHR4UktyQmFXdjlVQlppdXJTR3BoQmpVRFJYa2otaUY2LVc2Xzc5UDBLNmhSR1JhbkRlRm5xaG9rRE9oZXR1UE5FazBKbElUdF9VNWF0cVlmajdxRUF5ajk4MHNDVjVYWnZOS0w2OUNNUEI0Y21pRGd3ZU1rVFZIS0xjanU5YUF4NWFPRUtYMnE0UzFiaWxIcEp3blJ5LTNmRHR5cmt3WXNneEYzV0Qwelh5NHR3WUXSAbwBQVVfeXFMTXdXckJ2RVk5bnZZOUJBNlRsRzFIOTZzZ2hLeXBIT3FxMGRTMmFDTDREVWxhb203b21vcTVvUjRTT2p6Yi1Mb0FUTG91Y1dkakhHWS1ta2FBdzlLbVR4eUQ4ZWg0ZWVieWU5UU1MMTZzSFVnc25lNEFzTEZfNnE4Yk5VajkyNTRnRTlWUzdYUWNub1FqNzFQRW5ER3ZnbTdzcGx5LV9EUXhCMGRqVzZ6RXkyZU1hTjRtMi02V1M?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9214",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-EU FTA to be signed today: What India gains, and the one major concern - The Indian Express",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYTUyS3JxOGJ6QzN0WkVsVmdwNkMwazBPN2FQYV9LRFNMcWZidWxqQTJ0a21YcUhzS01jWVpTeUdPZ21rSzRxbDA2QTJYWFQ0YjBBM3pacGpIeXBqQW9LOXc4d0tTY280ZktzOVdpcG4zTFMzSG16V2RQMkpGektNTXIyVjU4SGVxaU94azNXaktycGJ5MFptdW9wYUhMZnJ0bnBtQnB0aXhlb2VLVDRnbjV1ZDVPcUxtWnBzbmhnRTBPM0dCdWdB0gHOAUFVX3lxTE9mMm9IVG9VLWJHQTR3eHA4V2NxelR6ZFNPblNuRm1XQXZselNZUU5IbTE3UG5DQ1VDN0NZMC1UUTNMTXQ4N21aUUxvdGF0SXFhSnN6Y19TT0dvcWpTNUI2ck9faUNxMzJOdlU2b3NQaUZxWU5oMHhvZktsSXVnZE93S0xKSTZvZ3F0Q0pwOWRIRjFUWmZKdEZRR3dUeUpEUUdCYUtiZzNCaTdBejRnWmVLZXhfbGVBMUNhWUI1UG9WVm1ROXdOd3N0R1FmdUJn?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9215",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India-US trade deal benefits for auto component makers may take 2-3 years to materialise: ACMA president - Moneycontrol.com",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa2RCM3ZkVnJKMVh5eVFGUVVMb0hpWlpNYVQwTkNlblA4VHJPQVFWclhmRnp6VWZmbl82QUQzbmRydXJuQmNVR3NxZ2I1ZlVjcDE4Y1EzZm5OYngza25PMnBWMjlqWHJ3MjdVdEd4bXBwVEU3eVVMazlObmJ2RTFQNGUybUlzYlVkNXNSRmh3TmxnMDhUTHU5RmlqMHVTSlBjck5mLTM1WXJseFp5cHZXbTJCeDMxazdMaDJZSXc0dHhScjlRU095SDdzZnN6N21VQmRzbnVwZU9XNkdlSm90X1d1ZVBEclMtWkFQTVl0NlpFMXBtSlJ0N0ZR0gH_AUFVX3lxTE5UanJFNDlnb2poSFdfS3hLZ1VrblVpdzVJeFdqZHNWWEcxODI2RWlia0JiXzVPUU9WNEdCRm85R2xZWHdaVlBkQldjQUVENHBxaTJ2YVRlU3lUVUY2SHAzMW1EZy01RUlIb1dkMl9jQS1MZWZJWmlCQy1fT2tCeGRqNlNwcmdxeE5GbUJRSS1oMHBBR1p5ZEtqV3FLX1RVMDNnSFViczBYRUNWc2Y3X3pHYXVtUGZqSkRuNlMtOEM0ZzRod19DSUtZdzhXWC1uR3lQZ2ZfeVBDXzR0cHBvclVpb0tCNzhWbWpSN1o2MXFjeTl0R1hZZjFxYUFtcnR3TQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9216",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Farmers' interests protected, yet Congress continues to spread misinformation over India-US trade deal - The Pamphlet",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXFSUVpsMVhvbE54R2lMUmhtWDgteFpLcjI3VTg2N2lhbDJXUUtDeDBrbWdpaXpyS1pFNVFCYktxLWI0TWQ4Q0JuWmdnMmxuODYzSTRQQ3NJOUUtdDB1TkcwWXc3MkNJRXZYQjBsbWs1TVRHS2lXaXROVEI3T21tLXFpNEZnSTdwcm5nTG9nOVJDRVJReERJbGZvV0VNRFgwRlVoMk1jTm1HbmpUbGktYThwM29zazlTa1Q3clB0b19jZw?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9217",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Is India giving up too much? Govt sources address 8 concerns over US trade deal - The Economic Times",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN0pCbVg2ajdtZXVsVlI3a3NxS185YnhWTHZUODk5aFdDUERRd245TWpSQWh2U3F1eTRaYWhfeDlFMHJGVDMzZWdQRmdlaTY5LVRkQnN0MzVaMmlWanpVVGd2M1dWZ3pZTE9LcUx1OVQzTEZ6b05WVGhfdGQ0SlB4R2VBOENrVlBpTTUtcVQ0LW5OZWxxS2FiZk82ZVMzbEM2dmhFVlp1THVJZ1o4MjhhMVlPbk9xN2dTT0NWdE9rNkNtbXRVSnduOWhDdWtuQ1l3WFZlMm04SmpGN3o1LUlObFVObXc2UQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9218",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India and the EU finalise a landmark free trade pact after years of talks - India Today - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcDM0WnU0bTBrMTZaQjhCc1Vod0ppUjFiMDBZcURuMWFEY29FcjJNTTI3UkZKakd3R3pjcWFQMVJkQnVhLTNyb1BTY3FCNzZrRVk3NE5SajZOemRyanZ0SktiYTZDX1kzYW54RWlYTHhvRVBkMUtlNHNzMkNuamllOEszd1QwWk1NUE82Qm5keWVxUVVkdWNCN1M0Q1lkRE1uNUpjMWs1ZENHRVBvazZiVXV4TDdJQUt2QkV5cXNKOUk3ZTMwLUFpQWtOazQ4dEN0UHB2RdIB2gFBVV95cUxONGw2TVhoUDlLaTFlX1NlZkY2LU5pRnhLOEJPWUZMMjZWQVBYYy1ZX1JDUGxrS0tSN3AxMGJ5Z3dJV1RybTREMEVYbENrbGo4LU9od0hDeWMtU2swM3JvcGdONVhyNGhGeWMybm53dlBCSXBwUUpoUE9qa25aS2JzaG1VTnM3NlVqblA1ZkxFWTJkSmxwWGZpdUFadTJNcW0waVViSUR2dFM2M0kteVhkMjd0TDYyU3pYZVpUSzF3R0NVTzVsUklxT3owa1Y2d0tjeDBsb2pqRm5xUQ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9219",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "PM Modi in Brussels for India-EU FTA signing, eyes trade deal hat-trick - India Today",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaHd0TEQyMnAxZjJCaGVWRVVocFM3ZF9OcWxvLXRHT3RHajNkRFJnaUR2ZGEwNDBZMnh3d2dUSjczREF6UnVfekFXU2g4SDYwVlVLNXN6ek5kYmtUMmppSWc3R29HemJmLUYzbUR6SWJrX0ZMcnRsSF9RRC0wX1NzT04xVXM4d2tsNFB5TjE2bXNMeWNyQ0dqYXcyWVo5bGhHMlVRdDBKQ3h1MGlNaFdhelViNljSAboBQVVfeXFMTTVMOFM3Um5sdkttUk5YMmxZaEhqZFdxOHRJdklXVE1heWhXdDQ5SVJiLUVmQ0J0TThHMDluRGFndVB3eHlzc1g4MmthLXhyZHNWOTFqdF9pQ0J0eDRzRWhBRlZRcGI0SGNiY0xYWEt5MnY4U1dxQlMxVUM5NFhIUDRSbGI1WlJuYVVVYUhRWmlNcUdQSV80dW53bEktRlJMRXRtQk5IUnhpYlljQVV0OFdUbG9WYXA5UGJ3?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9220",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India and US Conclude Trade Talks Amidst Bangladesh’s Textile Dominance - The CSR Journal",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSjFpSW5SRDFvX1MxVjlhSE1qMGdLY3Vld3ZNUE4wejBEUU5EZmt5R3VsVFI5d0dmMG0zNGlTMy1MZG1EeW1pbWtvd2lkdC15RUFWbVl1cXpLU0lQN1NsYnozczhMVnpBd1pIQTRWOEVoVmZhdEN3WFlRX0pqdWhRZWRvenZQV0ZNTnpsVnJORHl3dW84bTM0X1J1eXZzTkF5Qm1PbE9QWC1Kc3lLUklDV2daelhFSVBMS1NqckpvN1hnOFIxRlFDY2FxbDRCLVJ2VDdQZHlCU0F1SzZZZ1EwOFVzNmMtSFg1ZXc?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9221",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "US-India Trade Deal: Gains and Risks - varindia",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xdHhqbVVXUk5rOFI1d2VwSzg2YXVrYWxJWnlnU0JGUG5BdHNMdHdNWTFsUVdKOTI5ZnlBb3N1Q29NdU5PYkNvWW1YNVBUSnpyM1EwcHlnSm1Qa1hVU0M1TXdZcGlIT185alBBUHdfX0tsemc?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9222",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India shares lower at close of trade; Nifty 50 down 0.97% - Investing.com India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTRoTmFKWFNYQVdYdlRsLVhGRUJMazNmdXNoTGl5Z2tZYmNzMzhmNmdSMVd1V0QwUmJsOEFrZGpTR2FNZEVhZnZibVQyUEtNbzVKVVRRbV8tczJYVFpHbVlhcjc1ZnpYT2EwSFBLQ2ViVXVtQXdjTy1IOVlGN1J2bXRiWWxZT3FxV3l3MnMzQWRnX2hrNVZXMHp5bWRXb0V6OF81YkFiclNLYUU0TXFJ?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9223",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "UPSC Mains Current Affairs for 16 December 2026 - Vajiram & Ravi",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUVva0x3WHI0c0tmbmRuWXZESWppdzhLb0daTjdmTVlKcnlTYTlJUEJlbFh0TWZ4MW9jWXMxV3BtbW5OZDdGU2Y5cWhhdzd4bElmbUNXcHpCMkItbUtMeDhaM0FaQkE0N0dyN3lWX2hpY05kbTgxTjZQWWRldDhfNjRhNklWdm5G?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "art_9224",
+      "kind": "article",
+      "category": "Daily Current Affair",
+      "title": "First ACITI Summit 2026: India, Australia and Canada Strengthen Cooperation - Sanskriti IAS",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWhwdTdCci0zMTFMTVlLYk05cmJtTVJab1llVEJOTXBPckFNRF95R3NzOGJ4MzFHY19OTWJ3c0dQYlp4THl2ZWQxQ003ZXItVHM4eVJpcDNLRjRuaC05UmMxd290bGVqQ0Q4UFlTdFV5Z0llMFRSd2ZIQ2hQclNVbXNKckNrSTA0RkF3anYwbmVhc3hJT1lkcEkzVTIyVi1WUm9yTkhPUVVDcWgxeFFhY09TZWU0YVFmcEE?oc=5",
       "date": "2026-12-16"
     }
   ]
