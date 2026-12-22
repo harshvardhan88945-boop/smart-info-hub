@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T21:30:20.971726+00:00",
+  "last_updated": "2026-12-22T00:39:59.401904+00:00",
   "jobs": [
     {
       "id": "job_5",
@@ -17680,6 +17680,19 @@
       "source": "Google News Search",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOTdaYTFQenpfbjRrSkNYcUpFRlhuMklielhmNU5kMllDd2FZYzZuWFRUM3FTMTlTMGxIdEpINlQ3SFFIb3NfcDA4VUxUcFN0Zm43d04wUm1hV19CMDRyUnZGdTlaSTFQbkhMOWw1Tzl5akJSRmRlLVdSdksxYWhoTzYtYS1vNXFyckZ6RUFjX0lpRHBRMVdUZHdEcENBdGJzN2k2WlZ2TWtPa2psSUl1eVVJVWM1eEZBNnNYR0pfR2NERkNoLWIySmJXRVQ2N0hUQVpjUEQxU1V4QUJ2QTFlODIzQjZXYWZUUmhQWS1fdkhXLTJLMVHSAfsBQVVfeXFMTVlCMmhhWGx4RFZYSU9TVXJUX1VWZy10cHNfV19CdFpsbnBCU0g2VHI5UlBlTUZ2WFVBQnFZWlJsNVgwNEFOVDdZbVpPN1NPMTZOeW54eml6RkdOODQ3cXpiRzZXRXRrcVJlT21YVnVHYVBMZkwtWXp0cGJTazZnR19jWU1xLXZxVmZueXItZXI3STAzRTFlOS1kNlZYQTJNc2Nlc2R3akEzS2U4d1hTRWFjUHpMel9TajRza0FBRWRDV3ZoYVhPQXpmQUk3b2o3cjFSeTRrMjFxdU1UVXN1TWtVRkpteVJITFBxczVsZ3FjMHdyenpkNHZ4MG8?oc=5",
       "date": "2026-12-21",
+      "qualifications": [
+        "General"
+      ],
+      "state": "Other / Unspecified"
+    },
+    {
+      "id": "job_11206",
+      "kind": "job",
+      "category": "Job and Vacancy",
+      "title": "Two jailbirds step out to take shot at constable recruitment in Karimnagar - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0xGRHdYYUNHSkUtMnBpSW0taUI2cjdaQTdBdHpNamR1ZWJsNkdBU3lXRkNSVWlCSjIwaEVVb0NyZVp5R0N3eF9sa1pkMC14Zk15TDJYV0UtQk9veXZWYjE3V0VQNGVXOFJxM3U2SzNuSC03cGVTakR2SU5idVNvUUNaT2dGV3Axc3hSMldaTkFVR29WbWFVdmVuMkJHdHJWVnBGZkNXYXNnYmU3eVoxdGE1R0E4VjlSWjhOYXFoQlNpanVVUlVSOGg4WF9DYVRDMFpjWTZGSDBRWHNYb01GYVVVZHNRQdIB6wFBVV95cUxPNktZSktaWXI4UDJmY0RpbmxRaGdJWVZtUk5ac1BiSTB1U2xzMEdNdmFKNG5MS1hhQUVrNDZFYWNTaEtVZVh4aGFYZWhnMEcyLTZWcHZDUWlDbHFrVVN1bjh1RDlTMFVaTTVUUXJYektYa1l5VHlmQUhjVi1vWlh5NnlpM2FrcV9BaW1KTUJKY2tPTWFxOEhMYUllUzVsN2toQjdBQTBLWjAyUFdVSlM1WDhTQjAxWWhtTTJ5TXVJZ2w0cmJjMXpCOVFPQmZwRmJ0RUgzd0tJa2FfSllxTXBnOXN3VjRnUzlUd2Rz?oc=5",
+      "date": "2026-12-22",
       "qualifications": [
         "General"
       ],
@@ -106291,6 +106304,96 @@
       "source": "Google News Search",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa282ckRCU2w1Tll0alBBVDhUeWkyR0VPYkJXelk1NlhFT19MZ1QyLUdtdFI0YTNTTnBQQXE5a1dRd1N6VlotZ0pKU09pRjNMQ1RHQnVzYVh0THlhLUpTSE1nTVNOXzYtQnI5dmF5WkdMOGZUV0dGb1F3cGo5elFSeXlGSGJ0dS05UlMyRjVkd3ZuMWVQaHZHeEJXOExvZFFOaTBfcUM0RlJpbmVWMnJSMnNURFpTM1FtQlcxeDVteXlhUHEtemc?oc=5",
       "date": "2026-12-21"
+    },
+    {
+      "id": "art_11204",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "Mahzarin Banaji wins 2027 Grawemeyer Award - New India Abroad",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY0dTcnBBbWtqdkZzNW50MmFCeTVrZWUtcGdqUC1TcC1lOHVzYlFGLS03aWdWVC02aHZVOGxITEc3TkstR0premh0bFhjUGpYdHpWaUEtdW9udVFQd1UzbkRtUkVmSkZtZ0Fmcm9HYlJkdDd0NVJuR2w4Qm8zeElIWVM0R3o3cm5ZbmFzV01ZQUM3UQ?oc=5",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "art_11205",
+      "kind": "article",
+      "category": "Science and New Research (Include Archaeology Research)",
+      "title": "A Los Angeles woman bought a $1.2 million home in 2006 and later found a foreclosure notice on her door; - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNcmxsLUM1cl83Qkt0aXlNLXBGM01tMWY5VlBiQzNqSWN1NDlsc3gxTko5aXJhVU1IM0oyb2ZwNUhOeVpsUEt0TUY0Ry13djhzQUUzTEdOaEduTlNObmN3NmYwcWJiRklmdUFOVG54M1dtWmh0ZE1sSTh3QWxERFlET2JSYzdubXoxdmdNbk5IaG5DVktoUkJDdDZyVUpFMzVXdFpVdlZyQ20tZ0F5QTQ5bTF0NzJGREJwMEhiZUxfSTZrQXNsWXU3YTk1N3lxMlBrMUluWERMQ05mbGFJaXA4NE5fR3RBOE5aSFV5Q0RqckZvUVlZc2E2MkJ2ZU96OHJreURiams4YU1IOC1ZQ09vVTRaSEFGV3ZmNlllZVRBc2IyZXJjZDRTRWN4a3Z1bndPZkRiaUszR1YzNVBOLVVIZ2pDVXNjVHU0UkNmUHpyQzFhVVI4LS1vLThlLW96U0Q5UjdINTV4c0o1Si1BSXljNGRLNC1feDVXdkxaT2x1VXNRY2E0NE1lSGc1OE5QRV9kNmfSAZcDQVVfeXFMUHpkMEt3YjYzNzRON3pyQ3drNUlkdzJDOVp0UXlOTWNoaDJaZFpOQ1BsUHI5ZzNiNWtmZnk2dy1pVmNHS09fbXNhT3RpTlllVGxSWUlsTjdGR1g5T3E4ZmY4dHpfdm1CV3ZOSlpsbnNjeUR4SHBGa25IMkZuUVdEWUoyb3hTVzY2Y08yRUJhZnRrb012NElHVXVnVFVMMFNad19KeFpac1QtdWVqX0pUYmdib0lTVm9LUUFhWThrN2JOVXo5UjRBNFhiNUQ4VWNUODhFU2F6M0FKb3NjZERwWlQzT1YxVjlPRFFMQ3gzbE5XOXRMVlkzT1ZOdV9pZDBZS2lxay1aUDdmMEpRTE5FQTZpQ3d4OHk5Z1RKTWhMYjFDcUpoRlhoSWJWXzZHNGVIU3p6X0RjaVhpeXVTVkMzbXUtUUpTM3ZPQ21xLW9ZMFVWZ2kzc2lOTVZKZVhveWFmY0NTYWxwZXl1bFhwTzF4V1ppcTFCMng1eFprSHEwSzZnRWhFTktHQktxZDVsdk1QZndUUGJIaVk?oc=5",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "art_11207",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Winter Session of Parliament begins on stormy note amid opposition protests in Lok Sabha - News On AIR",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWXk3elpjeEQtdEpDZWNhM2RhOVUzSnRmZlFFcTF5eTFadkJXRndSTXBvempuWE1WTVNLM0M3YzNnRVBRNC1jRlZqQmJtYnlZUE5EeW4wekp3RW15RFNidWx5SU9EU3N1dG1MVGN1d193VWE5cnRhcG56MjlNWEtIcFlDdGhDb0JhNVdCamJYdnU3YXBUa3VfSG9yMEdWRmp1VnBRdnJjejhmQk94a1FRQWowczM?oc=5",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "art_11208",
+      "kind": "article",
+      "category": "Parliament Update and Activities",
+      "title": "Congress: Yet to decide on offer to discuss SIR in Lok Sabha, ‘tribal unrest’ in Rajya Sabha - The Times of India",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdjZzcFZ3REFSaC15OGZ2Q0ZGUXdjSmhyNGs0RGVPV0ctenVBd1lpZEtRR1U1M255WFBZNDBXaVJlUmJFSHI0b1g3WDlkUTZLczByZ1JPVFYzMHFkeUlMWUVtNmEwbFFabGxfdWRTcENKWVQyNnpvbmo5ZTVwaGFRVVVwN0kxaGZMeE9KdkxJSTdwS0pZTHJGRE1MSVdSVEduckYxbkloX2VXbURVZGxzbThnVXUyUVlfZWhHODNBVmZyRzVwTElLWkhidlY2OEFodGZBamNkLW9sSEdQcnNQMWVhVWcwNzJVMFVONdIB8gFBVV95cUxNVmQzMjl5Z084RVZvTXpBc3NsWjRhVE9SZDZRX0tTOTZLWlJYbkNaeUZlTUhKQ1k3ZHBUQmhzU0Q4WkRyYWZFQlFlTUw3MDJjb3l0OUZhTTU0UkxpSkczZXdQV2VHczhrMmlNLU1qS2U2UGVsNjA0bERrdG1nRFBwdk94MmZvUTlYYmF3R3NhYUFBd0QtV2p3R3ppYVFJbGVNU3V6Y1hCYS1tV3JTSjhncHJDRWUyQ01QUHVJWGJuUFdXZzhTQThhdS1iRE8tSmEzN20tUHJiQ0lZb0d5ZURFVHpOVFAxVDlYMlhBeE5ZZkRDZw?oc=5",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "art_11209",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "A deal shrouded in secrecy: India's trade agreement with the US - Counterview",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWNBeS1Fem9uWDlzZHJ3YjFNZ3M4WUIxdHlJTXUwRXRNUzBMaTQzT0hyVXpDR1hlc1ZwOWpBTFRnM3dFQnF4Um1xYmkxa2VRVV85T0pubVpZaXhoODhoMHNiQmRDRTk0bzZQU09HbElSVk1PUGxUZ0VyekRJODVSWkh6Wl9BVXM?oc=5",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "art_11210",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "India in the eye of the storm: how to read the rupee’s weakness - Bruegel",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1lPanphT1lqRWYycDBkY25JRjJjckdLRFlVQm1LQmZwalNuLXhwOXNpc0xlWmt6aDBaZUhpd3ppTFFLcmxaX2RBaFBzdDNkR0xVYzduZ3VRSzZsT1M5OVhmTnh4blZMUkRaNGpfOXFJZ3E0NDZzeXM4NkYxaW1ERGstTDc?oc=5",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "art_11211",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "The execution deficit: Why trade deals aren't enough for India's export vision - Counterview",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnJGdHJmMFdpX1JjSTYwbGlrbWNfM1ZMNXM2Ui1fVGFjZkc1VnBrTFY1U2pMakgtNU96d1RERGFRT2F3ZnBEQzFqQ3R0c0lMUk0xYXR1TEJUa29sSm92OFQ0ZWNDUi00MGloOUlQeTJodTZwbmpZODZ4bXhKd0RQNUtVNUk?oc=5",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "art_11212",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Coalition for GM-Free India questions US trade deal: 'Floodgates opened for American GM produce' - Counterview",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeTZvem9lRXpIeUpYQnNOZTdFQ0t1UFR0R0UzODdBaU1ka3k2QW5ZODJWMjUyeU82cUJhX3FWOF9yUVg5dW9KNlhZUFJCakNjNm9MTzRSWWI5RldUUHhsS1lKVm14dzJrdmd4OFFWVXNjTmpCWkZ6UlNtaWk0cmNiUDR5SFQ?oc=5",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "art_11213",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Recent trade deals protect farmer interests and provide new opportunities, says Piyush Goyal - The Hindu",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUWctT2dDQmpoWm93MnRHWm9BSi1MN0RITHZhSHUyRVVKVG9qOEdadDZFSHhudXdXc0xLS2NqWnhZWVZHUGRianFDXzNyRXhEZlh2TlNpVllsMmE1T3FWYVlxSWJkM1dfRkZjaWViX2Fvam9NY0F1QWhRLWMxNl9PSUFZYzRTM2NwQ1Ixb0lZRHdhTGFSOC1jaDlZT2EyUWFEQkpTSXRSaEQ0VFNmaTNhb1hRT3RLSEpzVHpfZG4wUjQ5Q1FybXZTUVVVZjdtMWppaTlGZDNXWGdJQUlYYTIxcmoxeVXSAesBQVVfeXFMUEE3LVppZmY1aGhTRlVyWGMtSGMwU2pCV21qa3VzYmVYY1BiZU5BTkphYnl2WHE0Z0NzYWxqckdaU0ZkNFBiclRrNmN1ZEJKeE55RU5XQVdkU1U1QXVOa0xlM3Q1MjQtXzg1ajYzUWt2UXFwc1h3MkQ0dkkyeEx4M1lNVkxvSWREbTdFYWxxNXdMb3pWdUljcElhS1RHX2JSX0ExeXEyUnU1VktvUXNRc3F4Q0tWZ3BZTzVoWEJaR2RsdF9hTk4tWG1TaWVCWFJHQWlSRWZGd3pTancwUm1yUDlLalQ2RXVWN0pVUQ?oc=5",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "art_11214",
+      "kind": "article",
+      "category": "Economics and Commerce Article",
+      "title": "Rahul Gandhi once again raises questions on India-US interim trade agreement - MorungExpress",
+      "source": "Google News Search",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON0Z5bFgteGNwa2pJTnRuUHFOVU1VNzAwTE9OODZmUndKZmNCMHQ3UVh2ZTBMNDA3bzVDWlBOTVJaempDeEJlaWpUQmJBU1lHVWtfVnFqM0lOUkxZNlU4QUR4R3Z4c0VDVHdialhVd2RZRENTdWdQVUxsemV1czNWbDBOaU1TV0lSaHRaU0Z6QU93dndZa1ZGMTNkcGtXTkRXcVZaMll5dXROQQ?oc=5",
+      "date": "2026-12-22"
     }
   ]
 }
